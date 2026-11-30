@@ -1,0 +1,1018 @@
+---
+title: "Morbid Symbolism in Art"
+author: "Kayla Tran (kt26422), Pranati Kompella (pk24235)"
+format: 
+  html:
+    self-contained: true    
+    df-print: paged
+---
+
+# Data Sources
+
+We use three data sources from three different organizations: The Metropolitan Museum of Art, The Museum of Modern Art, and the Conflict Catalog (Peter Brecke, Georgia Tech).
+
+## Source A: The Met Open Access
+
+(maybe add image here somewhere)
+
+**Issues reading this source:** 'Object Date' is free text (ex: "19th century"), so we drop it and use the numeric 'Object Begin Date / 'Object End Date' columns instead. Many columns are empty so we need to find a way to address that (drop or fill?).
+
+## Source B: MoMA Collection
+
+(maybe add image here somewhere)
+
+**Issues reading this source:** 'ArtistBio', 'Nationality', and 'Gender' are wrapped in parentheses, and 'Date' mixes formats ("1896", "1976-77", "c. 1917").
+
+## Source C: Conflict Catalog
+
+(maybe add image here somewhere)
+
+**Issues reading this source:** the 'Name' column has the years embedded in the conflict name, fatality counts are often missing, and 'Common Name' is blank for most rows.
+
+# Course set up
+
+```{r}
+# Checks that R and each package are installed and new enough for this course.
+# Stops with a list of everything that needs fixing, and how to fix it.
+check_course_versions <- function(required, area) {
+  problems <- character(0)
+  to_install <- character(0)
+  found <- character(0)
+  for (name in names(required)) {
+    need <- required[[name]]
+    if (name == "R") {
+      have <- getRversion()
+      if (have < need) {
+        problems <- c(problems, sprintf(
+          "R is version %s; this course needs %s or newer. Install the current R from https://cran.r-project.org/ (see https://howisonlab.github.io/datawrangling/current/rtidyverse/rstudio_installation.html), then reinstall your packages.",
+          have, need))
+      }
+      found <- c(found, paste("R", have))
+    } else if (!nzchar(system.file(package = name))) {
+      problems <- c(problems, sprintf("%s is not installed.", name))
+      to_install <- c(to_install, name)
+    } else {
+      have <- packageVersion(name)
+      if (have < need) {
+        problems <- c(problems, sprintf(
+          "%s is version %s; this course needs %s or newer.", name, have, need))
+        to_install <- c(to_install, name)
+      } else if (isNamespaceLoaded(name) && getNamespaceVersion(name) != have) {
+        problems <- c(problems, sprintf(
+          "%s %s is installed, but this R session is still using %s. Restart R.",
+          name, have, getNamespaceVersion(name)))
+      }
+      found <- c(found, paste(name, have))
+    }
+  }
+  if (length(problems) > 0) {
+    fix <- "In RStudio choose Session > Restart R"
+    if (length(to_install) > 0) {
+      fix <- paste0(fix, ", then run this in the Console:\n  install.packages(c(",
+                    paste0('"', to_install, '"', collapse = ", "), "))\n")
+    }
+    stop("Course setup (", area, ") found problems:\n  - ",
+         paste(problems, collapse = "\n  - "), "\n\n",
+         fix, "\nThen run the setup chunk(s) again.", call. = FALSE)
+  }
+  cat("Course setup OK (", area, "): ", paste(found, collapse = ", "), "\n", sep = "")
+}
+
+check_course_versions(c(
+  R = "4.5.0",         # CRAN builds Mac/Windows packages for the current and previous R only
+  tidyverse = "2.0.0",
+  dplyr = "1.2.0",     # recode_values() and replace_values()
+  tidyr = "1.3.0",     # separate_wider_delim()
+  gt = "1.0.0",        # needed by gtExtras
+  gtExtras = "0.6.1"   # works with ggplot2 4
+), "R")
+
+library(tidyverse)
+library(gt)
+library(gtExtras)
+```
+
+```{r}
+# needs check_course_versions() from the Course setup (R) chunk
+check_course_versions(c(
+  DBI = "1.0.0",
+  duckdb = "1.5.5"     # duckdb(shared_home = FALSE)
+), "SQL")
+
+library(DBI)
+library(duckdb)
+options(duckdb.enable_rstudio_connection_pane = TRUE)
+
+# a temporary in-memory database, nothing saved to a file
+drv <- duckdb(shared_home = FALSE)
+con <- dbConnect(drv)
+```
+
+```{r}
+# needs check_course_versions() from the Course setup (R) chunk
+check_course_versions(c(
+  reticulate = "1.41.0"  # py_require()
+), "Python")
+
+library(reticulate)
+# reticulate sets up a Python with these packages for us (the first run downloads them).
+# This must run before any python chunk: if Python has already started, restart R first.
+py_require(c(
+  "pandas>=3.0",         # pd.col() in assign
+  "numpy",
+  "pyjanitor"            # clean_names() for snake_case column names
+), python_version = ">=3.11")
+```
+
+```{python}
+import sys
+import pandas as pd
+import numpy as np
+import janitor
+from io import StringIO
+
+print("Course setup OK (Python): Python", sys.version.split()[0], "pandas", pd.__version__)
+```
+
+# R Tidyverse Implementation
+
+## Import Data
+
+### Load Source A: The Met
+
+```{r}
+met_raw <- read_csv("MetObjects.csv")
+
+head(met_raw)
+```
+
+### Load Source B: MoMA
+
+```{r}
+moma_raw <- read_csv("Artworks.csv")
+
+head(moma_raw)
+```
+
+### Load Source C: Conflict Catalog
+
+```{r}
+
+conflict_raw <- read_csv("conflict_catalog.csv")
+
+head(conflict_raw)
+```
+
+## Cleaning
+
+### **Cleaning the Met dataset:**
+
+- Keep only Object Name = painting (for now)
+
+- Keep only paintings from 1400 - 2000 (this is the only range the Conflict Catalog covers)
+
+- Pick which columns to keep: Object Name, Title, Artist Display Name, Artist Nationality, Artist Gender, Object Begin Date, Object End Date, Medium, Tags, Tags Wikidata URL
+
+Keep the paintings from 1400 to 1999, the years the Conflict Catalog covers.
+
+```{r}
+
+met_clean <- met_raw |>
+  filter(`Object Name` == "Painting") |>                              
+  filter(`Object Begin Date` >= 1400 & `Object Begin Date` < 2000)     # 5936 rows
+
+met_clean
+```
+
+Keep the columns of interest
+
+```{r}
+met_clean <- met_clean |>
+  select(object_id = 'Object ID',
+         object_name = 'Object Name',
+         title = Title,
+         artist = 'Artist Display Name',
+         nationality = 'Artist Nationality',
+         gender = 'Artist Gender',
+         start_year = 'Object Begin Date',
+         end_year = 'Object End Date',
+         medium = Medium,
+         tags = Tags,
+         tags_wikidata_url = 'Tags Wikidata URL')
+
+met_clean
+```
+
+
+Create a keyword bank of every tag the Met uses, with its Wikidata ID and how many paintings use it. MoMA has no tags, so this becomes the list of allowed tags for tagging MoMA paintings. We build it before splitting artists into rows, so group paintings aren't counted twice.
+
+```{r}
+met_tags <- met_clean |>
+  drop_na(tags) |>
+  # one row per tag; tags and their links are listed in the same order
+  separate_longer_delim(c(tags, tags_wikidata_url), delim = "|") |>
+  # "https://www.wikidata.org/wiki/Q13147" -> "Q13147"
+  separate_wider_regex(tags_wikidata_url,
+                       patterns = c(".*/", wikidata_id = "Q\\d+"),
+                       too_few = "align_start") |>
+  count(tags, wikidata_id, sort = TRUE)   # 723 tags
+
+met_tags
+```
+
+
+
+Paintings by several artists list them with \|, e.g. “William P. Babcock\|Jules Guerin\|Louis Philibert Debucourt”, and their nationalities & genders are also listed similarly. Splitting them into multiple rows:
+
+```{r}
+met_clean <- met_clean |>
+  separate_longer_delim(c(artist, nationality, gender), delim = "|")
+
+met_clean
+```
+
+Checking if split happened successfully:
+
+```{r}
+check <- met_clean |>
+  filter(artist %in% c("Jules Guerin", "Louis Philibert Debucourt"))
+
+check
+
+```
+
+
+Splitting artists into rows leaves empty text "" where an artist has no recorded nationality or gender, so we turn it into missing. We also lowercase gender so the Met's "Female" matches MoMA's "female".
+
+```{r}
+met_clean <- met_clean |>
+  mutate(nationality = na_if(nationality, ""),
+         gender = na_if(str_to_lower(gender), ""))
+
+met_clean
+```
+
+### **Cleaning the MoMA dataset:**
+
+- Keep only Classification = painting (for now)
+
+- Keep only paintings before 2000
+
+- Pick which columns to keep: Classification, Title, Artist, Nationality, Gender, Date, Medium
+
+Two Met columns have no direct match in MoMA, and this is how we filled them:
+
+- **Dates:** the Met has separate begin and end years, but MoMA has a single free-text `Date` ("1896", "1976-77", "c. 1930-33"). We split it into pieces and rebuilt `start_year` and `end_year` with `case_when`; a single year gives the same start and end.
+
+- **Tags:** the Met tags its paintings with subject keywords, but MoMA has none. With our instructor's approval, we used AI to tag MoMA paintings using only the Met's keywords (see "Tagging the MoMA paintings" in the Transformations section).
+
+Keep only paintings
+
+```{r}
+moma_clean <- moma_raw |>
+  filter(Classification == "Painting")   # 2458 rows
+
+moma_clean
+```
+
+Keep only the columns of interest
+
+```{r}
+moma_clean <- moma_clean |>
+  select(
+    object_id = 'ObjectID',
+    object_name = 'Classification', 
+    title = 'Title', 
+    artist = 'Artist', 
+    nationality = 'Nationality', 
+    gender = 'Gender', 
+    date = 'Date', 
+    medium = 'Medium')
+
+moma_clean
+```
+
+Break up the date into pieces so we can build a start and end year to match the Met. We first tried doing this directly with `case_when`, but it kept throwing errors, so we split out every possible piece first and assemble them afterwards.
+
+```{r}
+moma_clean <- moma_clean |>
+  separate_wider_regex(
+    date,
+    patterns = c(
+      before = ".*?",                # text before the year, like "c. "
+      start_century = "\\d{2}",      # "19" in 1930
+      start_years = "\\d{2}",        # "30" in 1930
+      dash = "\\s*[-–]?\\s*",        # dash between years
+      end_years = "\\d*",            # "33" in 1930-33, or "1935" in 1930-1935
+      after = ".*"                   # leftover text, like "s" in "1910s"
+    ),
+    too_few = "align_start"          # don't error on rows with no or incomplete dates
+  )
+
+moma_clean
+```
+
+Build the start year from the century and year pieces: "19" and "30" become 1930.
+
+```{r}
+moma_clean <- moma_clean |>
+  mutate(start_year = as.numeric(start_century) * 100 + as.numeric(start_years))
+
+moma_clean
+```
+
+Build the end year: - a 4-digit end ("1930-1935") is used as it is - a 2-digit end ("1930-33") takes the start's century, so 1933 - no end year means the end is the same as the start
+
+```{r}
+moma_clean <- moma_clean |>
+  mutate(end_year = case_when(
+    str_length(end_years) == 4 ~ as.numeric(end_years),
+    str_length(end_years) == 2 ~ as.numeric(start_century) * 100 + as.numeric(end_years),
+    TRUE ~ start_year
+  ))
+
+moma_clean
+```
+
+If the end year is in the next century ("1898-02"), the step above gives 1802, which is before the start, so we add 100 to get 1902.
+
+```{r}
+moma_clean <- moma_clean |>
+  mutate(end_year = case_when(
+    end_year < start_year ~ end_year + 100,
+    TRUE ~ end_year
+  ))
+
+moma_clean
+```
+
+Remove paintings with no date, and paintings from 2000 onwards (outside the Conflict Catalog's years).
+
+```{r}
+moma_clean <- moma_clean |>
+  drop_na(start_year) |>
+  filter(start_year < 2000)   # 2225 rows
+
+moma_clean
+```
+
+Drop the temporary columns we made while splitting the date.
+
+```{r}
+moma_clean <- moma_clean |>
+  select(object_id, object_name, title, artist, nationality, gender, medium, start_year, end_year)
+
+moma_clean
+```
+
+
+
+Paintings by several artists list them like "Dieter Roth, Ingrid Wiener", with nationalities "(Swiss) (Austrian)" and genders "(male) (female)". As with the Met, we split them into one row per artist, then remove the brackets.
+
+```{r}
+moma_clean <- moma_clean |>
+  # split all three columns side by side: artists on ", ", nationality and gender on ") ("
+  separate_longer_delim(c(artist, nationality, gender),
+                        delim = regex(", |\\) \\(")) |>
+  # remove the remaining brackets: "(Swiss" -> "Swiss", "Austrian)" -> "Austrian"
+  separate_wider_regex(nationality,
+                       patterns = c("\\(?", nationality = "[^()]*", "\\)?")) |>
+  separate_wider_regex(gender,
+                       patterns = c("\\(?", gender = "[^()]*", "\\)?"))
+
+moma_clean
+```
+
+
+
+An empty “()” leaves "", which we turn into missing.
+
+```{r}
+
+moma_clean <- moma_clean |>
+  mutate(nationality = na_if(nationality, ""),
+         gender = na_if(gender, ""))
+
+moma_clean
+```
+
+
+Export the files for tagging MoMA paintings: the Met keyword bank, and the MoMA paintings with the details needed to tag them.
+
+```{r}
+write_csv(met_tags, "met_tag_list.csv")
+
+moma_clean |>
+  select(object_id, title, start_year, end_year, medium) |>
+  distinct() |>
+  write_csv("moma_to_tag.csv")
+```
+
+
+
+Adding the tags Claude Code assigned to MoMA paintings, using the Met's keyword bank. We join them by object_id.
+
+```{r}
+moma_ai_tags <- read_csv("moma_ai_tags.csv") |>
+  select(object_id, tags, tag_source)
+
+moma_clean <- moma_clean |>
+  left_join(moma_ai_tags, by = join_by(object_id))
+
+moma_clean
+```
+
+How many MoMA paintings got tags:
+
+```{r}
+moma_clean |>
+  distinct(object_id, tags) |>
+  count(has_tags = !is.na(tags))
+```
+
+
+### **Cleaning the Conflict Catalog:**
+
+- Keep only rows with more than 1000 fatalities
+
+- Columns to keep: Name, Start Year, End Year, TotalFatalities, Region, Decade
+
+Keep conflicts with 1,000+ deaths, then drop any without both years.
+
+```{r}
+conflict_clean <- conflict_raw |>
+  filter(TotalFatalities >= 1000) |>     # 1033 rows
+  drop_na(StartYear, EndYear)            # 1024 rows
+
+conflict_clean
+```
+
+Keep the columns of interest
+
+```{r}
+
+conflict_clean <- conflict_clean |>
+  select(common_name = 'Common Name',
+         name = 'Name',
+         start_year = 'StartYear',
+         end_year = 'EndYear',
+         total_fatalities = 'TotalFatalities',
+         region = 'Region',
+         decade = 'Decade')
+
+conflict_clean
+```
+
+Split the years off the end of the name: “France-Siam, 1892-93” becomes “France-Siam” and “1892-93”.
+
+```{r}
+
+conflict_clean <- conflict_clean |>
+  separate_wider_regex(name,
+                       patterns = c(conflict = ".*",
+                                    ",\\s*",
+                                    name_years = "\\d{4}.*"),
+                       too_few = "align_start",
+                       cols_remove = FALSE)
+
+conflict_clean
+```
+
+First we tried to split the notes on who is fighting into "country" and "actors" by splitting on the dash:
+
+*Split contents of "Name" column into 2:*
+
+- *Country: first comma-separated part goes into Country*
+
+- *Actors (i.e. people who are fighting): second comma-separated part goes into Actors*
+
+But here are multiple participating countries in many conflicts (more than two), so simply splitting on the dash will not work. There are also many extra info like "China (minority in Hebei, Shandong, Anhui, Jiangsu)".
+
+So we decided to organise the table such that:
+
+- Every conflict - participant pair has one row
+
+- Original name is still retained for context
+
+```{r}
+conflict_split <- conflict_clean |>
+  mutate(conflict_id = row_number(),   # so rows from the same conflict stay linked
+         participant = conflict) |>    # split a copy; keep the original text for context
+  
+  # 1. Split on dashes: "Muscovy-Poland, Lithuania" -> "Muscovy" / "Poland, Lithuania"
+  separate_longer_delim(participant, delim = "-") |>
+  
+  # 2. Remove notes and stray parentheses: "China (Ming)" -> "China", "(Poland" -> "Poland"
+  separate_wider_regex(participant,
+                       patterns = c(
+                         open        = "\\(?",     # an optional "(" at the start
+                         participant = "[^()]*",   # everything up to the next parenthesis
+                         note        = ".*"        # the rest: "(Ming)", ")" etc.
+                       )) |>
+  
+  # 3. Split comma lists: "Poland, Lithuania" -> "Poland" / "Lithuania"
+  separate_longer_delim(participant, delim = ",") |>
+  mutate(participant = str_trim(participant)) |>
+  filter(participant != "") |>
+  select(-open)
+
+conflict_split
+```
+
+Region mapped from *Brecke (1999), "Violent Conflicts 1400 A.D. to the Present in Different Regions of the World"*. The paper doesn't define -9; but it is used once, for World War II, so we labelled it ourselves (probably refers to multiple regions?).
+
+the link: https://peregrinosxlapaz.com/wp-content/uploads/2024/09/Brecke-PSS-1999-paper-Violent-Conflicts-1400-AD-to-the-Present.pdf
+
+```{r}
+region_lookup <- tribble(
+  ~region, ~region_name,
+  1,  "North America, Central America, and the Caribbean",
+  2,  "South America",
+  3,  "Europe west of 15°E, plus Sweden and Italy",
+  4,  "Europe east of 15°E, including the Caucasus",
+  5,  "Middle East",
+  6,  "North Africa",
+  7,  "West & Central Africa",
+  8,  "East & South Africa",
+  9,  "Central Asia",
+  10, "South Asia",
+  11, "Southeast Asia",
+  12, "East Asia",
+  -9, "Multiple regions (our label)"
+)
+
+conflict_clean <- conflict_clean |>
+  left_join(region_lookup, by = join_by(region))
+
+conflict_clean
+```
+
+## Transformations
+
+The Met & MoMA datasets now have the same schema (table below).
+
+| Common column       | Met source          | MoMA source                                  |
+|---------------------|---------------------|----------------------------------------------|
+| `museum`            | “Met” (added by us) | “MoMA” (added by us)                         |
+| `object_id`         | Object ID           | ObjectID                                     |
+| `object_name`       | Object Name         | Classification                               |
+| `title`             | Title               | Title                                        |
+| `artist`            | Artist Display Name | Artist                                       |
+| `nationality`       | Artist Nationality  | Nationality (brackets removed)               |
+| `gender`            | Artist Gender       | Gender (brackets removed)                    |
+| `start_year`        | Object Begin Date   | Date (split into start and end years)        |
+| `end_year`          | Object End Date     | Date (split into start and end years)        |
+| `medium`            | Medium              | Medium                                       |
+| `tags`              | Tags                | AI tagging with the Met's keywords           |
+| `tags_wikidata_url` | Tags Wikidata URL   | none (left empty)                            |
+| `tag_source`        | “Met” (added by us) | `moma_ai_tags.csv` (“ai” or “wikidata_depicts”) |
+
+- Adding a new column to the Met table "museum", and the values for this will be "Met" for all.
+
+```{r}
+# adding a new museum column with values "met" to the met table (to identify met paintings when we merge later)
+# Met cell: add tag_source, so both tables have the same columns for rows_append():
+met_clean <- met_clean |>
+  mutate(museum = "Met", tag_source = "Met")
+
+met_clean
+```
+
+### Tagging the MoMA paintings
+
+The Met tags each painting with subject keywords ("Skulls", "Portraits",
+"Landscapes"), but MoMA has no tags at all, so without them we couldn't measure
+morbid symbolism at MoMA. With our instructor's approval, we used Claude (AI) to
+tag the MoMA paintings, using **only** the Met's 723 keywords so both museums
+share one vocabulary.
+
+**How it worked:**
+
+1. **Context from Wikidata.** Titles alone rarely say what a painting shows, so we
+   looked up each painting on Wikidata using its MoMA object ID. 1,787 of 2,225
+   paintings (80%) were found, but only 143 (6%) had a record of what they depict,
+   and 72 (3%) had a Wikipedia summary.
+2. **Automatic matches.** Where a Wikidata "depicts" ID matched the ID of a Met
+   tag, that tag was added automatically (61 paintings).
+3. **AI judgement.** Claude read every painting's title, date, medium, artist and
+   Wikidata context, and chose tags from the Met's list. It could not invent new
+   tags, and it left a painting blank when nothing clearly fit, rather than
+   guessing from vague titles like "Untitled". The reason for every tag is
+   recorded in the `evidence` column of `moma_ai_tags.csv`.
+
+**Results:** 1,699 of 2,225 MoMA paintings (76%) got at least one tag, and 526
+(24%) were left blank, mostly untitled abstract works. "Abstraction" was by far
+the most common tag (760 times), because MoMA's paintings are mostly
+20th-century abstract art. 22 paintings received a death-related tag (Death,
+Funerals, Tombs or Skulls).
+
+**Checking the AI tags:** We checked 30 randomly chosen tagged paintings against
+their images on moma.org: **X of 30** had correct tags.
+
+```{r}
+# the 30 paintings we checked, with links to their images
+moma_ai_tags |>
+  drop_na(tags) |>
+  slice_sample(n = 30) |>
+  mutate(link = str_glue("https://www.moma.org/collection/works/{object_id}"))
+```
+
+**Limitations:**
+
+- The tags were chosen from text, not from the images, so they are less reliable
+  than the Met's, which were assigned by people looking at the paintings.
+- The Met's vocabulary limits what can be found: there is no "Mourning" or
+  "Graves" tag, so those subjects can't be counted at either museum.
+- Abstract paintings usually have no subject to be morbid about, which lowers
+  MoMA's morbid share for reasons unrelated to conflict.
+
+The full method, the scripts and the raw data are in `SCRAPING.md` and the
+`scripts/` folder of our repository.
+
+
+```{r}
+# adding a similar column with values "MoMA" to the MoMA dataset 
+
+moma_clean <- moma_clean |>
+  mutate(museum = "MoMA", tags_wikidata_url = NA_character_)
+
+moma_clean
+```
+
+- Appending the rows from the MoMA table to the Met dataset.
+
+```{r}
+museums_combined <- rows_append(met_clean, moma_clean)
+
+museums_combined
+```
+
+### Joining the countries lookup table to conflicts table
+
+We need a way to compare the artists' nationalities in the museums table to the countries in the conflict catalog. So, we need a lookup table that matches a standard, modern country name with a "raw value" that covers:
+
+- nationalities (demonyms)
+
+- common country names used in the conflict catalog
+
+- and old country names used in the museum datasets & conflict catalog (eg - Holy Roman Empire, Soviet Union, etc)
+
+```{r}
+nationality_lookup <- read_csv("nationality_lookup.csv")
+```
+
+We want to assign a "standard country" name to all the historical countries used in the conflict catalog. We will use this standard country name to compare with paintings from the museum dataset.
+
+```{r}
+lag_years <- 10   # window for how long after a conflict we want to compare paintings with conflicts 
+
+conflict_std <- conflict_split |>
+  left_join(nationality_lookup |> select(raw_value, standard_country),
+            by = join_by(participant == raw_value)) |>
+  mutate(after_end = end_year + lag_years) |> # after_end gives us the extra range after the conflict ends in which we want to see the paintings
+  select(conflict_id, conflict, participant, note, standard_country, conflict_start = start_year, conflict_end = end_year, after_end, fatalities = total_fatalities) |> # renaming columns so they don't clash with the museum table columns
+  drop_na(standard_country) #dropping ones with no match so that NA doesn't get matched with NA when joining with museum table 
+
+conflict_std
+```
+
+### Joining the countries lookup table to the museums table 
+
+We started to left join the nationalities lookup table, then realised that some were giving no matches because there is extra information written after the nationality for some rows (eg: "American, born Germany").
+
+Both present nationality & birthplace may be relevant for our analysis, but for now we are sticking to present nationality and dropping the birthplace, since the birthplace is also not consistently entered across all the artists' info. Many artists who are born elsewhere have not been logged as such. We might come back to this if we have time at the end.
+
+Removing the extras at the end of nationality:
+
+```{r}
+museums_combined <- museums_combined |>
+  # Clean the nationality to match on
+  separate_wider_regex(nationality,
+                       patterns = c(
+                         nat_main = "[^(),]*", # everything up to the comma 
+                         extra = ".*"        # the rest like ", born Germany", etc
+                       ),
+                       cols_remove = FALSE) |>  # keep the original nationality column
+  mutate(nat_main = str_trim(nat_main))
+
+museums_combined
+```
+
+Looking up the standard country and joining:
+
+```{r}
+museums_std <- museums_combined |>
+  left_join(nationality_lookup |> select(raw_value, standard_country),
+          by = join_by(nat_main == raw_value))
+
+museums_std
+```
+
+Both museums number their paintings separately, so the same `object_id` (e.g. 123) could exist at both the Met and MoMA. We create a `painting_id` that adds the museum name ("Met-123", "MoMA-123"), so every painting has a unique ID. Rows that belong to the same painting (one per artist) share the same `painting_id`.
+
+```{r}
+museums_std <- museums_std |>
+  mutate(painting_id = str_glue("{museum}-{object_id}"))
+
+museums_std
+```
+
+### Joining the conflict catalog to the museum datasets 
+
+After this join, each row in the table will be one painting-conflict match.
+
+```{r}
+painting_conflicts <- museums_std |>
+  left_join(conflict_std,
+            by = join_by(standard_country,
+                         start_year >= conflict_start,
+                         start_year <= after_end),
+            relationship = "many-to-many") |>
+  mutate(timing = case_when(
+    is.na(conflict_id)         ~ "none",     # no matching conflict
+    start_year <= conflict_end ~ "during",
+    TRUE                       ~ "after"
+  ))
+
+painting_conflicts
+```
+
+## **Is a painting morbid or not?**
+
+The country matching and the during / after / none labels were done in the Transformations section (the `timing` column in `painting_conflicts`). Here we label each painting as morbid or not, using its tags. We treat the artist's nationality as where the painting was made: this won't always be true, but it is a compromise we accept.
+
+
+
+
+We decide which Met keywords count as morbid: tags about death, dead bodies,
+killing, burial and suffering. We left out religious death scenes such as the
+Crucifixion: it adds 28 Met paintings but only 3 MoMA ones, nearly all religious
+commissions unrelated to war, so we would be measuring how much Christian art each
+museum collects. We also left out war subjects such as Battles: since we compare
+morbid art with conflicts, counting paintings *of* wars as morbid would make the
+result circular.
+
+```{r}
+morbidity <- tribble(
+  ~tag,         ~morbid_class,
+  "Skulls",     "is_morbid",
+  "Skeletons",  "is_morbid",
+  "Death",      "is_morbid",
+  "Corpses",    "is_morbid",
+  "Execution",  "is_morbid",
+  "Tombs",      "is_morbid",
+  "Coffins",    "is_morbid",
+  "Cemeteries", "is_morbid",
+  "Funerals",   "is_morbid",
+  "Suffering",  "is_morbid"
+)
+
+morbidity
+```
+
+
+A join only matches values that are exactly equal, so "Skulls" can't match
+"Men|Skulls|Candles". We first split each painting's tags into one row per tag,
+then join the morbidity table.
+
+```{r}
+painting_tags <- museums_std |>
+  # one row per painting (museums_std has one row per artist)
+  distinct(painting_id, tags) |>
+  # "Men|Skulls" -> two rows: "Men", "Skulls"
+  separate_longer_delim(tags, delim = "|") |>
+  left_join(morbidity, by = join_by(tags == tag))
+
+painting_tags
+```
+We count each painting's tags and morbid tags, then label it. Paintings with no
+tags are labelled "untagged" rather than "not_morbid", because we don't know
+what they show.
+
+```{r}
+morbid_flags <- painting_tags |>
+  group_by(painting_id) |>
+  summarize(tag_count = sum(!is.na(tags)),
+            morbid_tag_count = sum(morbid_class == "is_morbid", na.rm = TRUE)) |>
+  mutate(morbid_status = case_when(
+    tag_count == 0       ~ "untagged",
+    morbid_tag_count > 0 ~ "is_morbid",
+    TRUE                 ~ "not_morbid"
+  ))
+
+morbid_flags
+```
+
+Add the label to the painting–conflict table.
+```{r}
+painting_conflicts <- painting_conflicts |>
+  left_join(morbid_flags |> select(painting_id, morbid_status),
+            by = join_by(painting_id))
+
+painting_conflicts
+```
+
+Check how many paintings fall in each group.
+
+```{r}
+morbid_flags |>
+  separate_wider_delim(painting_id, delim = "-", names = c("museum", "object_id")) |>
+  count(museum, morbid_status)
+```
+
+
+## Analysis
+
+To test whether paintings are more morbid when conflicts happen, we compare the share of morbid paintings made during a conflict in the artist's country, within 10 years after one, and at times with no conflict.
+
+
+Each painting can match several conflicts, so we give it one timing label:
+"during" if it was painted during any conflict in the artist's country, otherwise
+"after" if it was painted within 10 years after one, otherwise "none". Paintings
+whose artist's country we couldn't identify (no nationality recorded, or a
+nationality not in our lookup table) are labelled "unknown_country": we can't
+tell whether a conflict was happening, so counting them as "none" would be wrong.
+
+```{r}
+painting_timing <- painting_conflicts |>
+  group_by(painting_id, museum) |>
+  summarize(timing = case_when(
+              all(is.na(standard_country)) ~ "unknown_country",
+              any(timing == "during")      ~ "during",
+              any(timing == "after")       ~ "after",
+              TRUE                         ~ "none"
+            ),
+            morbid_status = first(morbid_status),
+            .groups = "drop")
+
+painting_timing
+```
+
+How many paintings fall in each timing group:
+
+```{r}
+painting_timing |>
+  count(timing)
+```
+
+
+
+We leave out untagged paintings, since we don't know whether they are morbid,
+and paintings with an unknown country, since we don't know their timing. Then we
+calculate the share of morbid paintings for each timing group.
+
+```{r}
+morbid_by_timing <- painting_timing |>
+  filter(morbid_status != "untagged",
+         timing != "unknown_country") |>
+  group_by(timing) |>
+  summarize(paintings = n(),
+            morbid_paintings = sum(morbid_status == "is_morbid"),
+            morbid_share = morbid_paintings / paintings) |>
+  mutate(timing = fct(timing, levels = c("none", "during", "after")))
+
+morbid_by_timing
+```
+
+
+
+Share of morbid paintings in each timing group:
+
+```{r}
+morbid_by_timing |>
+  ggplot(aes(x = timing, y = morbid_share)) +
+  geom_col() +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Share of morbid paintings by timing relative to conflicts",
+       x = "Painted ... a conflict in the artist's country",
+       y = "Morbid paintings (%)")
+```
+
+write down what it shows here 
+
+
+# DuckDB SQL
+
+```{sql}
+# create the connection
+```
+
+### Load Source A: The Met
+
+```{sql}
+CREATE OR REPLACE TABLE met_raw AS
+SELECT *
+FROM read_csv('MetObjects.csv', sample_size = -1);
+```
+
+```{sql}
+# preview
+SELECT "Object ID", Title, "Object Date", "Object Begin Date",
+       "Object End Date", Medium, Classification
+FROM met_raw
+LIMIT 5;
+```
+
+### Load Source B: MoMA
+
+```{sql}
+CREATE OR REPLACE TABLE moma_raw AS
+SELECT *
+FROM read_csv('Artworks.csv');
+```
+
+```{sql}
+#preview
+SELECT Title, Artist, ArtistBio, Nationality, Gender, Date, Medium
+FROM moma_raw
+LIMIT 5;
+```
+
+### Load Source C: Conflict Catalog
+
+```{sql}
+CREATE OR REPLACE TABLE conflict_raw AS
+SELECT *
+FROM read_xlsx('conflict_catalog.csv');
+```
+
+```{sql}
+# preview
+SELECT *
+FROM conflict_raw
+LIMIT 5;
+```
+
+### Clean
+
+### Transform
+
+### Analysis output
+
+# Python Pandas
+
+### Load Source A: The Met
+
+```{python}
+
+met_raw = pd.read_csv("MetObjects.csv")
+
+met_raw.info()
+```
+
+```{python}
+# columns for the met
+met_cols = [
+    "Object ID", "Title", "Object Date", "Object Begin Date",
+    "Object End Date", "Medium", "Classification",
+]
+met_raw[met_cols].head(5)
+```
+
+### Load Source B: MoMA
+
+```{python}
+moma_raw = pd.read_csv("Artworks.csv")
+
+moma_raw.info()
+```
+
+```{python}
+# columns for moma
+moma_cols = [
+    "Title", "Artist", "ArtistBio", "Nationality", "Gender", "Date", "Medium",
+]
+moma_raw[moma_cols].head(5)
+```
+
+### Load Source C: Conflict Catalog
+
+```{python}
+conflict_raw = pd.read_csv("data/conflict_catalog.csv")
+
+conflict_raw.info()
+```
+
+```{python}
+conflict_raw.head(5)
+```
+
+### Clean
+
+### Transform
+
+### Analysis output
+
+# Excel Power Query
+
+<!-- Power Query can't run in Quarto: add screenshots of each step here -->
+
+### Load Source A: The Met
+
+### Load Source B: MoMA
+
+### Load Source C: Conflict Catalog
+
+### Clean and combine
+
+### Analysis output
