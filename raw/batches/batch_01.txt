@@ -1,0 +1,51 @@
+# batch 1: rows 1-50 of 2225
+33621 | Rope and People, I | 1935 | Oil on cardboard mounted on wood, with coil of rope | by:Joan Miró
+34854 | Fire in the Evening | 1929 | Oil on cardboard | by:Paul Klee
+35209 | Portrait of an Equilibrist | 1927 | Oil and collage on cardboard over wood with painted plaster border | by:Paul Klee
+36613 | Guitar | 1919 | Oil, charcoal and pinned paper on canvas | by:Pablo Picasso
+37674 | Grandmother | 1925 | Shingles, needlepoint, page from John Downame’s A Brief Concordance or... | by:Arthur Dove
+38561 | "M'Amenez-y" | 1919 | Oil and enamel paint on cardboard | by:Francis Picabia
+78283 | Untitled | 1970 | Dyed cotton mounted on muslin | d:painting by Blinky Palermo (MoMA, 650.1997)
+78294 | Daylight Savings Time | 1929 | Oil on canvas | by:Pierre Roy
+78296 | The Bather | 1885 | Oil on canvas | by:Paul Cézanne | auto:Sky|Men|Bathing | depicts:sky|man|nudity|swimsuit|standing|bathing|chestnut hair|akimbo
+78299 | Syntheses of Naples | 1930 | Oil on canvas | by:Enrico Prampolini
+78301 | Two Rabbis | 1942 | Oil on canvas | by:Jankel Adler
+78302 | Simultaneous Contrasts: Sun and Moon | 1913 | Oil on canvas | by:Robert Delaunay
+78303 | The Flame and the Diver | 1953 | Oil on canvas | by:Jean Bazaine
+78305 | Girl Wading | 1959 | Oil on canvas | by:Elmer Bischoff
+78306 | Painting, 4 | 1962 | Oil on canvas | by:Vasudeo S. Gaitonde
+78308 | The Voice | 1950 | Egg tempera and enamel on canvas | by:Barnett Newman
+78309 | Plums on a Plate | 1926 | Oil on canvas | by:Preston Dickinson
+78310 | Composition in White, Black, and Red | 1936 | Oil on canvas | by:Piet Mondrian
+78311 | Girl before a Mirror | 1932 | Oil on canvas | by:Pablo Picasso | w:Girl before a Mirror (French: Jeune fille devant un miroir) is an oil on canvas painting by Pablo Picasso, which he created in 1932. The painting is a portrait of Picasso's mistress and muse, Marie-Thérèse Walter, who is depicted standing in front of a mirror looking at her reflection. It has been in the permanent coll...
+78313 | Transparency | 1944 | Pigment on cellulose acetate on plywood panel, two sheets | by:James Edward Davis
+78315 | Woman with a Mandolin | 1937 | Oil on canvas | by:Georges Braque
+78316 | The Fitting | 1934 | Oil on canvas | by:Francisco Borès
+78318 | Murder in the Jungle | 1950 | Oil on board | by:Wilson Bigaud
+78319 | Chief | 1950 | Oil on canvas | by:Franz Kline
+78320 | Panel for Edwin R. Campbell No. 3 | 1914 | Oil on canvas | by:Vasily Kandinsky
+78322 | Delight | 1947 | Gesso and oil on canvas | by:Hans Hofmann
+78323 | Portrait of Meijer de Haan | 1889 | Oil on wood | by:Paul Gauguin | depicts:Paradise Lost|Meijer de Haan|oil lamp|Sartor Resartus
+78324 | Nell and Jeremy Sandford | 1957 | Oil on board | by:John Randall Bratby
+78325 | Plumb Line in Yellow | 1961 | Oil on canvas
+78326 | Woman in Striped Dress | 1962 | Color crayon on gesso on board
+78327 | Small Figure on Blue | 1964 | Casein on board | by:Michael Gross
+78328 | Red and Blue | 1968 | Synthetic polymer paint on shaped canvas, in three parts
+78329 | White #19 | 1994 | Oilstick, gesso, and acrylic on canvas mounted on wood | by:Glenn Ligon
+78330 | House by the Railroad | 1925 | Oil on canvas | by:Edward Hopper | auto:Railways | depicts:railway|railroad tie|Victorian house|railway track | w:House by the Railroad is a 1925 oil-on-canvas painting by the American artist Edward Hopper.
+78331 | Dr. Mayer-Hermann | 1926 | Oil, tempera, and metal leaf on wood | by:Otto Dix
+78332 | Near Avenue A | 1933 | Oil on canvas | by:Niles Spencer
+78333 | Self-Portrait with Cropped Hair | 1940 | Oil on canvas | by:Frida Kahlo | depicts:Frida Kahlo
+78335 | Panel for Edwin R. Campbell No. 1 | 1914 | Oil on canvas | by:Vasily Kandinsky
+78338 | SUM, 2 | 1959 | Synthetic resin with nails, coins, steel wool, tooth, rope, screw eyes...
+78339 | Poltergeist | 1964 | Synthetic polymer paint on shaped canvas over wood framework | by:Charles Hinman
+78340 | Generative Painting: Black, Red, Orange | 1965 | Oil on canvas | by:Eduardo A. MacEntyre
+78342 | Doorstop | 1963 | Oil on canvas with light bulbs | by:James Rosenquist
+78345 | Proletarian Victim | 1933 | Enamel on burlap | by:David Alfaro Siqueiros
+78346 | Green-Gray Goblet | 1934 | Oil on canvas | by:Emilio Pettoruti
+78347 | Red Votive Lights | 1943 | Oil on wood | by:Loren MacIver
+78348 | I See Again in Memory My Dear Udnie | 1914 | Oil on canvas | by:Francis Picabia
+78349 | Number 5-58 | 1958 | Synthetic polymer paint on canvas | by:Nassos Daphnis
+78350 | Divided Hour | 1958 | Oil on canvas | by:Antonio Corpora
+78357 | Edge of August | 1953 | Casein on board | by:Mark Tobey
+78358 | Enamored Tomcat | 1952 | Oil on canvas | by:Leonardo Cremonini

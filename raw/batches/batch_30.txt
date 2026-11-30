@@ -1,0 +1,51 @@
+# batch 30: rows 1451-1500 of 2225
+80347 | Explosion | 1917 | Oil on board | by:George Grosz
+80348 | Self-Portrait | 1943 | Oil on canvas
+80350 | Still Life with Aubergines | 1911 | Oil on canvas | by:Henri Matisse | auto:Tables|Eggplants | depicts:table|eggplant
+80354 | The Channel at Gravelines, Evening | 1890 | Oil on canvas | by:Georges Seurat | depicts:anchor|Gravelines|sailboat
+80357 | Bather | 1908-1909 | Oil on canvas | by:Pablo Picasso
+80360 | Woman Dressing Her Hair | 1940 | Oil on canvas | by:Pablo Picasso | depicts:naked woman
+80362 | Green Death | 1905 | Oil on canvas | by:Odilon Redon
+80363 | Untitled | 1968 | Synthetic polymer paint on canvas
+80365 | Fission | 1962 | Tempera on board | by:Bridget Riley
+80367 | Portrait of the Artist | 1909 | Oil on canvas | by:Jacques Villon
+80374 | Burial of a Veteran | 1936 | Oil on canvas | by:Mario Urteaga
+80378 | Piruli | 1939 | Oil on wood | by:Alfredo Zalce
+80380 | Reservist of the First Division | 1914 | Oil on canvas with collage of printed paper, postage stamp, and thermo... | by:Kazimir Malevich
+80381 | Woman with Pails: Dynamic Arrangement | 1912-1913 | Oil on canvas | by:Kazimir Malevich | depicts:peasant
+80382 | The Bathroom | 1932 | Oil on canvas | by:Pierre Bonnard
+80383 | Painterly Realism of a Boy with a Knapsack - Color Masses in the Fourth Dimension | 1915 | Oil on canvas | by:Kazimir Malevich
+80385 | Suprematist Composition: White on White | 1918 | Oil on canvas | by:Kazimir Malevich | depicts:square | w:Suprematist Composition: White on White (1918) is an abstract oil-on-canvas painting by Kazimir Malevich. It is one of the more well-known examples of the Russian Suprematism movement, painted the year after the October Revolution. The white square is one of the Malevich's three suprematist squares, the other two being...
+80387 | Suprematist Painting | 1916-1917 | Oil on canvas | by:Kazimir Malevich
+80388 | The City | 1919 | Oil on canvas | by:Fernand Léger (MoMA)
+80389 | Portrait of Enric Cristòfol Ricart | 1917 | Oil and pasted paper on canvas | by:Joan Miró
+80391 | Woman's Head | 1908 | Oil on canvas | by:Pablo Picasso
+80393 | Woman Plaiting Her Hair | 1906 | Oil on canvas | by:Pablo Picasso
+80394 | Woman with Pears | 1909 | Oil on canvas | by:Pablo Picasso | depicts:Fernande Olivier
+80396 | Woman in an Armchair | 1941 | Oil on canvas | by:Pablo Picasso
+80397 | Self-Portrait | 1996 | Oil on linen | by:Gerhard Richter | depicts:Gerhard Richter
+80399 | Man in a Green Coat | 1921 | Oil on canvas | by:Chaim Soutine
+80407 | Swimmer Lost at Night (For Tom Hess) | 1978 | Silkscreen on baked-enamel-on-steel units, in two parts, each composed...
+80409 | Untitled (Landscape) | 1924 | Oil on canvas | by:Auguste Herbin
+80410 | Mask of Fear | 1932 | Oil on burlap | by:Paul Klee
+80411 | Firuzabad | 1970 | Synthetic polymer paint on canvas
+80412 | Girl at the Piano | 1912-1914 | Oil on canvas | by:Jacques Villon
+80413 | Two Sisters | 1944 | Oil, enamel, pencil, charcoal, and casein on board | by:John D. (Ivan Dombrowski) Graham
+80414 | Woman Walks into Bar - Is Raped by Four Men on the Pool Table - While 20 Watch | 1983 | Mixed media | by:Sue Coe
+80417 | Venus I | 1960 | Oil on canvas
+80418 | Capitol City | 1978 | Oil on canvas
+80419 | The Song of Love | 1914 | Oil on canvas | by:Giorgio de Chirico | auto:Sculpture | depicts:ball|glove|steam locomotive|sculpture | w:The Song of Love is a 1914 painting by Italian metaphysical painter Giorgio de Chirico. It is one of the most famous works by Chirico and an early example of his pre-surrealist style, though it was painted ten years before the movement was "founded" by André Breton in 1924.
+80420 | PR | 1967 | Acrylic on canvas | by:Dan Christensen
+80421 | Distant Warmth | 1978 | Acrylic on canvas
+80422 | Ocean Park 115 | 1979 | Oil on canvas | by:Richard Diebenkorn
+80423 | Guitar and Glasses | 1914 | Cut-and-pasted papers, gouache, and crayon on canvas | by:Juan Gris
+80424 | The Sideboard | 1917 | Oil on plywood | by:Juan Gris
+80425 | Woman with a Book | 1923 | Oil on canvas | by:Fernand Léger | auto:Women | depicts:woman
+80428 | The Onyx of Electra | 1944 | Oil on canvas | by:Roberto Matta
+80430 | Girl with a Mandolin (Fanny Tellier) | 1910 | Oil on canvas | by:Pablo Picasso | w:Girl with a Mandolin (Fanny Tellier) is a 1910 Cubist painting by Pablo Picasso. The artwork was one of Picasso’s early Analytic Cubist creations, through which he aimed to reduce organic forms to geometric shapes. It shows the model Fanny Tellier in the nude, with her hands on a mandolin. Tellier volunteered to model ...
+80432 | Interior with a Girl Drawing | 1935 | Oil on canvas | by:Pablo Picasso
+80434 | Still Life: "Job" | 1916 | Oil and sand on canvas | by:Pablo Picasso
+80436 | Student with a Pipe | 1913 | Oil, gouache, cut-and-pasted paper, gesso, sand, and charcoal on canva... | by:Pablo Picasso
+80438 | Beautiful Painting with Color | 1978 | Oil and pencil on canvas, six panels
+80439 | Maquette for Bulal-chashm | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps
+80440 | Maquette for Harēwa | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps

@@ -1,0 +1,51 @@
+# batch 36: rows 1751-1800 of 2225
+91004 | Large Check: 3 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91005 | Large Check: 4 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91006 | Large Check: 5 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91007 | Large Check: 6 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91008 | Large Check: 7 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91009 | Large Check: 8 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91011 | Large Check: 9 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91012 | Large Check: 10 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91013 | Large Check: 11 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91015 | Large Check: 12 | 1987 | Casein and wax on mahogany | by:Sherrie Levine
+91518 | Color Structure | 1930 | Oil on canvas | by:Joaquín Torres-García
+91766 | Craig | 1997 | Oil on canvas | by:Elizabeth Peyton
+91770 | Neoconcrete Relief | 1960 | Oil on wood | by:Hélio Oiticica
+91772 | Woman of the River | 1939 | Oil on canvas | by:Armando Reverón
+91774 | Construction in White and Black | 1938 | Glue tempera on cardboard mounted on wood | by:Joaquín Torres-García
+91775 | Large Still Life | 1963 | Oil on canvas | by:Richard Diebenkorn
+91781 | Lawn Party | 1965 | Oil on canvas | by:Alex Katz
+91782 | Pink Snow | 1991 | Oil on canvas | by:Peter Doig
+91784 | Wrist Corsage | 1996 | Oil on linen | by:Lisa Yuskavage
+93354 | More than You Know | 1983 | Oil on canvas, nine panels | by:Elizabeth Murray
+94503 | Solitude-Funnel | 1921 | Oil, enamel, cut-and-pasted papers, ink, and pencil on canvas
+95061 | I Still Use Brushes | 1969 | Brushes embedded in plastic, in acrylic box | by:Arman
+95064 | Expansion in Four Directions | 1961-1962 | Synthetic polymer paint on canvas | by:Max Bill
+95069 | Portrait of Igor Stravinsky | 1914 | Oil on canvas | by:Albert Gleizes | depicts:Igor Stravinsky
+95077 | Meditation of the Painter | 1943 | Oil on canvas | by:André Masson
+95086 | He Did What He Wanted | 1927 | Oil on canvas | by:Yves Tanguy
+95227 | Return I | 1964-1965 | Oil on canvas | by:Brice Marden
+95259 | Couplet IV | 1988-1989 | Oil on linen | by:Brice Marden
+95292 | Lethykos (for Tonto) | 1976 | Oil and beeswax on canvas, four panels | by:Brice Marden
+97946 | Between White | 1964 | Oil on canvas | by:Kenzo Okada
+98633 | Blue About | 1983 | Oil on linen | by:Bridget Riley
+98637 | The Duel | 1963 | Synthetic polymer paint on canvas | by:Julian Stanczak
+98638 | Ringaround Arosie | 1965 | Pencil, acetone, varnish, enamel paint, ink, and cloth covered electri... | by:Eva Hesse
+98673 | Rebus | 1955 | Oil, alkyd paint, pencil, crayon, pastel, cut-and-pasted printed and p... | by:Robert Rauschenberg
+99391 | Seated Woman Being Served Tea by Standing Companion | 1963 | Oil on canvas | by:David Hockney
+100187 | Three Women | 1963 | Synthetic polymer paint on board with metal frame | by:Richard Artschwager
+100188 | Johnson Wax Building | 1974 | Acrylic on board with metal frame | by:Richard Artschwager | depicts:Johnson Wax Headquarters
+100189 | Splatter Table | 1997-1998 | Synthetic polymer paint and formica on wood with metal plate, five par... | by:Richard Artschwager
+100190 | Rhapsody | 1975-1976 | Enamel on steel, 987 plates | by:Jennifer Bartlett
+100197 | Belfast | 1981 | Oil on canvas | by:Jake Berthot
+100199 | Room | 1979 | Oil on canvas | by:Jake Berthot
+100203 | Greenpoint | 1971 | Synthetic polymer paint on canvas | by:Jake Berthot
+100204 | Anawanda | 1985 | Oil on linen | by:Jake Berthot
+100205 | April '59 Ronco | 1959 | Oil on canvas | by:Julius Bissier
+100206 | 7.XI.57 | 1957 | Egg and oil on canvas | by:Julius Bissier
+100207 | 28-Sep-57 | 1957 | Egg and oil on canvas | by:Julius Bissier
+100222 | Gun with Hand #1 | 1964 | Oil on canvas | by:Vija Celmins
+100223 | Flying Fortress | 1966 | Oil on canvas | by:Vija Celmins
+100228 | Breaking | 1984 | Mixed media on canvas | by:Sue Coe
+100241 | Gladiators | 1940 | Oil and pencil on canvas | by:Philip Guston

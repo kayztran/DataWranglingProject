@@ -1,0 +1,51 @@
+# batch 33: rows 1601-1650 of 2225
+80557 | Desert | 1940 | Oil on canvas | by:Richard Pousette-Dart
+80558 | Fugue Number 2 | 1943 | Oil and sand on canvas | by:Richard Pousette-Dart
+80559 | Number 43 (Abstract Painting, Yellow) | 1947 | Oil on canvas | by:Ad Reinhardt
+80560 | Number 22 | 1949 | Oil on canvas | by:Ad Reinhardt
+80561 | Number 111 | 1949 | Oil on canvas | by:Ad Reinhardt
+80564 | No. 5/No. 24 | 1948 | Oil on canvas | by:Mark Rothko
+80565 | No. 1 (Untitled) | 1948 | Oil on canvas | by:Mark Rothko
+80566 | No. 5/No. 22 | 1950 | Oil on canvas | by:Mark Rothko
+80567 | Anitou | 1958 | Oil on canvas | by:Leon Polk Smith
+80569 | Birth of a Sailboat | 1946 | Oil on canvas | by:Marcel Jean
+80570 | Wasp and Pear | 1929 | Oil on canvas | by:Gerald Murphy
+80571 | Study for Totem Landscape of My Childhood | 1937 | Oil on canvas | by:Wolfgang Paalen
+80572 | Vite! Vite! | 1926 | Oil on wood | by:Yves Tanguy
+80573 | Black, Red, and White | 1962 | Oil on canvas | by:Jack Youngerman
+80574 | The Wild | 1950 | Oil on canvas | by:Barnett Newman
+80575 | Untitled (Western Scene) | 1930-1933 | Oil and crayon on wooden cigar box | by:Jackson Pollock
+80576 | Wooden Room | 1972 | Charcoal and oil on burlap | by:Anselm Kiefer
+80577 | Ten-Foot Flowers | 1967 | Silkscreen ink on synthetic polymer paint on canvas | by:Andy Warhol
+80580 | Study of a Baboon | 1953 | Oil on canvas | by:Francis Bacon
+80581 | Study for Portrait, Number IV (After the Life Mask of William Blake) | 1956 | Oil on canvas | by:Francis Bacon
+80582 | The Street | 1933 | Oil on canvas | by:Balthus (Baltusz Klossowski de Rola)
+80583 | The Cart | 1930 | Oil on board | by:Eugene Berman
+80584 | Memory of Ischia | 1931 | Oil on canvas | by:Eugene Berman
+80585 | Key West Beach | 1940 | Oil on canvas | by:Peter Blume
+80586 | Grapes | 1928 | Oil on canvas | by:Pierre Bonnard
+80587 | The Enigma of a Day | 1914 | Oil on canvas | by:Giorgio de Chirico
+80588 | The Duo | 1914-1915 | Oil on canvas | by:Giorgio de Chirico
+80589 | The Seer | 1914-1915 | Oil on canvas | by:Giorgio de Chirico | depicts:mannequin|blackboard
+80590 | The Amusements of a Young Girl | 1915 | Oil on canvas | by:Giorgio de Chirico
+80591 | The Faithful Servitor | 1916 | Oil on canvas | by:Giorgio de Chirico
+80592 | Debris of an Automobile Giving Birth to a Blind Horse Biting a Telephone | 1938 | Oil on canvas | by:Salvador Dalí
+80593 | My Cart, My Garden | 1955 | Oil on canvas | by:Jean Dubuffet
+80594 | Coffee Thyme | 1977 | Acrylic and cut canvas on canvas | by:Sam Gilliam
+80595 | Comet | 1974 | Oil on canvas | by:Ron Gorchov
+80596 | Mussel Gatherers at High Tide | 1937 | Oil on canvas | by:Leonid (Leonid Berman)
+80597 | The Quarriers | 1930 | Oil on canvas | by:Leonid (Leonid Berman)
+80598 | Tree | 1945 | Oil on canvas
+80599 | Skylight | 1948 | Oil on canvas
+80600 | Think | 1964 | Oil on canvas | by:William Copley
+80601 | Martigues | 1908-1909 | Oil on canvas | by:André Derain | depicts:Martigues
+80602 | Here, Sir Fire, Eat! | 1942 | Oil on canvas | by:Roberto Matta
+80603 | Portrait of Mistress Mills in 1750 | 1929 | Oil on canvas | by:Joan Miró
+80604 | Self-Portrait I | 1937 | Pencil, crayon, and oil on canvas | by:Joan Miró | depicts:Joan Miró
+80607 | Still Life | 1949 | Oil on canvas | d:painting by Giorgio Morandi (MoMA, 1240.1979)
+80608 | Square Motif in Brown, White, Black, Blue, and Ochre | 1948 | Paper collage and oil on canvas
+80609 | Nude Seated on a Rock | 1921 | Oil on wood | by:Pablo Picasso
+80611 | The Sigh | 1923 | Oil and charcoal on canvas | by:Pablo Picasso
+80612 | "For Greg" | 1977-1978 | Oil on canvas, two panels
+80614 | Watching the Clock | 1958 | Oil on canvas | by:Kay Sage
+80615 | Dunes | 1935 | Oil on canvas, mounted on board | by:Augustus Vincent Tack

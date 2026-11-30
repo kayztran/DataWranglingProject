@@ -1,0 +1,51 @@
+# batch 13: rows 601-650 of 2225
+79119 | Girl Attacked by a Strange Bird | 1947 | Oil on canvas | by:Rufino Tamayo
+79121 | Flowers by the Sea | 1965 | Oil on board | by:Fairfield Porter
+79122 | Head | 1977 | Oil on canvas | d:painting by Philip Guston (MoMA, 200.1992)
+79123 | The Goat Wagon | 1992 | Synthetic polymer paint on printed fabric | by:Sigmar Polke
+79124 | Dance (I) | 1909 | Oil on canvas | by:Henri Matisse
+79125 | Birth of a Personage | 1965 | Oil and tempera on board | by:Emilio Rodríguez-Larrain
+79127 | Untitled | 1965 | Oil on linen | d:painting by Robert Ryman (MoMA, 201.1996)
+79128 | Convert | 1988 | Acrylic on cotton canvas mounted on fiberglass with wood | by:Robert Ryman
+79129 | The Subway | 1928 | Oil on canvas | by:José Clemente Orozco
+79130 | First Light | 1928 | Oil on canvas | by:Joseph Stella
+79131 | No! | 1981 | Oil stick and pastel on paper mounted on aluminum panels, in two parts | by:Gino De Dominicis
+79135 | Untitled | 1982 | Acrylic with canvas collage mounted on canvas | by:Joseph Glasco (1982) | depicts:abstract art
+79136 | Untitled | 1960-1961 | Oil and nails on board, three parts | by:Ronald Bladen
+79137 | Blue/Black Five-Panel Zone Painting | 1998 | Synthetic polymer paint and black pencil on canvas, five panels | by:Robert Mangold
+79141 | Factum II | 1957 | Oil, ink, pencil, crayon, paper, fabric, newspaper, printed reproducti... | by:Robert Rauschenberg
+79143 | South Orange | 1981-1982 | Synthetic polymer paint and modeling paste on canvas mounted on wood | by:Ralph Humphrey
+79144 | Self-Portrait | 1950 | Oil on canvas | by:Jacques Villon | depicts:Jacques Villon
+79146 | Collective Suicide | 1936 | Lacquer on wood with applied sections | by:David Alfaro Siqueiros
+79147 | Unmade Bed | 1968 | Oil on canvas | by:Joe Goode
+79149 | Winter | 1929 | Oil on canvas | by:Eugene Berman
+79153 | Portrait of a Man in a Late Nineteenth-Century Frame | 1950 | Oil on canvas with wood frame | by:Joan Miró
+79154 | Parachiffre XLIV | 1975 | Vinyl paint and synthetic polymer paint on paper, mounted on canvas
+79156 | Progression 49 | 1970 | Strips of layered matboard on painted wood
+79157 | I am an American... Uneasy Dreams | 1981 | Oil on canvas
+79158 | The Red Sea | 1984-1985 | Oil, lead, woodcut, photograph, and shellac on canvas | by:Anselm Kiefer
+79160 | End of the Street | 1936 | Oil on canvas | by:Onofrio A. Pacenza
+79161 | Schwenk | 1959 | Oil on canvas | by:Fairfield Porter
+79162 | Gaea | 1966 | Oil on canvas | by:Lee Krasner
+79163 | Welkom | 1982 | Aluminum hollow core panel relief, with folded papers and glue, in six... | by:Frank Stella
+79164 | The Studio | 1927-1928 | Oil on canvas | by:Pablo Picasso
+79166 | Color Perspective | 1922 | Oil on canvas | d:painting by Jacques Villon (MoMA, 213.1953)
+79167 | Robbe-Grillet Cleansing Every Object in Sight | 1981 | Oil on canvas with crayon | by:Mark Tansey
+79168 | Russet | 1958 | Synthetic polymer paint on canvas | by:Morris Louis
+79170 | Self-Portrait | 1997 | Oil on canvas | depicts:Chuck Close | d:painting by Chuck Close (MoMA, 215.2000)
+79171 | Great American Nude, 47 | 1963 | Acrylic with cut-and-pasted paper and fabric on wood panel | by:Tom Wesselmann
+79172 | Mint (Hoarfrost) | 1974 | Solvent transfer, fabric, paper, and envelope on fabric | by:Robert Rauschenberg
+79173 | Apache (Man on Horseback) | 1875 | Oil over traces of black chalk on tan cardstock mounted on canvas | by:Odilon Redon
+79174 | Landscape, Milpa Alta | 1924 | Oil on canvas | by:Jean Charlot
+79175 | Apache (Man on Horseback II) | 1875 | Oil on tan wove paper mounted on tan board | by:Odilon Redon
+79176 | Apparition | 1905 | Oil on wood panel with wood cradle at top and bottom | by:Odilon Redon (1905)
+79177 | Trees in Bièvres | 1900 | Oil on canvas | by:Odilon Redon
+79178 | Extinction of Useless Lights | 1927 | Oil on canvas | by:Yves Tanguy
+79179 | Trees in the Blue Sky | 1883 | Oil over traces of graphite on light-brown wove paper mounted on board | by:Odilon Redon | auto:Trees | depicts:tree
+79180 | Fishing Boat | 1875 | Oil on canvas mounted on canvas | by:Odilon Redon
+79181 | The Conquest of the Air | 1913 | Oil on canvas | by:Roger de La Fresnaye
+79182 | The Chariot of Apollo | 1912 | Oil on canvas | by:Odilon Redon (1912) | auto:Butterflies | depicts:butterfly
+79183 | Space Modulator L3 | 1936 | Oil on perforated zinc and board, with glass-headed pins | by:László Moholy-Nagy
+79184 | On the Art of Writing. On the Writing of Art | 1968 | Painted photographic canvas on cut-out boards, in two parts | by:Marcel Broodthaers
+79185 | Jacob and the Angel | 1907 | Oil on board | by:Odilon Redon | depicts:Jacob wrestling with the angel
+79186 | The Gates of the City, Nightfall | 1937 | Oil on canvas | by:Eugene Berman

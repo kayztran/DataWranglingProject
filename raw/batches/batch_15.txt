@@ -1,0 +1,51 @@
+# batch 15: rows 701-750 of 2225
+79252 | Vitebsk-Harar | 1984 | Oil on canvas and iron | by:Enzo Cucchi
+79253 | Composition in Brown and Gray | 1913 | Oil on canvas | by:Piet Mondrian
+79254 | The Japanese Footbridge | 1920-1922 | Oil on canvas | by:Claude Monet | auto:Bridges|Leaves|Ponds | depicts:bridge|leaf|Wisteria floribunda|artificial pond
+79255 | Ring | 1968 | Polyester resin and fiberglass | by:Ron Davis
+79256 | Truncated View of the Broekzijder Mill on the Gein, Wings Facing West | 1902-1903 | Oil on canvas mounted on cardboard | by:Piet Mondrian | depicts:Broekzijder molen
+79260 | Double-Bar, Grey (Green Line) | 1968 | Oil on canvas
+79262 | Hudson | 1968 | Synthetic polymer paint on canvas | by:Ralph Humphrey
+79263 | The Living Room | 1942 | Oil on canvas | by:Balthus (Baltusz Klossowski de Rola)
+79265 | Abstract Painting | 1957 | Oil on canvas | d:painting by Ad Reinhardt (MoMA, 246.1969)
+79266 | Qualm | 1954 | Oil on canvas | by:James Brooks
+79267 | The Menaced Assassin | 1927 | Oil on canvas | by:René Magritte | auto:Mountains|Tables|Chairs|Corpses | depicts:mountain|table|chair|corpse|necktie|overcoat|club|tablecloth|phonograph|suitcase|moulding|bowler hat|balustrade|net|fedora|divan | w:The Menaced Assassin is a 1927 oil-on-canvas painting by Belgian surrealist artist René Magritte. It is held at the Museum of Modern Art, in New York.
+79268 | Two Edges | 1948 | Oil on canvas | by:Barnett Newman
+79269 | Suprematist Composition: Airplane Flying | 1915 | Oil on canvas | by:Kazimir Malevich
+79270 | Night Windows | 1928 | Oil on canvas | by:Edward Hopper | auto:Women|Windows | depicts:woman|window|apartment|wall|curtain|radiator
+79271 | Number 3 | 1953 | Oil on canvas | by:Kenzo Okada
+79275 | The Yellow Book | 1952 | Oil and tempera on canvas | by:Afro (Afro Basaldella)
+79276 | Flute Player | 1938 | Oil on canvas | by:Reuven Rubin
+79277 | The Dream | 1910 | Oil on canvas | by:Henri Rousseau | auto:Lions|Moon|Women|Flowers|Plants|Bananas|Monkeys|Birds|Elephants|Flutes|Couches | depicts:lion|Moon|woman|flower|plant|banana|monkey|bird|elephant|flute|couch|Sansevieria|snake charmer|jungle|fruit | w:The Dream is a large oil-on-canvas painting created by Henri Rousseau in 1910, one of more than 25 Rousseau paintings with a jungle theme. His last completed work, it was first exhibited at the Salon des Indépendants from 18 March to 1 May 1910, a few months before his death on 2 September 1910. Rousseau's earlier work...
+79278 | The Riot | 1911 | Oil on canvas | by:Umberto Boccioni
+79280 | Woman in a Red Hat | 1947 | Oil on canvas | by:Robert MacBryde
+79281 | Natalie Paley | 1931 | Oil on canvas | by:Pavel Tchelitchew
+79282 | Incident 13 R | 1953 | Tempera on canvas | by:Edmondo Bacci
+79284 | The Nun | 1914 | Oil on cardboard | by:Otto Dix
+79285 | Study for Portrait VII | 1953 | Oil on canvas | by:Francis Bacon
+79286 | Nova | 1965 | Synthetic polymer paint on canvas | by:Howard Mehring
+79289 | Self-Portrait with a Cigarette | 1923 | Oil on canvas | by:Max Beckmann | depicts:Max Beckmann
+79290 | Lejos de Socorro | 1957 | Oil, enamel, and bronze paint on canvas | by:Edward Corbett
+79291 | Pullet | 1963 | Oil and enamel on canvas | by:Luis Fernando Benedit
+79292 | Of Previous Dissipations | 1974 | Oil on wood with celastic | by:Ree Morton
+79293 | Two Children Are Threatened by a Nightingale (Deux Enfants sont menacés par un rossignol) | 1924 | Oil with painted wood elements and cut-and-pasted printed paper on woo... | by:Max Ernst
+79294 | The Good Samaritan | 1930 | Oil on canvas | by:Eugene Berman
+79296 | Seven Minus Twenty-One Equals Seven | 1966 | Oil on canvas | by:Marina Stern
+79297 | Portrait of Annette | 1949 | Oil on canvas | by:Alberto Giacometti
+79298 | OOF | 1962 | Oil on canvas | by:Edward Ruscha
+79300 | Composition C | 1920 | Oil on canvas | d:painting by Piet Mondrian, Museum of Modern Art
+79301 | Winter | 1956 | Oil, sawdust, and gauze on board | by:Sandra Blow
+79302 | Uprising | 1910 | Oil on canvas | by:Lyonel Feininger
+79303 | Standing Figure | 1949 | Oil on canvas | by:Alberto Giacometti
+79304 | Verdure | 1950 | Virteous enamel on steel | by:Stefan Knapp
+79305 | Viaduct | 1920 | Oil on canvas | by:Lyonel Feininger
+79307 | Manhattan, I | 1940 | Oil on canvas | by:Lyonel Feininger
+79309 | Battle of Fishes | 1926 | Sand, gesso, oil, pencil, and charcoal on canvas | by:André Masson
+79310 | Untitled | 1964 | Oil on canvas | by:Kirsten Kraa
+79312 | Still Life | 1920 | Oil on canvas | by:Le Corbusier (Charles-Édouard Jeanneret)
+79313 | Forces | 1921 | Oil on canvas | by:Erich Buchholz
+79314 | Volos | 1971 | Oil on canvas, triptych | by:Norman Bluhm
+79316 | The Nymph Echo ( La Nymphe Écho) | 1936 | Oil on canvas | by:Max Ernst
+79318 | Portrait of Suba | 1944 | Oil on canvas | by:Julian E. Levi
+79319 | In Fourteenth Street | 1934 | Egg tempera on board | by:Reginald Marsh
+79320 | Cleopatra Flesh | 1962 | Synthetic polymer paint on canvas | by:Jules Olitski

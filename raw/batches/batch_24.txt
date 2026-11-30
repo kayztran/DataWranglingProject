@@ -1,0 +1,51 @@
+# batch 24: rows 1151-1200 of 2225
+79864 | Summer | 1985 | Encaustic on canvas | by:Jasper Johns
+79865 | The City Rises | 1910 | Oil on canvas | by:Umberto Boccioni | auto:Horses|Men|Buildings | depicts:human|horse|man|wheelbarrow|building | w:The City Rises (1910) is an oil painting by the Italian painter, Umberto Boccioni. It was his first major Futurist work.
+79866 | Goldfish and Palette | 1914 | Oil on canvas | by:Henri Matisse
+79867 | Optical Number 9 | 1964 | Oil and synthetic polymer paint on canvas
+79868 | Alniam | 1964 | Synthetic polymer paint on canvas | by:Paul Feeley
+79869 | Nabaye Tabastan for L.T. & R. | 1974 | Oil, pencil, and metalic paint on canvas | by:Pat Steir
+79870 | Untitled XIX | 1977 | Oil on canvas | by:Willem de Kooning
+79872 | Still Life after Jan Davidsz. de Heem's "La Desserte" | 1915 | Oil on canvas | by:Henri Matisse
+79873 | The City | 1950-1951 | Oil on canvas | by:Maria Helena Vieira da Silva
+79874 | Spatial Concept: Expectation | 1960 | Slashed canvas and gauze | d:painting by Lucio Fontana (MoMA, 508.1970)
+79875 | Gray Scrambled Double Square | 1964 | Alkyd on canvas | by:Frank Stella
+79876 | Untitled V | 1982 | Oil on canvas | by:Willem de Kooning
+79877 | Untitled | 1980 | Oil on canvas | by:James Rosenquist
+79878 | My Mother Reading the Newspaper | 1922 | Oil on canvas on board | by:Ivo Pannaggi
+79879 | Trafalgar Square | 1939-1943 | Oil on canvas | by:Piet Mondrian
+79880 | Lady Dog Lizard | 1985 | Oil on canvas, two panels | by:James Rosenquist
+79881 | Carnival | 1949 | Oil on canvas | by:Alton Pickens
+79882 | The Wedding | 1925 | Oil on canvas | by:Louis Vivin
+79885 | S&H Green Stamps | 1962 | Silkscreen ink on synthetic polymer paint on canvas | by:Andy Warhol
+79888 | Garden II | 1974 | Acrylic and charcoal on board, three panels | by:Richard Artschwager
+79889 | Self-Portrait | 1966 | Silkscreen ink on synthetic polymer paint on nine canvases | by:Andy Warhol | depicts:Andy Warhol
+79891 | Red Bird | 1964 | Acrylic and colored pencil on canvas | by:Agnes Martin
+79892 | With My Back to the World | 1997 | Acrylic on canvas, six panels | by:Agnes Martin
+79893 | Red and Black | 1952 | Oil and egg tempera on canvas | by:Roger Bissière
+79895 | Seated Woman | 1927 | Oil on wood | by:Pablo Picasso (1927)
+79897 | Document | 1963 | Typed and notarized statement on paper and sheet of lead mounted in im... | by:Robert Morris
+79905 | Repetitious Visitation | 1987 | Oil on canvas | by:Ross Bleckner
+79907 | Untitled | 1977 | Pigment, powdered metals, and glass on canvas
+79909 | Numinous I | 1977-1978 | Synthetic polymer paint, oil, powdered chalk and pigment, and canvas a...
+79910 | What Is Painting | 1966-1968 | Acrylic on canvas | by:John Baldessari
+79913 | Kappa I | 1976 | Acrylic on canvas | by:Jack Whitten
+79914 | Upside Down Ada | 1965 | Oil on linen | by:Alex Katz
+79916 | Keeper | 1987 | Oil on canvas | by:Annette Lemieux
+79917 | Untitled | 1942 | Oil on incised and flawed plexiglass | by:László Moholy-Nagy
+79918 | Wald-Variation III | 1989 | Oil on canvas | by:Per Kirkeby
+79920 | Campbell's Soup | 1966 | Felt
+79921 | Onement III | 1949 | Oil on canvas | by:Barnett Newman
+79922 | Agapanthus | 1914-1926 | Oil on canvas | by:Claude Monet
+79925 | VI:XXXII | 1966 | Vinyl lacquer paint on shaped canvases, six parts | by:David Novros
+79926 | Slims | 1987 | Oil on canvas
+79927 | Phantasy II | 1946 | Oil on canvas | by:Norman Lewis
+79928 | Woman in an Armchair | 1961-1962 | Oil on canvas | d:painting by Pablo Picasso (MoMA, 529.1964) 1961-1962
+79929 | Untitled | 1949 | Oil on canvas | by:Norman Lewis
+79931 | Flowers | 1927 | Oil on canvas | by:Jean Fautrier
+79933 | The Lovers | 1928 | Oil on canvas | by:René Magritte | w:The Lovers is a surrealist painting by René Magritte, made in Paris in 1928. It is the first in a series of four variations, depicting two people kissing passionately with each of their faces covered in a white cloth. The barrier of fabric transforms an act of passion, such as a kiss, into an act of frustration, repres...
+79937 | Untitled | 1967 | Synthetic polymer paint on canvas, in five parts | by:David Prentice
+79938 | Tournament | 1951 | Oil on canvas | by:Adolph Gottlieb
+79939 | Untitled (Orange Painting) | 1955 | Oil on canvas | by:Robert Ryman
+79942 | Gothic | 1944 | Oil on canvas | by:Jackson Pollock
+79944 | Portrait of My Mother | 1925 | Oil on canvas | by:Florine Stettheimer

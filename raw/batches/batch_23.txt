@@ -1,0 +1,51 @@
+# batch 23: rows 1101-1150 of 2225
+79797 | Harbor Number 1 | 1957 | Oil on canvas | by:Agnes Martin
+79798 | Zapatistas | 1931 | Oil on canvas | by:José Clemente Orozco
+79799 | With My Shadow | 1928 | Oil on canvas | by:Yves Tanguy
+79800 | Thalass Mystery #10 | 1978 | Acrylic on canvas
+79801 | Willows | 1940 | Oil on canvas | by:Arthur Dove
+79802 | The Starry Night | 1889 | Oil on canvas | by:Vincent van Gogh | auto:Moon|Sky|Clouds|Night|Cypresses | depicts:Moon|star|sky|cloud|Saint-Rémy-de-Provence|night|Cupressus|Alpilles | w:The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an imaginary village. It has been in the permanent collect...
+79803 | Painted Shirt | 1990 | Oil on fabric | by:Hermann Nitsch
+79805 | F-111 | 1964-1965 | Oil on canvas with aluminum, twenty-three sections | by:James Rosenquist
+79806 | Empress of India | 1965 | Metallic powder in polymer emulsion paint on canvas | by:Frank Stella
+79807 | The Heritage IV | 1996 | Oil on canvas | by:Luc Tuymans
+79809 | Campbell's Soup Cans | 1962 | Acrylic with metallic enamel paint on canvas, 32 panels | by:Andy Warhol | depicts:can|Campbell's | w:Campbell's Soup Cans is a series of 32 paintings produced by American artist Andy Warhol between 1961 and 1962. Each painting depicts a different variety of Campbell's soup cans in a uniform 20-by-16-inch format. First exhibited in July 1962 at the Ferus Gallery in Los Angeles, the pop art works challenged traditional ...
+79810 | Woman I | 1950-1952 | Oil and metallic paint on canvas | by:Willem de Kooning | w:Woman I is a 1950 abstract expressionist painting by American artist Willem de Kooning. The work is in the collection of the Museum of Modern Art, in New York.
+79812 | View from the Dunes with Beach and Piers, Domburg | 1909 | Oil and pencil on cardboard | by:Piet Mondriaan | depicts:Domburg
+79813 | Multiplication | 1941 | Oil on canvas | by:Mario Sironi
+79814 | Harlem | 1952 | Tempera on canvas over board | by:Karl Zerbe
+79815 | Church Vestments (chasuble, stole, maniple, chalice veil, burse) | 1950 | Silk with appliqué of silk satin, shantung, and velvet, lined
+79816 | Composition No. II, with Red and Blue | 1929 | Oil on canvas | by:Piet Mondrian
+79818 | Bones on the Table | 1939 | Oil on canvas | by:Kurt Roesch
+79820 | The Sob | 1939 | Enamel on board | by:David Alfaro Siqueiros
+79821 | Isadora Duncan | 1927 | Oil on canvas | by:Abraham Walkowitz | depicts:Isadora Duncana
+79822 | Painting 2 | 1954 | Oil on canvas | by:Giorgio Cavallon
+79823 | Garden in Sochi | 1943 | Oil on canvas | by:Arshile Gorky
+79824 | Agriaki | 1959 | Oil on canvas
+79825 | Primary Light Group: Red, Green, Blue | 1964-1965 | Oil and acrylic on canvas, three panels | by:Jo Baer
+79827 | Moby Dick | 1957-1958 | Oil on canvas | by:Sam Francis
+79828 | Composition | 1937 | Etched and colored plaster with intaglio | by:John Ferren
+79829 | Two | 1984 | Synthetic polymer paint on canvas, in two parts
+79831 | Study for Galaxy (Horse) | 1954 | Oil and enamel on three wood panels
+79832 | Rhythms in Barbara | 1970 | Synthetic polymer paint on canvas, triptych
+79833 | Red Tie | 1979 | Oil on canvas | by:Alex Katz
+79836 | Untitled | 1949 | Oil on board | by:Lee Krasner
+79838 | Minimum | 1949 | Enamel on board | by:Alexander Liberman
+79839 | Jar, Bottle and Glass | 1911 | Oil on canvas | by:Juan Gris
+79840 | Autumn Conversion | 1953 | Tempera on board | by:Carroll Cloar
+79842 | Friendship | 1963 | Gold leaf and oil on canvas | by:Agnes Martin
+79845 | Chavade | 1951 | Oil and pencil on canvas | by:Richard Pousette-Dart
+79846 | Bather | 1932 | Oil and pencil on wood | by:Joan Miró
+79847 | The World War | 1916 | Oil on canvas | by:Max Oppenheimer (MOPP)
+79848 | Phases of the Moon | 1939 | Oil on canvas | by:Paul Delvaux
+79849 | Scotch Day at Kennywood | 1933 | Oil on canvas | by:John Kane
+79851 | Untitled | 1964 | Oil on canvas | by:Agustín Fernández
+79852 | The Italians | 1961 | Oil, pencil, and crayon on canvas | by:Cy Twombly
+79853 | Still Life Painting | 1962 | Oil on canvas with partly painted toothbrushes in plastic glass on met... | by:Jim Dine
+79854 | Moon | 1979 | Oil on canvas | by:Philip Guston
+79855 | Masks Confronting Death | 1888 | Oil on canvas | by:James Ensor | auto:Masks | depicts:mask|Death
+79856 | The Huntsman | 1912 | Oil on canvas | by:Henri Le Fauconnier | depicts:hunter
+79858 | Tablet Number 84 | 1964 | Synthetic polymer paint on board | by:Eleanore Mikus
+79859 | Number Four | 1956 | Oil on canvas | by:Esteban Vicente
+79861 | End Paper | 1976 | Oil on canvas, two panels | by:Jasper Johns
+79863 | Woman on a High Stool (Germaine Raynal) | 1914 | Oil on canvas | by:Henri Matisse | depicts:Germaine Raynal | w:Woman on a High Stool is an oil painting on canvas by the French artist Henri Matisse from early 1914. It is held in the Museum of Modern Art, in New York.

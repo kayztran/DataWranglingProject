@@ -1,0 +1,51 @@
+# batch 10: rows 451-500 of 2225
+78912 | Port-en-Bessin, Entrance to the Harbor | 1888 | Oil on canvas | by:Georges Seurat | depicts:Port-en-Bessin-Huppain|harbour entrance
+78914 | Celadon | 1985 | Oil on canvas | by:Gregory Amenoff
+78915 | Michelle | 1992 | Oil on canvas | by:Malcolm Morley
+78916 | Country Fair | 1930 | Oil on canvas | by:Pierre Roy
+78917 | Poplars | 1900 | Oil on canvas | by:André Derain
+78918 | Purification by Fire | 1957 | Oil on board | by:Octave Landuyt
+78919 | Giving Birth Astride a Grave | 1973 | Acrylic and vinyl paint on canvas | by:Frank Bowling
+78920 | The Bodyguard | 1982 | Oil paint, tar, sulphur, rope, and metal bucket on tarpaulin
+78921 | Before and After | 1961 | Casein and pencil on canvas | by:Andy Warhol
+78922 | Horned Forms | 1944 | Oil on board | by:Graham Sutherland
+78923 | St. Elmo's Fire | 1944 | Oil on canvas | by:Enrico Donati
+78924 | Léautaud, Redskin-Sorcerer | 1946 | Oil on canvas with pebbles and gravel | by:Jean Dubuffet
+78926 | The Dessert | 1939 | Oil on canvas | by:Milton Avery
+78927 | Icarus Descended | 1958 | Oil on canvas | by:Richard Lytle
+78928 | The Glory of the Kings | 1959 | Oil on canvas | by:Erol (Erol Akyavas)
+78929 | Live's | 1984 | Black and white photographs, hand-colored with ink and dyes, and alumi... | d:painting by Gilbert & George, Gilbert Proesch, George Passmore
+78930 | Still Life with Flowers | 1912 | Oil on canvas | by:Juan Gris | auto:Flowers | depicts:flower
+78932 | Them and Us | 1969 | Synthetic polymer paint with pencil on canvas, with painted wood frame | by:Neil Jenney
+78933 | Grapes | 1913 | Oil on canvas | d:painting by Juan Gris (MoMA, 132.1947)
+78934 | Lucky Strike | 1921 | Oil on canvas | by:Stuart Davis
+78935 | New Moon, New York | 1945 | Oil on canvas | by:George Ault
+78936 | Elegy to the Spanish Republic, 54 | 1957-1961 | Oil on canvas | by:Robert Motherwell
+78937 | Alkahest E | 1973 | Oil on canvas
+78938 | The False Mirror | 1929 | Oil on canvas | by:René Magritte | w:The False Mirror is a surrealist oil on canvas painting by René Magritte, from 1929. It depicts a human eye framing a cloudy, blue sky. In the depiction of the eye in the painting, the clouds take the place normally occupied by the iris. The painting's original French title is Le faux miroir.
+78939 | The Passing Scene | 1941 | Oil on board | by:Jack Levine
+78941 | Aspiration, Op. 145 | 1955 | Projected light on translucent glass screen (duration 42 hours, 14 min...
+78942 | Cloth Octagonal, 2 | 1967 | Dyed and sewn canvas | by:Richard Tuttle
+78943 | Four Color Frame Painting Number 11 | 1985 | Synthetic polymer paint and pencil on four canvases | by:Robert Mangold
+78944 | Forms and Red | 1949 | Oil on canvas | by:A. E. Gallatin
+78946 | Composition 9 | 1957 | Whiting and lampblack on burlap and string | by:Manolo Millares
+78947 | Attendant | 1984 | Oil on fiberglass with aluminum, bolts and screws | by:Robert Ryman
+78948 | Rhythm of a Russian Dance | 1918 | Oil on canvas | by:Theo van Doesburg
+78950 | To Kirk Varnedoe <em>(title given by the artist in 2002, original title:</em> Painting on unstretched canvas, and signed at the upper and lower left corners measuring 10 1/2" × 10"<em>)</em> | 1961 | Oil on unstretched linen | by:Robert Ryman
+78951 | Christmas Eve | 1941 | Oil on canvas | by:John Atherton
+78956 | The Double Dream of Spring | 1915 | Oil on canvas | by:Giorgio de Chirico | w:The Double Dream of Spring is a painting by the Italian metaphysical painter Giorgio de Chirico. It is held at the Museum of Modern Art, in New York.
+78957 | Untitled | 1979 | Synthetic polymer paint on door flap of a canvas military tent with bu... | by:Claude Viallat
+78960 | Natural History: Form within Rock | 1946 | Oil on canvas | by:Charles Seliger
+78961 | The Pool | 1956 | Oil, charcoal, and bronze paint on canvas | by:Larry Rivers
+78962 | Kerby (After Hogarth) Useful Knowledge | 1975 | Oil on canvas | by:David Hockney
+78963 | The Skaters | 1940 | Oil on canvas | by:Jewett Campbell
+78964 | Giorgione Book | 1941 | Oil on canvas | by:Karl Knaths
+78965 | Red Sheep | 1951 | Tempera on board | by:Irving Kriesberg
+78966 | Woman Carrying Grasses | 1958 | Oil on canvas | by:Patrick Scott
+78968 | Interior, Mother and Sister of the Artist | 1893 | Oil on canvas | by:Édouard Vuillard
+78969 | Big Julie | 1945 | Oil on canvas | by:Fernand Léger | auto:Women|Bicycles | depicts:woman|bicycle
+78970 | Red and Blue Disks | 1911 | Oil on canvas | by:František Kupka
+78971 | Man | 1946 | Tempera on board | by:Ben Shahn
+78972 | Danger on the Stairs | 1927 | Oil on canvas | by:Pierre Roy
+78973 | Abraham Lincoln, the Great Emancipator, Pardons the Sentry | 1942 | Oil on canvas | by:Horace Pippin
+78974 | Madame Derain in Green | 1907 | Oil on canvas | by:André Derain

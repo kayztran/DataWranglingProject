@@ -1,0 +1,51 @@
+# batch 2: rows 51-100 of 2225
+78360 | Big Red | 1953 | Oil on canvas | by:Sam Francis
+78361 | The Tree | 1964 | Oil and pencil on canvas | by:Agnes Martin
+78362 | Turnsole | 1961 | Acrylic on canvas | by:Kenneth Noland
+78363 | Untitled | 1968 | Oil-based house paint and crayon on canvas | d:painting by Cy Twombly (MoMA, 5.1969)
+78364 | Achrome | 1958-1959 | Kaolin on canvas | d:painting by Piero Manzoni (MoMA, 5.1999)
+78365 | Homestead | 1934 | Tempera and oil on board | by:Thomas Hart Benton
+78366 | Self-Portrait | 1929 | Oil on canvas over board | by:John Kane | depicts:John Kane
+78367 | Departure | 1932 | Oil on canvas, three panels | by:Max Beckmann | w:Departure is an oil-on-canvas triptych by the German artist Max Beckmann begun in Frankfurt in 1932 and completed in Berlin from 1933 to 1935. It was the first of nine triptychs that the artist created. The panels, according to Beckmann, are named The Castle (left), The Homecoming (middle) and The Staircase (right). Th...
+78368 | The New Rich | 1941 | Oil on canvas | by:Antonio Ruiz
+78369 | The Angel Kidnappers | 1943 | Oil on canvas | by:Julio Castellanos
+78370 | Execution (First Version) | 1948 | Oil on canvas | by:Balcomb Greene
+78371 | L'Estaque | 1906 | Oil on canvas | by:André Derain
+78373 | Blast, I | 1957 | Oil on canvas | by:Adolph Gottlieb
+78374 | First Theme | 1942 | Oli on canvas | by:Burgoyne Diller
+78375 | Shinnecock Canal | 1957 | Oil on canvas | by:Grace Hartigan
+78376 | Shimmering Substance | 1946 | Oil on canvas | by:Jackson Pollock
+78377 | Pettys Bright | 1968 | Synthetic polymer paint on canvas
+78379 | The Bride | 1941 | Oil on canvas | by:Hyman Bloom
+78380 | Still Life | 1899 | Oil on canvas | by:Henri Matisse
+78381 | Rainbow Rampage | 1950 | Oil on canvas | by:Lee Gatch
+78382 | Street Light | 1910-1911 | Oil on canvas | by:Giacomo Balla | depicts:light|arc lamp|crescent moon | w:Street Light (also known as The Street Light: Study of Light and Street Lamp (Suffering of a Street Lamp)) (Italian: Lampada ad arco) is a painting by Italian Futurist painter Giacomo Balla, dated 1909, depicting an electric street lamp casting a glow that outshines the crescent moon. The painting was inspired by stree...
+78383 | Painting | 1954 | Oil on canvas | by:Philip Guston
+78384 | Construction | 1962 | Plastic mask, printed paper and cloth on painted wood panel
+78385 | The Mosque | 1964 | Oil on canvas | by:Ibrahim El Salahi
+78386 | One: Number 31, 1950 | 1950 | Oil and enamel paint on canvas | by:Jackson Pollock
+78387 | Soda | 1912 | Oil on canvas | by:Georges Braque
+78389 | The Red Studio | 1911 | Oil on canvas | by:Henri Matisse | auto:Clocks|Chairs | depicts:clock|chair|figurine|atelier|The Young Sailor II|Le Luxe II|Nude with a White Scarf|painting|carafe|Nymph and Faun|dish|Corsica, the Old Mill|Purple Cyclamen | w:The Red Studio is an oil on canvas painting by French artist Henri Matisse from 1911. It is held in the collection of the Museum of Modern Art, in New York.
+78392 | Family Portrait, II | 1933 | Oil on canvas in artist's frame | by:Florine Stettheimer
+78393 | Target with Four Faces | 1955 | Encaustic on newspaper and cloth over canvas surmounted by four tinted... | by:Jasper Johns
+78395 | The Yellow Star | 1952 | Oil and pencil on canvas | by:Carl-Henning Pedersen
+78396 | B-171 | 1964 | Synthetic polymer paint on canvas | by:Tadasky (Tadasuke Kuwayama)
+78397 | Visa | 1951 | Oil on canvas | by:Stuart Davis
+78398 | Florida Bark | 1951 | Plaster and cement on board with bark, shells, corks, and other materi... | by:Ida E. Fischer
+78399 | Aru 6 | 1955 | Oil on board | d:painting by Willi Baumeister at the Museum of Modern Art, New York City
+78401 | Green Target | 1955 | Encaustic on newspaper and cloth over canvas | by:Jasper Johns
+78402 | Laocoön | 1958 | Oil and charcoal on canvas | by:Robert Goodnough
+78403 | Running White | 1959 | Oil on canvas | by:Ellsworth Kelly
+78406 | Trouble in Frisco | 1938 | Oil on canvas | by:Fletcher Martin
+78407 | Ouro Preto: St. John's Eve | 1942 | Oil on plywood | by:Alberto da Veiga Guignard
+78409 | The Vision | 1954 | Oil on board | by:Theora Hamblett
+78411 | The Park | 1910 | Oil on canvas | by:Gustav Klimt | w:The Park is an oil painting on canvas by Austrian artist Gustav Klimt, painted c. 1909 – c. 1910. It is held by the Museum of Modern Art in New York City.
+78412 | White Numbers | 1957 | Encaustic on canvas | by:Jasper Johns
+78414 | Seamstress | 1956-1960 | Oil on canvas | by:Raphael Soyer
+78417 | Still Life I | 1922 | Oil on canvas | by:Joan Miró
+78419 | River Bathers | 1953 | Oil on canvas | by:Grace Hartigan
+78420 | Exit the Ballets Russes | 1914 | Oil on canvas | by:Fernand Léger
+78421 | Still Life II | 1922 | Oil on canvas | by:Joan Miró
+78423 | Napoleon in the Wilderness | 1941 | Oil on canvas | d:painting by Max Ernst at the Museum of Modern Art, New York, United States | w:Napoleon in the Wilderness is a 1941 surrealist painting by Max Ernst in the collection of the Museum of Modern Art in New York City. The figure in the foreground is Ernst's partner at that time, the surrealist painter Leonora Carrington.
+78424 | The Farm | 1943 | Oil on canvas | by:Rafael Moreno
+78425 | Tower and Tank | 1947 | Oil on canvas | by:Herman Rose

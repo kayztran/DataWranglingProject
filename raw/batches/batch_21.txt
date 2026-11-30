@@ -1,0 +1,51 @@
+# batch 21: rows 1001-1050 of 2225
+79649 | The Turning Door | 1960 | Oil on canvas
+79652 | Untitled | 1981 | Synthetic polymer paint and silver pencil on paper, mounted on aluminu... | d:painting by Robert Barry (MoMA, 417.1981)
+79653 | Collection of Forty Plaster Surrogates | 1982 | Enamel on cast Hydrostone | by:Allan McCollum
+79656 | The Idleness of Sisyphus | 1981 | Oil on canvas, two panels | by:Sandro Chia
+79657 | Red Painting | 1950 | Oil on canvas | by:Philip Guston
+79658 | Nuit de Noël | 1952 | Stained glass | by:Henri Matisse
+79659 | Pure Energy, I | 1958 | Oil on canvas | by:Otto Piene
+79660 | Dessert | 1912-1913 | Oil on canvas | by:Auguste Herbin
+79662 | Red Bermudas | 1978-1980 | Oil on wood | by:Howard Hodgkin
+79663 | Girl Reading at a Window | 1911 | Oil on canvas | by:Gwen John
+79665 | Girl with Ball | 1961 | Oil on canvas | by:Roy Lichtenstein | depicts:ball|swimsuit|Femme | w:Girl with Ball is a 1961 painting by Roy Lichtenstein. It is an oil on canvas Pop art work that is now in the collection of the Museum of Modern Art, after being owned for several decades by Philip Johnson. It is one of Lichtenstein's earliest Pop art works and is known for its source, which is a newspaper ad that ran ...
+79666 | La Gaîté Montparnasse | 1907 | Oil on canvas | by:Walter Richard Sickert
+79668 | The Kitchen | 1948 | Oil on canvas | by:Pablo Picasso
+79669 | Untitled #1 | 1981 | Gesso, acrylic, and pencil on canvas | by:Agnes Martin
+79670 | Number 3 | 1948 | Oil on canvas | by:Bradley Walker Tomlin
+79671 | Comrie | 1964 | Oil on canvas
+79672 | Bird | 1938-1941 | Oil and sand on canvas | by:Jackson Pollock
+79673 | Fall of the House of Usher | 1979 | Oil, metallic paint and charcoal on canvas, with neon fixture and rock | by:Mario Merz
+79674 | Ex. 4 - Trinity's Trine: Translation #5 | 1964 | Oil and matches on canvas over wood | by:Jess
+79675 | Circle | 1938-1941 | Oil on board | by:Jackson Pollock
+79676 | Eddystone | 1979 | Oil on canvas | by:Robert Moskowitz
+79678 | Easter and the Totem | 1953 | Oil on canvas | by:Jackson Pollock
+79680 | The Flame | 1934-1938 | Oil on canvas mounted on fiberboard | by:Jackson Pollock
+79681 | Eau de Cologne | 1975 | Synthetic polymer paint on canvas | by:A.R. Penck (Ralf Winkler)
+79683 | Mask | 1941 | Oil on canvas | by:Jackson Pollock
+79684 | Abstract Painting (Blue) | 1952 | Oil on canvas | by:Ad Reinhardt
+79685 | Untitled (riverscape) | 1983 | Synthetic polymer paint on canvas
+79686 | Stenographic Figure | 1942 | Oil on linen | by:Jackson Pollock
+79687 | No. 3/No. 13 | 1949 | Oil on canvas | by:Mark Rothko
+79688 | Beta Lambda | 1961 | Synthetic polymer paint on canvas | by:Morris Louis
+79690 | There Were Seven in Eight | 1945 | Oil, enamel and casein on canvas | by:Jackson Pollock
+79691 | Slow Swirl at the Edge of the Sea | 1944 | Oil on canvas | by:Mark Rothko
+79692 | Devil's Party | 1981 | Oil, fabric, clothcord and paper tape on canvas
+79693 | Solution of Continuity, Number 22 | 1966 | Oil and synthetic polymer paint on canvas | by:Hisao Domoto
+79695 | Untitled | 1981-1982 | Oil on canvas board | by:Thomas Nozkowski
+79696 | Postcard | 1964 | Oil on canvas | by:Llyn Foulkes
+79697 | Astoria | 1958 | Enamel on canvas | by:Frank Stella
+79699 | Nasielk III | 1972 | Acrylic, felt, and dyed fabric on corrugated cardboard
+79700 | Figure | 1921 | Oil on canvas | by:Varvara Stepanova
+79701 | Guitar | 1924 | Painted wood | by:Joaquín Torres-García
+79703 | Tress | 1994 | Synthetic polymer paint and modeling paste on linen | by:Matthew Abbott
+79708 | Homage to Marilyn Monroe | 1964 | Oil on board | by:Antonio López García
+79709 | Untitled | 1953 | Gold leaf on fabric and glue on canvas, in wood-and-glass frame | d:painting by Robert Rauschenberg (MoMA, 441.1974)
+79710 | Grandes Carrières | 1961-1962 | Oil on canvas | by:Joan Mitchell
+79711 | No Rain | 1976 | Oil on canvas, two panels | by:Joan Mitchell
+79712 | Untitled | 1963 | Oil on canvas, three panels | by:Joan Mitchell
+79713 | Wood, Wind, No Tuba | 1979 | Oil on canvas, two panels | by:Joan Mitchell
+79714 | From a Day with Juan II | 1976-1977 | Oil on canvas | by:Georgia O'Keeffe
+79715 | Andy Warhol, "Jackie," 1964 | 1968 | Silkscreen ink on canvas | by:Richard Pettibone
+79717 | Duino | 1966 | Oil on canvas, in two parts | by:César Paternosto

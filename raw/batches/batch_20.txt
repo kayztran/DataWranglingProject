@@ -1,0 +1,51 @@
+# batch 20: rows 951-1000 of 2225
+79581 | Frank Stella, "Gur II," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79582 | Frank Stella, "Sinjerli II," 1967 | 1971 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79583 | Frank Stella, "Sinjerli III," 1968 | 1969 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79584 | Frank Stella, "Darabjerd I," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79586 | Ladybug | 1957 | Oil on canvas | by:Joan Mitchell
+79587 | Atoll | 1983 | Oil on canvas | by:Mel Bochner
+79588 | The Moroccans | 1915 | Oil on canvas | by:Henri Matisse
+79589 | Inner Core 2 | 1960-1961 | Oil on canvas
+79590 | Hold, Separate but Equal | 1969 | Acrylic, presstype, watercolor, and enamel on board | by:Malcolm Bailey
+79592 | Painting | 1960 | Oil on canvas
+79594 | Untitled | 1987 | Acrylic on lead on wood, in three parts | by:Günther Förg
+79595 | Equilibrium | 1934 | Oil on canvas | d:painting by Jean Hélion (MoMA, 389.1942)
+79596 | No. 37/No. 19 (Slate Blue and Brown on Plum) | 1958 | Oil on canvas | by:Mark Rothko
+79597 | Coastal Inlet | 1986 | Oil and synthetic polymer paint on pressed wood with carved-and-staine... | by:Mark Innerst
+79598 | Untitled | 1988 | Bronze | d:painting by Günther Förg (MoMA, 389.1992)
+79599 | Open Door | 1942 | Oil on canvas | by:Evsa Model
+79600 | Network of Stoppages | 1914 | Oil and pencil on canvas | by:Marcel Duchamp
+79601 | Onement I | 1948 | Oil on canvas and oil on masking tape on canvas | by:Barnett Newman
+79602 | Landscape with Poppies | 1939 | Oil on canvas | by:Peter Blume
+79603 | Solitary Sun | 1986 | Oil, metallic paint, and tar on burlap, wood, and linen attached to a ... | by:Mimmo Paladino
+79604 | Dining Room Overlooking the Garden (The Breakfast Room) | 1930-1931 | Oil on canvas | by:Pierre Bonnard
+79605 | Painting | 1960 | Oil on canvasboard | by:Nina Tryggvadottir
+79606 | Cross Painting | 1980-1985 | Oil on plywood with painted metal | by:Arnulf Rainer
+79607 | Composition, III | 1931-1932 | Oil on canvas | by:Arthur B. Carles
+79608 | Earth | 1976 | Oil on canvas | by:Milton Resnick
+79610 | Afternoon Wind | 1899 | Oil on canvas | by:Louis Michel Eilshemius
+79611 | Untitled | 1969-1970 | Acrylic on canvas | d:painting by Mark Rothko (MoMA, 394.1986)
+79614 | Introducing the Miracle | 1916 | Gouache, pen, and ink on plastered fabric, mounted on board | by:Paul Klee
+79616 | New York Movie | 1939 | Oil on canvas | by:Edward Hopper | auto:Columns|Stairs | depicts:column|stairs|movie theater|curtain|projection screen|usher|guard rail|audience|sconce | w:New York Movie is a 1939 oil-on-canvas painting by American artist Edward Hopper. Begun in December 1938 and completed in January 1939, the painting depicts a nearly empty movie theater with a few patrons and a contemplative usherette. Known for its sophisticated depiction of multiple light sources, New York Movie is r...
+79618 | 6 July 1959 | 1959 | Oil and tempera on canvas
+79619 | Joan Miró and His Daughter Dolores | 1937 | Oil on canvas | by:Balthus (Baltusz Klossowski de Rola)
+79620 | Shack | 1934 | Oil on canvas | by:Loren MacIver
+79621 | Memoria in Aeternum | 1962 | Oil on canvas | by:Hans Hofmann
+79623 | Through Coleman Hollow up the Allegheny Valley | 1928 | Oil on canvas | by:John Kane
+79624 | Girl with a Blue Scarf | 1923 | Oil on canvas | by:Gwen John
+79625 | Burial | 1934 | Oil on gesso on board | by:Walter Quirt
+79630 | Landscape | 1912-1914 | Oil on canvas | d:painting by Jean Metzinger (MoMA, 410.1941)
+79633 | Young Man in a Gray Sweater (Jacques Lipchitz) | 1914 | Oil on canvas | by:Diego Rivera
+79634 | Still Life with Lamp | 1916 | Oil on canvas mounted on board | by:Jean Metzinger
+79635 | Implements and Entrenchments | 1969 | Synthetic polymer paint on canvas, with painted wood frame | by:Neil Jenney
+79636 | The Persian Jacket | 1952 | Oil on canvas | by:Grace Hartigan
+79637 | Spatial Concept: Expectations | 1959 | Synthetic polymer paint on slashed burlap | by:Lucio Fontana
+79639 | White Forms | 1955 | Oil on canvas | by:Franz Kline
+79640 | Christ Mocked by Soldiers | 1932 | Oil on canvas | by:Georges Rouault
+79643 | Head | 1910 | Oil on canvas over cardboard | by:Alexei Jawlensky
+79644 | Painting | 1944 | Gouache on plywood | by:Jackson Pollock
+79645 | Unstill Life, III | 1954-1956 | Oil on canvas | by:Adolph Gottlieb
+79646 | Woman with a Guitar | 1914 | Oil, sand, and charcoal on canvas | by:Pablo Picasso
+79647 | Untitled (Light Work) | 1960 | Synthetic polymer paint on board | by:Paul van Hoeydonck
+79648 | Untitled | 1962 | Enamel on canvas | by:David Smith

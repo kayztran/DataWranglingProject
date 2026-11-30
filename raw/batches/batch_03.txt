@@ -1,0 +1,51 @@
+# batch 3: rows 101-150 of 2225
+78426 | Street, Dresden | 1908 | Oil on canvas | by:Ernst Ludwig Kirchner
+78427 | Pierrot | 1918 | Oil on canvas | by:Pablo Picasso
+78428 | Woman with a Daffodil | 1945 | Oil on board on canvas | by:Lucian Freud
+78432 | Reclining Nude | 1919 | Oil on canvas | depicts:mons pubis | d:painting by Amedeo Modigliani (Museum of Modern Art, 13.1950)
+78433 | Night Fishing at Antibes | 1939 | Oil on canvas | by:Pablo Picasso
+78434 | Vocal Fabric of the Singer Rosa Silber | 1922 | Watercolor and ink on plastered fabric mounted on board, with watercol... | by:Paul Klee
+78435 | Gray Relief on Black | 1959 | Latex paint with marble dust on canvas | by:Antoni Tàpies
+78436 | Untitled | 1994 | Oil on canvas and synthetic polymer paint on sheet metal, three panels | by:Francis Alÿs
+78438 | Apples in the Hay | 1932 | Oil on canvas | by:Walt Kuhn
+78441 | Composition in Oval with Color Planes 1 | 1914 | Oil on canvas | by:Piet Mondriaan
+78442 | Port of Hamburg | 1951 | Oil on canvas | by:Oskar Kokoschka
+78443 | Spook Tree | 1956 | Oil on canvas | by:Armando Morales Sequeira
+78444 | Painterly Architectonic | 1917 | Oil on canvas | by:Lyubov Popova (Museum of Modern Art 14.1958)
+78445 | Threatened Game | 1956 | Oil on board
+78446 | Jake at the New Viet Huong | 1995 | Oil on masonite | by:Elizabeth Peyton
+78448 | The Artist's Mother | 1950 | Oil on canvas | by:Alberto Giacometti
+78450 | Personage, with Yellow Ochre and White | 1947 | Oil on canvas | by:Robert Motherwell
+78452 | Ondho | 1956-1960 | Oil on canvas | by:Victor Vasarely
+78454 | Pines and Rocks (Fontainebleau?) | 1897 | Oil on canvas | by:Paul Cézanne
+78455 | Christina's World | 1948 | Tempera on panel | by:Andrew Wyeth | auto:Women|Houses|Dresses|Barns | depicts:woman|house|dress|Cushing|grass|Olson House|barn | w:Christina's World is a 1948 painting by American painter Andrew Wyeth and one of the best-known American paintings of the mid-20th century. It is a tempera work done in a realist style, depicting a woman in an inclined position on the ground in a treeless, mostly tawny field, looking up at a gray house on the horizon, ...
+78456 | The Empire of Light, II | 1950 | Oil on canvas | by:René Magritte
+78458 | The Spherical Roof Around our Tribe (Revolvers) | 1952 | Tempera on canvas | by:Roberto Matta
+78459 | Lady in a Park | 1914 | Oil on canvas | by:August Macke (MoMa)
+78460 | Faust, I | 1956 | Oil on canvas | by:Jan Müller
+78464 | Bather | 1909 | Oil on canvas | by:Henri Matisse | depicts:bather
+78465 | Workers and Paintings | 1943 | Oil on board | by:Honoré Sharrer
+78466 | Dragon Fruit | 1953 | Oil on canvas | by:Roberto Ossaye
+78467 | Constanza | 1958 | Oil on board | by:George McNeil
+78469 | Still Life with Ginger Jar, Sugar Bowl, and Oranges | 1902-1906 | Oil on canvas | by:Paul Cézanne
+78470 | The Geranium | 1911 | Oil on canvas | by:Max Weber
+78471 | Still Life -- Glove and Newspaper | 1921 | Oil on canvas | by:Joan Miró
+78472 | Z II | 1925 | Oil on canvas | by:László Moholy-Nagy
+78474 | Mother and Child | 1938 | Oil on canvas | by:Abraham Rattner
+78475 | Fugue | 1938 | Oil and tempera on gessoed board | by:John Tunnard
+78476 | The Two Musicians | 1917 | Oil on canvas | by:Max Weber
+78477 | Cwn Tryfan Rock | 1950 | Oil on canvas | by:John Piper
+78478 | Two Russians | 1915 | Oil on canvas | by:Emil Nolde
+78479 | Landscape with Yellow Nudes | 1919 | Oil on burlap | by:Otto Mueller
+78482 | A Good Circular God | 1948-1950 | Mixed media | by:Jeanne Reynal
+78484 | Color Form Synchromy (Eidos) | 1922-1923 | Oil on canvas | by:Morgan Russell
+78485 | No. 16 (Red, Brown, and Black) | 1958 | Oil on canvas | by:Mark Rothko
+78486 | Still Life with Apples | 1895-1898 | Oil on canvas | by:Paul Cézanne (Museum of Modern Art)
+78487 | Nursery | 1936 | Oil on canvas | by:Stanley Spencer
+78488 | Dalmatian Scene | 1951 | Oil on canvas | by:Antonio Zoran Music
+78490 | Murtsphde, 570 | 1957 | Oil on canvas | by:Iaroslav Serpan
+78491 | Golden Tension | 1959-1960 | Oil and gold leaf on canvas | by:Will Barnet
+78492 | Flower Festival: Feast of Santa Anita | 1931 | Encaustic on canvas | by:Diego Rivera
+78497 | Painting | 1956 | Oil on canvas | d:painting by Pierre Soulages (MoMA, 23.1959)
+78498 | On the Beach (Double Self-Portrait) | 1933 | Oil on canvas | by:Christian Bérard | depicts:Christian Bérard
+78501 | White Circle | 1958 | Oil on canvas | by:Ilya Bolotowsky

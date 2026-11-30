@@ -1,0 +1,51 @@
+# batch 29: rows 1401-1450 of 2225
+80256 | Still Life | 1938 | Oil on canvas | d:painting by Giorgio Morandi (MoMA, 688.1949)
+80257 | Empty Chair or The Last Colonial | 1969 | Glass and plastic marbles, West African wood figures, tree fragments, ... | by:Alfonso Ossorio
+80258 | Brooklyn Bridge VII | 1962 | Oil on canvas | by:Ellsworth Kelly
+80259 | Tarentelle | 1912 | Oil on canvas | by:Francis Picabia
+80260 | Melon Eaters | 1948 | Oil on canvas | by:Renato Guttuso
+80262 | Bather with Beach Ball | 1932 | Oil on canvas | by:Pablo Picasso
+80266 | Twin | 1966 | Oil on canvas | by:Robert Ryman
+80267 | "I" | 1961 | Latex paint with marble dust on canvas | by:Antoni Tàpies
+80269 | Number 107 | 1950 | Oil on canvas | by:Ad Reinhardt
+80271 | Bauhaus Stairway | 1988 | Oil and magna on canvas | by:Roy Lichtenstein
+80273 | Abra Variation I | 1969 | Fluorescent alkyd on canvas | by:Frank Stella
+80274 | Prow | 1983 | Oil on canvas | by:Christopher Le Brun
+80275 | Andy Warhol, "Marilyn Monroe," 1964 | 1968 | Silkscreen ink on canvas | by:Richard Pettibone
+80276 | Enshin | 1961 | Oil on wood
+80277 | Untitled | 1954 | Oil on wood
+80278 | Andy Warhol, "Marilyn Monroe," 1964 | 1968 | Silkscreen ink on canvas | d:painting by Richard Pettibone (MoMA, 696.1994)
+80279 | Desolation | 1942 | Oil on canvas | by:Raquel Forner
+80280 | The Architect's Table | 1912 | Oil on canvas mounted on panel | by:Pablo Picasso
+80281 | Views & Vistas | 1993-1994 | Mixed media assemblage of framed works on paper in various mediums inc... | by:Douglas Blau
+80284 | Sable-Vested Night | 1977 | Synthetic polymer paint on canvas | by:Cleve Gray
+80285 | Stevedores Resting | 1938 | Tempera on wood | by:Alfredo Guido
+80287 | Landscape | 1908 | Oil on canvas | by:Marcel Duchamp
+80290 | Water Heater | 1961 | Casein on canvas | by:Andy Warhol
+80294 | La Japonaise: Woman beside the Water | 1905 | Oil and pencil on canvas | by:Henri Matisse | auto:Women | depicts:woman|kimono|overground still body of fresh water
+80298 | Water Lilies | 1914-1926 | Oil on canvas | d:painting by Claude Monet (MoMA, 712.1959)
+80300 | Red-Orange Panel with Curve | 1993 | Oil on canvas | by:Ellsworth Kelly
+80302 | L'Estaque | 1879-1883 | Oil on canvas | by:Paul Cézanne | depicts:L'Estaque
+80304 | Untitled | 1992 | Silkscreen ink and acrylic on canvas | by:Guillermo Kuitca
+80305 | Around Painting | 1957 | Oil on canvas
+80308 | The Second Two-Panel Horizontal | 1958 | Oil on canvas, two panels | by:Alfred Leslie
+80310 | Number 7, 1950 | 1950 | Oil, enamel, and aluminum paint on canvas | by:Jackson Pollock
+80314 | Lemons and Bottle of Dutch Gin | 1896 | Oil on canvas | by:Henri Matisse
+80315 | "Hirondelle Amour" | 1933 | Oil on canvas | by:Joan Miró | depicts:Barn Swallow
+80316 | The Marriage of Reason and Squalor, II | 1959 | Enamel on canvas | by:Frank Stella
+80317 | Street Scene | 1920-1922 | Oil on canvas | by:Joaquín Torres-García
+80319 | Pears | 1966 | Oil on canvas
+80320 | Relational Painting, Number 85 | 1957 | Oil on canvas | by:Fritz Glarner
+80321 | Superman | 1952 | Oil on canvas | by:Philip Pearlstein
+80323 | Mao | 1967 | Synthetic polymer paint on canvas | by:Al Held
+80324 | New Mexico, New York, D, #13 | 1998 | Acrylic on plywood | by:Richard Tuttle
+80327 | The Sand Mines of Tetelpa | 1942 | Tempera on board | by:Juan O'Gorman
+80328 | The Steamer Odin, II | 1927 | Oil on canvas | by:Lyonel Feininger
+80329 | Factories | 1918 | Oil on burlap | by:Joseph Stella
+80330 | Cape May | 1943 | Oil on canvas | by:Walter Stuempfig
+80332 | Self-Portrait | 1941 | Oil on canvas | by:José Pancetti | depicts:José Pancetti
+80333 | Untitled | 1964 | Oil and enamel on canvas | by:Lorser Feitelson
+80337 | The Common Market | 1961 | Oil on canvas | by:William Copley
+80338 | St. John's Day | 1942 | Oil on canvas | by:Heitor dos Prazeres
+80340 | Dorothea | 1995 | Oil on canvas | by:Chuck Close
+80342 | Three Panels: Orange, Dark Gray, Green | 1986 | Oil on canvas, three panels | by:Ellsworth Kelly

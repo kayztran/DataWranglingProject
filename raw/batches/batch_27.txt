@@ -1,0 +1,51 @@
+# batch 27: rows 1301-1350 of 2225
+80095 | Homage to the Square: White Monument | 1951 | Oil on board | by:Josef Albers
+80096 | The Little Presser | 1943 | Oil on board | by:Mervin Jules
+80099 | In the Grass | 1930 | Oil on canvas | by:Paul Klee
+80100 | Obsol | 1964 | Oil on canvas | by:James Brooks
+80102 | Still Life D | 1959 | Oil on canvas | by:Manoucher Yektai
+80103 | Blue Monochrome | 1961 | Dry pigment in polyvinyl acetate on cotton over plywood | by:Yves Klein
+80104 | Picture with an Archer | 1909 | Oil on canvas | by:Wassily Kandinsky | depicts:archer
+80106 | Convergences | 1976 | Vinyl paint and cut-and-pasted paper mounted on canvas | by:Jean Dubuffet
+80108 | Le Gros | 1961 | Oil on canvas | by:Franz Kline
+80110 | Mondanite XXIV | 1975 | Vinyl paint on paper mounted on canvas | by:Jean Dubuffet
+80111 | Two Nudes | 1906 | Oil on canvas | by:Pablo Picasso 1906
+80114 | The Weeping Woman | 1942 | Oil on canvas | by:Raúl Anguiano
+80115 | The Blue Doll | 1942 | Oil on canvas | by:Alton Pickens
+80116 | A Tree in Naples | 1960 | Oil on canvas | by:Willem de Kooning
+80117 | Harlequin (Self-Portrait) | 1944 | Oil and pencil on canvas
+80118 | Abode V (with Stairs and Numerous Rooms) | 1966 | Vinyl paint on canvas | by:Jean Dubuffet
+80121 | Bridge | 1908 | Oil on canvas | by:Fernand Léger
+80124 | The Violinist (Le Violoniste) | 1944 | Oil on canvas | by:Jean Dubuffet
+80126 | Random Site with 5 Personages from the Sites Aléatoires series | 1982 | Synthetic polymer paint and cut-and-pasted paper mounted on canvas | by:Jean Dubuffet
+80127 | Slowly Toward the North | 1942 | Oil on canvas | by:Yves Tanguy
+80129 | Gregory | 1961 | Lacquer and synthetic enamel on board | by:Billy Al Bengston
+80130 | Building Facades | 1946 | Oil on canvas | by:Jean Dubuffet
+80131 | Synchromy in Blue | 1917-1918 | Oil on canvas
+80135 | Head of a Girl from the Assemblages d'empreintes series | 1954 | Oil on canvas | by:Jean Dubuffet
+80136 | Window at Vers | 1912 | Oil on canvas | by:André Derain
+80137 | The Palace of Curtains, III | 1928-1929 | Oil on canvas | by:René Magritte
+80138 | Solution of Continuity, 24 | 1964 | Oil and synthetic polymer paint on canvas
+80139 | Chairman of the Board | 1971 | Acrylic and felt-tip pen on canvas | by:Helen Frankenthaler
+80140 | Monastery Farm, Rhode Island | 1936 | Oil on rubberized cloth | by:Lawrence Lebduska
+80143 | The Leaf of the Artichoke Is an Owl | 1944 | Oil on canvas | by:Arshile Gorky
+80144 | Echo of a Scream | 1937 | Enamel on wood | by:David Alfaro Siqueiros
+80145 | Savanna | 1942 | Oil on canvas | by:Gonzalo Ariza
+80146 | Tableau no. 2 / Composition no. V | 1914 | Oil on canvas | by:Piet Mondrian
+80147 | The Mirror | 1925 | Oil on canvas | by:Fernand Léger (MoMA)
+80150 | Two Female Models in the Studio | 1967 | Oil on canvas | by:Philip Pearlstein
+80151 | Bowl of Fruit | 1922 | Glazed stoneware | by:Henri Laurens
+80153 | Composition with Red and Blue | 1933 | Oil on canvas | by:Piet Mondrian (1933)
+80157 | "Or The Mocked Mocker" | 1930 | Oil on canvas | by:Paul Klee
+80158 | Composition in Yellow, Blue, and White, I | 1937 | Oil on canvas | by:Piet Mondrian
+80160 | Composition in Red, Blue, and Yellow | 1937-1942 | Oil on canvas | by:Piet Mondrian
+80161 | Accident in the Air | 1939 | Oil on board | by:Anton Refregier
+80162 | Glass, Guitar, and Bottle | 1913 | Oil, cut-and-pasted newspaper, charcoal, and pencil on canvas | by:Pablo Picasso
+80165 | The Balcony | 1941 | Oil on canvas | by:Cundo Bermúdez
+80166 | Painter and Model | 1928 | Oil on canvas | by:Pablo Picasso
+80167 | The Scream | 1976 | Synthetic polymer paint, oil and wax on canvas
+80168 | Peter Hunt's Antique Shop | 1930-1934 | Oil on canvas | by:Edward C. ("Pa") Hunt
+80169 | New Chicago Athletic Club | 1937 | Oil on canvas | by:Antonio Berni
+80170 | Free Form | 1946 | Oil on canvas | by:Jackson Pollock
+80171 | Odol | 1924 | Oil on cardboard | by:Stuart Davis
+80172 | The Sleeping Gypsy | 1897 | Oil on canvas | by:Henri Rousseau | auto:Lions|Deserts | depicts:lion|desert|Romani people|full moon | w:The Sleeping Gypsy is an 1897 oil on canvas painting by the French Naïve artist Henri Rousseau (1844–1910). It is a fantastical depiction of a lion musing over a sleeping woman on a moonlit night. It is held by the Museum of Modern Art in New York City, to which it was donated by Olga Guggenheim in 1939. In the museum,...

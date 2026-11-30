@@ -1,0 +1,51 @@
+# batch 26: rows 1251-1300 of 2225
+80024 | Windows | 1912 | Oil and wax on canvas | by:Robert Delaunay
+80025 | Turning Road at Montgeroult | 1898 | Oil on canvas | by:Paul Cézanne | auto:Roads|Hills | depicts:road|hill|Montgeroult|foliage
+80026 | Self Portrait (Yo) | 1901 | Oil on cardboard mounted on wood | by:Pablo Picasso (1901) | auto:Men | depicts:Pablo Picasso|man
+80027 | Exit from the Great Accolade | 1963 | Oil on canvas | by:Gianfranco Baruchello
+80028 | Simultaneous Counter-Composition | 1929-1930 | Oil on canvas | by:Theo van Doesburg (MoMA 588.1967)
+80031 | Flag Day | 1935 | Oil on canvas | by:William Doriani
+80035 | Jaffrey | 1976 | Oil on canvas
+80037 | Portrait of Henri Michaux | 1947 | Oil on putty, pebbles, and sand on canvas | by:Jean Dubuffet
+80038 | Large Blackboard with Shelf | 1975 | Oil on canvas
+80040 | Mural Painting | 1950 | Oil on canvas | by:Joan Miró
+80042 | Plywood with Roller Marks Number 2 | 1974 | Oil on canvas | by:John Clem Clarke
+80043 | Musical Squash | 1942 | Oil on canvas | by:Maud Morgan
+80044 | Ruin by the Sea | 1930 | Oil on canvas | by:Lyonel Feininger
+80045 | Blue Short Circuit | 1951 | Oil on canvas | by:Jean Dubuffet
+80046 | Micrography | 1966 | Oil on canvas
+80047 | Double Self-Portrait | 1976 | Oil on canvas | by:Richard Estes | depicts:Richard Estes
+80048 | Hobbs' Tub Number 2 | 1974 | Synthetic polymer paint on canvas
+80049 | Bauhaus Stairway | 1932 | Oil on canvas | d:painting by Oskar Schlemmer, 1932, Museum of Modern Art | w:Bauhaus Stairway, or in German, Bauhaustreppe, is an oil painting by German artist Oskar Schlemmer, completed in 1932. It depicts the Bauhaus school, a German art school that closed in 1933, due to the Nazis' taking power. It is on display at the Museum of Modern Art, in New York. The portrait depicts students ascendin...
+80050 | Dancing Nymphs | 1914 | Oil on board | by:Louis Michel Eilshemius
+80051 | Nymph | 1914 | Oil on board | by:Louis Michel Eilshemius
+80052 | White Rope | 1973 | Synthetic polymer paint on canvas with metal rods, rope, and string
+80053 | Pistol | 1964 | Felt | by:Roy Lichtenstein
+80056 | The Park | 1894 | Distemper on canvas | by:Édouard Vuillard
+80057 | Eddie (Sylvie's brother) in the Desert (Variable Collage) | 1966 | Movable screenprinted paper cutouts over screenprinted cutouts pasted ... | by:Öyvind Fahlström
+80059 | Annette | 1962 | Oil on canvas | d:painting by Alberto Giacometti (MoMA, 603.1967)
+80061 | Untitled 1964, New York | 1964 | Oil on canvas | by:Takeshi Kawashima
+80063 | Two Women | 1934 | Oil on canvas | by:Fidelio Ponce De León
+80064 | Composition on the Word "Vie," 2 | 1950 | Oil on canvas
+80065 | Memory of a Voyage | 1955 | Oil on canvas | by:René Magritte | auto:Lions|Books|Tables|Men|Candles | depicts:lion|book|table|man|top hat|tablecloth|fruit bowl|painting|overcoat|candle
+80066 | Angora Cat | 1937-1939 | Oil on canvas | by:Morris Hirshfield
+80068 | Lion | 1939 | Oil on canvas | by:Morris Hirshfield
+80069 | Cafe Deutschland (Style War) | 1980 | Acrylic on canvas | by:Jörg Immendorff
+80070 | Standing Man with Stick | 1959 | Oil on canvas | by:Nathan Oliveira
+80071 | Untitled | 1963 | Oil, string, and canvas on wood | by:Shuji Mukai
+80072 | Inseparable Friends | 1941 | Oil on canvas | by:Morris Hirshfield
+80074 | Girl with Pigeons | 1942 | Oil on canvas | by:Morris Hirshfield
+80075 | Cityscape | 1970 | Oil on canvas | by:Gerhard Richter
+80076 | Composition | 1932 | Oil on canvas | d:painting by Joaquín Torres-García (MoMA, 611.1942)
+80077 | The Synagogue | 1940 | Oil on canvas | by:Hyman Bloom
+80078 | Parliamentary Buildings | 1946 | Oil on canvas | by:Morris Hirshfield
+80079 | Columbus Making Ripples | 1993 | Pleated silver-dye-bleach print (Cibachrome) on pleated canvas with st... | by:Miguel Angel Rios
+80081 | Burning Bush | 1959 | Oil on canvas | by:Milton Resnick
+80082 | Untitled | 1964 | Acrylic on canvas | by:Atsuko Tanaka
+80083 | Leda and the Swan | 1962 | Oil, pencil, and crayon on canvas | by:Cy Twombly | auto:Leda | depicts:Leda
+80085 | The Four Seasons: Spring, Summer, Autumn, and Winter | 1993-1994 | Synthetic polymer paint, oil, house paint, pencil and crayon on four c... | by:Cy Twombly
+80087 | Taku | 1961 | Oil on canvas over wood | by:Takeo Yamaguchi
+80088 | Untitled | 1970 | Oil-based house paint and crayon on canvas | d:painting by Cy Twombly (MoMA, 614.1994)
+80091 | Composition, I | 1959 | Oil and casein on canvas strips stretched over armature | by:Salvatore Scarpitta
+80092 | The Campbells Are Coming | 1932 | Oil and gold paint on paper over board
+80094 | Actor's Mask | 1924 | Oil on canvas mounted on board | by:Paul Klee

@@ -1,0 +1,51 @@
+# batch 19: rows 901-950 of 2225
+79520 | Costa del Sol | 1986 | Oil on linen, two panels | by:Eric Fischl
+79521 | Oh! Susanna | 1995 | Oil, pencil, and paper on canvas | by:Ellen Gallagher
+79522 | Fluorescent Complement | 1960 | Oil on canvas | by:Richard Anuszkiewicz
+79523 | Composition | 1915 | Oil on canvas | by:Henri Matisse | w:The Yellow Curtain is a painting by Henri Matisse created in 1915. Its size is 57+1⁄2 in × 38+1⁄8 in. It is in the collection of the Museum of Modern Art, in New York.
+79524 | The Gate | 1960 | Oil on canvas | by:Mowry Thatcher Baden
+79525 | Jim Dine Storm Window | 1965 | Oil, pencil, and collage on aluminum and glass window and screen mount... | by:Larry Rivers
+79527 | Untitled | 1979 | Oil on canvas
+79528 | Untitled | 1972-1975 | Oil on canvas, in two parts
+79531 | High Flight | 1986 | Gelatin silver prints with oil tint and synthetic polymer paint, mount... | by:John Baldessari
+79532 | Mom's Foot Blue and Orange | 1997 | Oil and acrylic on canvas | by:Sue Williams
+79533 | Mutation Whitsun Series 2 | 1960 | Oil and enamel on canvas | by:Bernard Cohen
+79536 | Kastura | 1979 | Oil and epoxy on aluminum, and wire mesh | by:Frank Stella
+79537 | Explosion | 1958 | Oil on canvas | by:André Lanskoy
+79538 | Artist's Studio "The Dance" | 1974 | Oil and magna on canvas | by:Roy Lichtenstein
+79539 | Box and Shadow | 1978 | Oil on canvas | by:Philip Guston
+79540 | Untitled #6 | 1989 | Acrylic and pencil on canvas | by:Agnes Martin
+79541 | City Limits | 1969 | Oil on canvas | by:Philip Guston | w:City Limits is an oil on canvas painting by Phillip Guston, from 1969. It is held at the Museum of Modern Art, in New York.
+79542 | Landscape at Collioure | 1905 | Oil on canvas | by:Henri Matisse | w:Landscape at Collioure is an oil-on-canvas painting by French artist Henri Matisse from 1905. It is typical of his Fauvist style of the period. It is part of the collection of the Museum of Modern Art, in New York.
+79543 | East Coker-Tse | 1979 | Oil on canvas | by:Philip Guston
+79544 | Taillade | 1990 | Oil on canvas, two panels | by:Joan Mitchell
+79545 | North | 1961-1962 | Oil on canvas | by:Philip Guston
+79546 | I Got Up... | 1977 | Ink and stamps on postcards | d:painting series by On Kawara (MoMA, 366.1991.1-27)
+79547 | A-Hunting He Would Go | 1940 | Oil on canvas | by:Patrick J. Sullivan
+79548 | Sleepers, II | 1959 | Tempera on wood panel | by:George Tooker
+79550 | Skater | 1964 | Synthetic polymer paint on board | by:Alex Colville | depicts:skating
+79551 | Study for Les Demoiselles D'Avignon | 1907 | Oil on canvas | by:Pablo Picasso
+79553 | Bombardment of the Optic Nerve, II | 1963 | Tempera and pencil on canvas | by:Miroslav Sutej
+79554 | Landscape at La Ciotat | 1907 | Oil on canvas | by:Georges Braque
+79555 | Muscular Paper | 1985 | Oil, synthetic polymer paint, and charcoal on canvas and fabric, with ... | by:David Salle
+79556 | Chasuble | 1950-1952 | Silk with appliqué of silk satin, shantung, and velvet, lined | d:painting by Henri Matisse (MoMA, 374.1955)
+79557 | From East to West | 1961 | Oil on canvas | by:Ulysse Comtois
+79558 | Necromancer | 1989-1990 | Acrylic and cut-and-pasted paper on canvas | by:Philip Taaffe
+79559 | Chasuble | 1950 | Crepe with crepe appliqué, lined and embroidered
+79560 | Reclining Figure | 1961 | Oil on canvas
+79561 | Andromeda | 1943 | Tempera and sand on canvasboard | by:André Masson | depicts:Andromeda
+79562 | Male Model | 1900 | Oil on canvas | by:Henri Matisse | depicts:nudity|art model|standing|unidentified man
+79563 | Flotsam at Noon | 1952 | Oil on canvas | by:Adolph Gottlieb
+79564 | Hailstorm in Alberta | 1961 | Oil on board | by:William Kurelek
+79565 | St. Matthew's Description of the End of the World | 1964 | Oil on canvas | by:Bob Thompson
+79566 | AAYH 74 | 1974 | Synthetic polymer paint and oil on photosensitized linen, three panels
+79568 | Continuous on Red | 1960 | Oil on canvas | by:Alexander Liberman
+79570 | Age of Rectangles | 1983-1985 | Casein, dry pigment, vinyl paint, casein emulsion, color pencil, charc... | by:Carroll Dunham
+79572 | U.S. Highway 1, Number 5 | 1962 | Acrylic on canvas | by:Allan D'Arcangelo
+79573 | Majestic | 1965 | Synthetic polymer paint on canvas
+79574 | Frank Stella, "Sabra I," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79576 | Frank Stella, "Darabjerd II," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79577 | Frank Stella, "Sabra II," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79578 | Frank Stella, "Sabra III," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79579 | Frank Stella, "Takht-i-Sulayman I," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone
+79580 | Frank Stella, "Hiraqla II," 1967 | 1968 | Synthetic polymer paint on canvas | by:Richard Pettibone

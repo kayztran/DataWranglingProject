@@ -1,0 +1,4 @@
+2225 MoMA object_ids to look up
+all: querying 2225 MoMA ids ...
+all: 1795 rows -> raw/wikidata_all.json
+done (single query)

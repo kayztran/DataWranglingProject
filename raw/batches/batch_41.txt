@@ -1,0 +1,51 @@
+# batch 41: rows 2001-2050 of 2225
+186379 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.16)
+186380 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.17)
+186381 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.18)
+186382 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.19)
+186383 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.20)
+186384 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.21)
+186385 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.22)
+186386 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.23)
+186387 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.24)
+186388 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.25)
+186389 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.26)
+186390 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.27)
+186465 | Untitled | 1974 | Polyvinyl acetate paint on canvas | by:Carlos Zilio
+188112 | July 16, 1968 | 1968 | Lacquer on canvas | by:Michel Parmentier
+189243 | Two Torsos | 1977 | Oil on canvas | by:Hale Woodruff
+189256 | Untitled | 1981 | Acrylic on canvas | by:Jack Goldstein
+189602 | St. Sebastian | 1979 | Oil and wax on canvas | by:Julian Schnabel
+190023 | White Landscape | 1940 | Glue tempera on canvas
+190112 | Add | 1965 | Oil on canvas
+191855 | Fiery Sunset | 1973 | Acrylic on canvas
+191856 | Conjunction 74-26 | 1974 | Oil on burlap
+195562 | Untitled | 1965 | Oil on canvas
+196036 | Doctor Faustroll | 1977 | Oil on canvas mounted on wood panel in artist wood frame with copper p...
+196037 | Satie | 1987 | Oil on canvas
+196042 | Writing 59-74-77 | 1974 | Pencil and oil on canvas
+196211 | Little Three for Two: Red, Yellow, Blue | 1976 | Acrylic on canvas
+196478 | Tehachapi II | 1979 | Acrylic on canvas, two panels
+199915 | American People Series #20: Die | 1967 | Oil on canvas, two panels | by:Faith Ringgold | w:The American People Series #20: Die is an oil on canvas painting made by American artist Faith Ringgold in 1967. Inspired by Pablo Picasso's painting Guernica (1937) and painted amidst the riots and uprisings of the 1960s, Die is a two-panel work depicting a group of black and white men, women, and children, most of wh...
+199918 | Children | 1941 | Oil and pencil on wood panel
+199984 | The Moon | 1928 | Oil on canvas | by:Tarsila do Amaral
+202415 | The Road to Mandalay | 1926 | Poster
+202453 | Hadewijch | 1979 | Acrylic on canvas
+204116 | Untitled (Uncle) | 1965 | Casein tempera on canvas
+205919 | White/White | 1961 | Oil on canvas
+205920 | Theme Three Times no. 22 | 1950 | Oil on canvas
+205921 | Relief 1 | 1952 | Alkyd on wood
+205922 | Construction 8 | 1955 | Alkyd on board
+205925 | Counter Relief no. 1 | 1958 | Alkyd and cellulose nitrate on wood
+205927 | Cocoon no. 2 | 1959 | Cellulose nitrate on sheetmetal
+205928 | Visible Idea | 1956 | Alkyd on board
+205929 | Project for an Exterior Wall | 1954-1965 | Painted dowels and synthetic polymer paint on wood
+205930 | Physichromy 21 | 1960 | Casein on cardboard over wood
+205931 | Physichromy 467 | 1969 | Casein on PVC and acetate sheets over wood
+205932 | Diagonal Function | 1952 | Lacquer on wood
+205934 | Modulated Composition | 1954 | Alkyd on board
+205935 | Active Object (Yellow) | 1959-1960 | Oil on canvas on board
+205936 | Active Object (Red/White Cube) | 1962 | Oil on canvas on plywood
+205939 | Alternating 2 | 1957 | Alkyd on board
+205940 | Untitled | 1954 | Oil on canvas
+205950 | Untitled | 1949 | Oil on board

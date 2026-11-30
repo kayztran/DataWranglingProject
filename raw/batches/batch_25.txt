@@ -1,0 +1,51 @@
+# batch 25: rows 1201-1250 of 2225
+79950 | Manchester Valley | 1914-1918 | Oil with sand on canvas | by:Joseph Pickett
+79951 | Sackcloth 1953 | 1953 | Burlap and thread on canvas | by:Alberto Burri
+79952 | Salt Shaker | 1931 | Oil on canvas | by:Stuart Davis
+79954 | Portrait of a Woman | 1949 | Oil on canvas | by:Lucian Freud | auto:Women | depicts:woman
+79955 | Self-Portrait with a Model | 1928 | Oil on canvas | by:George Grosz | depicts:George Grosz
+79956 | Sheep on a Cliff | 1952 | Oil on board | by:Wallace Putnam
+79957 | The Rose Marble Table | 1917 | Oil on canvas | by:Matisse at MoMa | auto:Tables | depicts:table
+79958 | Blue and Violet Flowers | 1916 | Oil on burlap | by:Emil Nolde
+79960 | The Old Mill | 1922-1923 | Oil on canvas | by:Chaim Soutine
+79961 | New York, VIII | 1954 | Acrylic on canvas | by:Hedda Sterne
+79963 | Multiplication of the Arcs | 1954 | Oil on canvas | by:Yves Tanguy
+79966 | Maya Women | 1926 | Oil on canvas | by:Roberto Montenegro
+79969 | The First Step | 1910-1913 | Oil on canvas | by:František Kupka
+79971 | Mme Kupka among Verticals | 1910-1911 | Oil on canvas | by:František Kupka
+79973 | Reclining Model | 1925 | Oil on canvas | by:Jules Pascin
+79974 | The Musician Follot | 1911 | Oil on canvas | by:František Kupka
+79975 | Untitled | 1908 | Oil on burlap | by:David Burliuk
+79978 | Kangaroo Hunt | 1939 | Oil on canvas | by:Peter Purves-Smith
+79979 | Across the Lethe | 1962 | Oil and collage on canvas | by:John Day
+79980 | African Play, IV | 1942 | Oil on board | by:Willi Baumeister
+79982 | Abstract Painting | 1960-1961 | Oil on canvas | d:painting by Ad Reinhardt (MoMA, 570.1963)
+79983 | Two Men | 1937 | Oil on canvas | by:Joseph Hirsch
+79984 | Ships Near Cumberland Coast | 1963 | Oil on board | by:Lawrence Stephen Lowry
+79985 | The Refugees | 1939 | Oil on board | by:Mitchell Siporin
+79986 | Patchwork Quilt | 1970 | Cut-and-pasted fabrics, paper, and gelatin silver print with acrylic o... | by:Romare Bearden
+79987 | The Hawk | 1939 | Oil on board | by:Everett Spruce
+79988 | The Eternal City | 1934-1937 | Oil on board | by:Peter Blume
+79990 | The Portrait | 1935 | Oil on canvas | by:René Magritte | auto:Knives|Dishes | depicts:wine bottle|knife|plate|pancake|fork|human eye|drinking glass | w:The Portrait is an oil on canvas painting by the Belgian surrealist René Magritte, from 1935.
+79992 | Pastime Bowling Alley | 1939 | Oil on canvas | by:Byron Thomas
+79993 | The Pushcart | 1942 | Oil on canvas | by:Maurice Grosser
+79994 | Boy Leading a Horse | 1905-1906 | Oil on canvas | by:Pablo Picasso | auto:Horses|Boys|Watches | depicts:horse|boy|nudity|navel|pubic hair removal|walking|akimbo|brown hair | w:Jeune garçon au cheval is an oil on canvas painting by Pablo Picasso. The painting is housed in the Museum of Modern Art in New York. It was painted in Picasso's Rose Period from 1905 to 1906, when he was still a struggling artist living in Paris. The painting is a study for a much larger composition that Picasso never...
+79995 | Man at a Window | 1930 | Oil and cord on canvas | by:Jean (Hans) Arp
+79996 | Repose | 1908 | Oil on canvas | by:Pablo Picasso
+79997 | Dance | 1932 | Oil on canvas | by:Jacques Villon
+79998 | Current | 1964 | Synthetic polymer paint on board | by:Bridget Riley
+80000 | Gas | 1940 | Oil on canvas | by:Edward Hopper | auto:Forests|Men | depicts:forest|filling station|man|grass|gas pump|Mobil|shack | w:Gas is an oil painting executed in 1940 by the American painter Edward Hopper. It depicts an American gas station. The painting belongs to the Museum of Modern Art, in New York.
+80002 | Shrimp Fishermen | 1937 | Oil on canvas | by:Leonid (Leonid Berman)
+80004 | Still Life #30 | 1963 | Oil, enamel and acrylic on board with collage of printed advertisement... | by:Tom Wesselmann
+80006 | Abstract Composition | 1956 | Oil on burlap | d:painting by Serge Poliakoff (MoMA, 579.1956)
+80007 | A-101 | 1964 | Synthetic polmer paint on canvas | by:Tadasky (Tadasuke Kuwayama)
+80008 | Maternity | 1892 | Oil on canvas | by:Eugène Carrière
+80009 | Dynamism of a Soccer Player | 1913 | Oil on canvas | by:Umberto Boccioni | w:Dynamism of a Soccer Player is a 1913 Futurist oil painting by Italian artist Umberto Boccioni (1882–1916). It is held in the Museum of Modern Art in New York.
+80011 | Portrait of Mme Zamaron | 1922 | Oil on canvas | by:Suzanne Valadon
+80012 | Nude and Spectral Still Life | 1939 | Oil on canvas | by:Victor Brauner
+80013 | The Olive Trees | 1889 | Oil on canvas | by:Vincent van Gogh | auto:Clouds | depicts:cloud|Olea europaea|turbulence|Alpilles|olive grove
+80014 | Lumia Suite, Op. 158 | 1963 | Projected light on translucent glass screen
+80015 | Talisman | 1943 | Tallow on wood | by:Victor Brauner
+80016 | Study for "Luxe, calme et volupté" | 1904 | Oil on canvas | by:Henri Matisse | depicts:Saint-Tropez|Pierre Matisse|Amélie Parayre|bather
+80021 | Illumined Pleasures | 1929 | Oil and collage on board | by:Salvador Dalí
+80023 | Setting Sun. Sardine Fishing. Adagio. Opus 221 from the series The Sea, The Boats, Concarneau | 1891 | Oil on canvas | by:Paul Signac

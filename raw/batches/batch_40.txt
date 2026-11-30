@@ -1,0 +1,51 @@
+# batch 40: rows 1951-2000 of 2225
+147940 | Cubist Nude | 1912 | Oil on canvas | by:Alexandra Exter
+147941 | Theatrical Composition | 1925 | Oil on canvas | by:Alexandra Exter
+151036 | Stanton near Forsyth Street | 1983 | Acrylic on canvas | by:Martin Wong
+151039 | Untitled | 1989 | Oil and enamel on canvas | by:Albert Oehlen
+151040 | Diaries of Milan | 1984 | Oil on canvas | by:George Condo
+153219 | Keffieh | 1993-1999 | Human hair on cotton fabric | by:Mona Hatoum
+154312 | Composition 16 | 1954-1956 | Oil on canvas | by:Beauford Delaney
+155162 | Behind the Front | 1926 | Gouache on paper
+156681 | Work | 1959 | Synthetic resin paint on canvas | by:Saburo Murakami
+159569 | 36 by 36 | 1975 | Synthetic polymer paint on canvas | by:Sylvia Plimack Mangold
+160207 | Untitled | 1957 | Oil on canvas with wood frame | by:Forrest Bess
+160208 | Self-Portrait | 1981 | Acrylic and faux pearls on canvas | by:Arch Connelly | depicts:Arch Connelly
+161520 | More Light Research | 1992 | Alkyd resin spray paint on canvas | by:Isa Genzken
+163844 | March 15, 1994 | 1994 | Oil on paper, four parts | by:Michel Parmentier
+165011 | Canyon | 1959 | Oil, pencil, paper, metal, photograph, fabric, wood, canvas, buttons, ... | by:Robert Rauschenberg | w:Canyon is a 1959 artwork by American artist Robert Rauschenberg. The piece is one of his most celebrated and best known works, and is one of his Combines. Rauschenberg coined the phrase Combine in 1954 to describe his artworks that incorporate elements of both sculpture and painting. Canyon includes a taxidermied golde...
+165595 | The Picture of Dorian Gray | 1974 | Marker on canvas, 20 parts | by:Allen Ruppersberg
+165883 | Spanish Head Composition | 1988 | Oil and collage on paper, mounted on canvas | by:George Condo
+166436 | "Keep for Old Memiors" | 1976 | Pencil on paper, printed papers, and printed fabric sewn and pasted on... | by:Betye Saar
+166437 | The Invitation | 1991 | Photomechanical reproductions pasted on fabric mounted on paper, with ... | by:Betye Saar
+167211 | Medea's Hypostases II | 1980 | Drawing with sewing machine on textile
+167212 | Medea's Hypostases III | 1980 | Drawing with sewing machine on textile
+167213 | Medea's Hypostases IV | 1980 | Drawing with sewing machine on textile
+169715 | Yellow Piece | 1966 | Acrylic on canvas | by:Ellsworth Kelly
+173188 | Meander No. 5 | 1960 | Oil on canvas | by:Julije Knifer
+173199 | Untitled | 1975 | Dyed canvas
+173247 | Perspective Correction, My Studio I, 2: Square with 2 Diagonals on Wall | 1969 | Gelatin silver emulsion on canvas | by:Jan Dibbets
+173763 | Dead | 1963 | Oil on canvas | by:Gerhard Richter
+175038 | Portrait of Howard Swanson | 1967 | Oil on canvas | by:Beauford Delaney
+177634 | 10/27/69 | 1969 | Acrylic on canvas | by:Sam Gilliam
+178824 | Hope Hill Road | 1975 | Oil on board
+180916 | Sciencia | 1998 | Oil on canvas | by:Maria Lassnig
+181109 | Exploitation of the Dead | 1984-1990 | Acrylic and oil on wood, wood paneling, cardboard, board, paper, tape ... | by:Mladen Stilinovic
+184593 | Memory: Past | 1980-1981 | Acrylic, dye, paper, thread, tempera, photographic transfer, glitter, ... | by:Howardena Pindell
+184725 | Trap #1 | 1976 | Synthetic polymer paint on canvas | by:Denise Green
+185657 | Sheer Curtains | 1991 | Oil on canvas | by:Luc Tuymans
+186364 | I Got Up... | 1977 | Ink and stamps on postcard | by:On Kawara
+186365 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.2)
+186366 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.3)
+186367 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.4)
+186368 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.5)
+186369 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.6)
+186370 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.7)
+186371 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.8)
+186372 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.9)
+186373 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.10)
+186374 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.11)
+186375 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.12)
+186376 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.13)
+186377 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.14)
+186378 | I Got Up... | 1977 | Ink and stamps on postcard | d:painting by On Kawara (MoMA, 366.1991.15)

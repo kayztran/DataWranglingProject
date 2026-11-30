@@ -1,0 +1,51 @@
+# batch 37: rows 1801-1850 of 2225
+100248 | Inhabiter | 1965 | Oil on canvas | by:Philip Guston
+100250 | Edge of Town | 1969 | Oil on canvas | by:Philip Guston
+100253 | Deluge II | 1975 | Oil on canvas | by:Philip Guston
+100254 | Web | 1975 | Oil on canvas | by:Philip Guston
+100255 | Cherries | 1976 | Oil on canvas | by:Philip Guston
+100256 | Green Rug | 1976 | Oil on canvas | by:Philip Guston
+100257 | Source | 1976 | Oil on canvas | by:Philip Guston
+100272 | Talking | 1979 | Oil on canvas | by:Philip Guston
+100274 | Head | 1968 | Oil on board | by:Philip Guston
+100276 | Painter in Bed | 1973 | Oil on canvas | by:Philip Guston
+100282 | Beasts and Burdens | 1970 | Synthetic polymer paint on canvas, with painted wood frame | by:Neil Jenney
+100283 | Biosphere #4 | 1971-1976 | Oil on wood, with painted wood frame | by:Neil Jenney
+100284 | Terrace Positano | 1983 | Oil on canvas | by:Bob Kane
+100285 | Untitled | 1985 | Oil on canvas | by:Bob Kane
+100303 | Ivory Sliver | 1986 | Acrylic and rust on canvas | by:Harvey Quaytman
+100304 | The Illusionist | 1997 | Synthetic polymer paint on canvas | by:Harvey Quaytman
+100305 | The Millers Delight | 1992 | Synthetic polymer paint and rust on canvas | by:Harvey Quaytman
+100307 | Triphammer Bridge | 1974 | Acrylic and tempera on canvas | by:Susan Rothenberg
+100308 | Black in Place | 1976 | Acrylic and tempera on canvas | by:Susan Rothenberg
+100309 | Smoker | 1978-1979 | Acrylic and Flashe paint on canvas | by:Susan Rothenberg
+100311 | Narcissus | 1984 | Oil on canvas, three panels | by:Sean Scully
+100339 | Untitled | 1976-1977 | Synthetic polymer paint and mixed media on canvas | by:John Walker
+100340 | Green Alba-Kingston | 1979-1980 | Oil on canvas | by:John Walker
+100341 | New Haven, No. 1 | 1976 | Acrylic, chalk, and canvas on canvas | by:John Walker
+100344 | Cerebellar Islands | 1999 | Oil on canvas | by:David Webster
+101471 | Untitled | 1952 | Acrylic on canvas | by:Carmen Herrera
+101473 | The Painter | 1994 | Oil on canvas | by:Marlene Dumas
+101474 | Energy | 1977-1978 | Synthetic polymer paint on wood panel | by:Mangelos (Dimitrije Bašicevic)
+101476 | Energy | 1978 | Synthetic polymer paint on wood, seven panels | d:painting by Mangelos (Dimitrije Bašicevic) (MoMA, 976.2005.a-g)
+102059 | Untitled | 1963 | Tempera on canvas | by:Mira Schendel
+102385 | The Table (Still Life with Fan) | 1910 | Oil on canvas | by:Georges Braque
+102569 | Axiom of Indifference | 1972-1973 | Felt-tip pen on masking tape and pennies on floor | by:Mel Bochner
+102570 | Axiom of Indifference | 1972-1973 | Felt-tip pen on masking tape and pennies on floor | d:painting by Mel Bochner (MoMA, 291.1997.2)
+102875 | Rancho | 1968 | Oil on canvas | by:Edward Ruscha
+102883 | Coco Was a Poco Loco about Cacao and Men | 1968 | Hershey wrappers on wood | by:Al Hansen
+105479 | Random Distribution of 40,000 Squares Using the Odd and Even Numbers of a Telephone Directory, 50% Blue, 50% Red | 1960 | Oil on canvas | by:François Morellet | depicts:square
+105764 | The Grey Dog | 1967 | Oil on wood | by:Albert York
+105765 | Cow | 1972 | Oil on wood | by:Albert York | depicts:cow
+105768 | Untitled from the series Dear Painter, Paint for Me [Lieber Maler, male mir] | 1981 | Acrylic on canvas | by:Martin Kippenberger
+106710 | Active Object | 1961 | Oil on canvas mounted on wood | by:Willys de Castro
+108180 | Earth | 1987 | Acrylic and cut-and-pasted paper on wood, two panels | by:David Wojnarowicz
+108290 | White acrylic painting on white and anthracite gray striped fabric | 1966 | Acrylic on striped cotton fabric | by:Daniel Buren
+109483 | Untitled from the series Splints (Sarrafos) | 1987 | Acrylic on wood
+109945 | Painting Bitten by a Man | 1961 | Encaustic on canvas mounted on type plate | by:Jasper Johns
+112199 | Everything goes. Primary and secondary colors brought up to white | 1968-1970 | Cloth, iron, pigments, works on paper | by:Alejandro Puente
+112200 | Kinechromatic Apparatus S-14 | 1957-1958 | Wood, metal, synthetic fabric, lightbulbs, and motor | by:Abraham Palatnik
+112201 | Progression 91-A | 1965 | Jacaranda wood | by:Abraham Palatnik
+112469 | Untitled (Figures) | 1927 | Oil on canvas | by:Joaquín Torres-García
+114307 | Still Life | 1953 | Oil on canvas
+116275 | Homage to J. S. Bach | 1911-1912 | Oil on canvas | by:Georges Braque

@@ -1,0 +1,51 @@
+# batch 42: rows 2051-2100 of 2225
+205951 | Homage to Malevich | 1953 | Synthetic polymer paint on wood
+205952 | Untitled | 1957 | Oil on canvas
+205953 | Curves and Straight Series | 1948 | Oil on canvas
+205954 | Chromatic Rhythms III | 1949 | Oil on canvas
+205955 | Concrete 61 | 1957 | Alkyd on board
+205956 | AM-13 | 1961 | Acrylic on wood
+205957 | Diptych b/w | 1963 | Oil on canvas
+205958 | Wood Strip (Window) | 1972 | Acrylic on wood
+205959 | Untitled | 1955 | Casein on wood
+205960 | Invention no. 150 | 1948 | Enamel on wood
+205961 | Relief no. 30 | 1946 | Oil, alkyd, pine resin, wax, and acrylic on wood and metal wire
+205962 | Development of a Triangle | 1949 | Oil on canvas
+205963 | Project for Mural (Polychrome Columns) | 1954 | Synthetic polymer paint on wood
+205965 | Cut-out Frame no. 2 | 1946 | Oil on board
+205966 | Composition | 1946 | Oil on wood over glass
+205967 | Articulated Arrhythmic | 1955 | Oil on wood
+205968 | Kinetic Experiment | 1953 | Wire and gouache on paper over wood
+205971 | Untitled (Grupo Frente) | 1957 | Alkyd and oleoresin on wood and fiberboard
+205973 | Red Monochrome | 1959 | Alkyd on board
+205974 | Colored Lines on White Background | 1950 | Oil on canvas
+205975 | The Bottle and the Lamp I | 1947 | Oil on canvas
+205977 | Colorhythm 39 | 1959 | Lacquer on wood
+205981 | Board 1 | 1976 | Lacquer on wood
+205983 | Blue Coffee Maker | 1947 | Oil on canvas
+205985 | Bloody Mary | 1961 | Oil on wood
+205986 | "Mon Cher Ami:" | 1962 | Industrial paint, paper, and leather on wood
+205988 | Untitled | 1956 | Acrylic on wood
+205989 | Yellow Quadrangle | 1955 | Alkyd and gouache on board
+205990 | Concretion 58 | 1958 | Alkyd on aluminum and wood
+205992 | Untitled, from the series Refrigerators (Geladeiras) | 1960 | Tempera on wood
+205995 | Untitled | 1964 | Oil and tempera on board and wood
+205996 | Untitled | 1954 | Oil on canvas
+205997 | Visual Chess | 1965 | Acrylic on wood
+205998 | Double Transparency | 1956 | Oil on plexiglass and wood with metal rods and bolts
+205999 | Displacement of a Luminous Element | 1954 | Vinyl on plexiglass and tempera on board and wood
+206000 | Homage to Yves Klein | 1961 | Painted wire, metal sheet, and synthetic polymer paint on wood
+206002 | Neumann Vibration-Writing | 1964 | Vinyl-acrylic on wood, painted steel, and nylon
+206003 | Untitled (Maquette for Mural, Universidad Central de Venezuela) | 1952-1953 | Gouache on wood
+206004 | 2x-2 | 1960 | Oil on canvas
+206005 | Untitled | 1956-1962 | Oil on canvas
+206006 | Untitled | 1948 | Oil and oleoresin on wood
+206007 | Untitled | 1955 | Oil on canvas
+214451 | Self-Portrait at Age 5 with Doll | 1966 | Oil on canvas, doll
+215351 | Untitled | 1964 | Oil on canvas
+215651 | Antigone | 1970 | Acrylic on stretched canvas
+216210 | Self-Portrait with Two Flowers in Her Raised Left Hand | 1907 | Oil on canvas | depicts:young adult woman | d:painting by Paula Modersohn-Becker, Neue Galerie, New York
+216607 | Tell Me Everything | 1987 | Acrylic and silkscreen ink on canvas
+220491 | Return 77-A | 1977 | Ink and paper mounted on canvas
+220669 | Coplanar | 1945 | Oil on wood
+221486 | Sweet Thang (Lynn Jenkins) | 1975-1976 | Oil on canvas

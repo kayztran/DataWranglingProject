@@ -1,0 +1,51 @@
+# batch 32: rows 1551-1600 of 2225
+80500 | Vertical and Diagonal Planes | 1913-1914 | Oil on canvas | by:František Kupka
+80501 | Abstract Composition | 1927 | Oil on canvas | by:Bart Van Der Leck
+80502 | Composition | 1922 | Oil and tempera on wood | by:El Lissitzky
+80503 | Fifteen Systematic Color Rows with Vertical Condensations | 1950-1968 | Oil on canvas | by:Richard Paul Lohse
+80504 | Samovar | 1913 | Oil on canvas | by:Kazimir Malevich
+80505 | Distorted Circle within a Polygon I | 1972 | Synthetic polymer paint on canvas | by:Robert Mangold
+80506 | Composition 191 | 1918 | Oil on wood | by:Paul (Pavel Mansurov) Mansouroff
+80507 | Achrome | 1958-1959 | Kaolin on canvas | by:Piero Manzoni
+80508 | Color in Movement | 1920 | Oil on canvas | by:Mikhail Matiushin
+80510 | Untitled | 1951 | Oil on board | by:John McLaughlin
+80511 | Number 16--1963 | 1963 | Oil on canvas | by:John McLaughlin
+80513 | Yellow Circle | 1921 | Oil on canvas | by:László Moholy-Nagy
+80514 | Q 1 Suprematistic | 1923 | Oil on canvas | by:László Moholy-Nagy
+80515 | Rotary Motion | 1935 | Oil on canvas | by:George L. K. Morris
+80516 | White with Rope | 1940 | Oil on canvas with rope | by:Marlow Moss
+80517 | Composition in Black and White Number 4 | 1949 | Oil on canvas | by:Marlow Moss
+80518 | Locmariaquer 5 | 1964 | Oil on board mounted on painted wood | by:Ben Nicholson
+80519 | Blue Veil | 1963 | Synthetic polymer paint on canvas | by:Kenneth Noland
+80520 | Transparent Construction in White, Black, and Ochre | 1959 | Oil, painted wood, and plexiglass
+80521 | Objects from a Dyer's Shop | 1914 | Oil on canvas | by:Lyubov Popova
+80523 | This I | 1973 | Synthetic polymer paint on canvas | by:Edda Renouf
+80526 | The Factory and the Bridge | 1913 | Oil on canvas | by:Olga Rozanova | auto:Bridges|Factories | depicts:bridge|factory
+80527 | Tioga II | 1969 | Oil on canvas | by:Ludwig Sander
+80528 | Colors for a Large Wall | 1951 | Oil on canvas, sixty-four panels | by:Ellsworth Kelly
+80530 | Anthropometry: Princess Helena | 1960 | Oil on paper on wood | by:Yves Klein
+80531 | R70-28 | 1970 | Latex paint, paper, cardboard, and wood | by:Jan J. Schoonhoven
+80532 | Untitled (Picture with Basket Ring) | 1938 | Wood, rattan ring, paper, iron, and steel nails on wood | by:Kurt Schwitters
+80533 | Opus 16 | 1924 | Oil on canvas | by:Victor Servranckx
+80534 | Near Washington Square | 1928 | Oil on canvas | by:Niles Spencer
+80535 | Mandragora Number 3 | 1969 | Alkyd resin on canvas
+80536 | Unistic Composition | 1932 | Oil on gypsum | by:Wladyslaw Strzeminski
+80537 | Composition | 1930 | Oil and metallic flakes on canvas | by:Sophie Taeuber-Arp
+80538 | Gare Montparnasse (The Melancholy of Departure) | 1914 | Oil on canvas | by:Giorgio de Chirico | w:Gare Montparnasse (The Melancholy of Departure) (Italian: La stazione di Montparnasse) is an oil on canvas painting by the Italian metaphysical painter Giorgio de Chirico, from 1914. It is held at the Museum of Modern Art, in New York.
+80539 | Great Metaphysical Interior | 1917 | Oil on canvas | by:Giorgio de Chirico
+80540 | Composition II, Indigo Violet Derived from Equilateral Triangle | 1921 | Oil on canvas mounted on cardboard | by:Georges Vantongerloo
+80541 | Relation of Lines and Colors | 1939 | Oil on board | by:Georges Vantongerloo
+80543 | Commune | 1969 | Acrylic on canvas | by:Helen Frankenthaler
+80544 | Positions of Two Arcs of 203.5° and 226.5° | 1978 | Synthetic polymer paint on canvas, in two parts
+80545 | Composition Number 23 | 1926 | Oil on canvas with mounted wood frame section | by:Friedrich Vordemberge-Gildewart
+80546 | Composition Number 37 | 1927 | Oil on canvas with mounted plastic half-sphere | by:Friedrich Vordemberge-Gildewart
+80547 | Struggle | 1967 | Synthetic polymer paint, oil, and charcoal on canvas | by:Robert Goodnough
+80548 | Sanctuary of the Four Directions | 1959-1960 | Oil on canvas | by:Charmion von Wiegand
+80549 | Above and Below, I | 1964-1965 | Oil on canvas | by:Adolph Gottlieb
+80550 | Composition | 1955 | Oil on canvas | by:Adolph Gottlieb
+80551 | On III | 1973 | Synthetic polymer paint on canvas | by:Edda Renouf
+80552 | Descending Arrow | 1956 | Oil on canvas | by:Adolph Gottlieb
+80553 | Man Looking at Woman | 1949 | Oil on canvas | by:Adolph Gottlieb
+80554 | Gifts for "J." | 1928 | Oil, ink, and gesso on canvas mounted on wood | by:Paul Klee
+80555 | Still Life with Old Shoe | 1937 | Oil on canvas | by:Joan Miró | auto:Apples|Bread|Bottles | depicts:apple|bread|bottle|fork|dress boot | w:Still Life with Old Shoe is a 1937 oil painting by Joan Miró, now part of the permanent collection of the Museum of Modern Art in New York City. The work was given to the museum by James Thrall Soby in 1969.
+80556 | Open Number 24 in Variations of Orange | 1968 | Synthetic polymer paint and charcoal on canvas | by:Robert Motherwell

@@ -1,0 +1,13 @@
+parsed 1787 MoMA ids from 1 raw file(s)
+73 paintings with an English Wikipedia article; 73 summaries to fetch
+    HTTP 429 on 'Descent from the Cross (Beckmann)', waiting 10s
+    HTTP 429 on 'Harlequin (1915)', waiting 54s
+  25/73 summaries
+    HTTP 429 on 'Map (painting)', waiting 56s
+    HTTP 429 on 'Street, Berlin (Kirchner)', waiting 54s
+  50/73 summaries
+    HTTP 429 on 'The Laugh', waiting 55s
+    HTTP 429 on 'The Red Studio', waiting 54s
+    HTTP 429 on 'Washington Crossing the Delaware (1953 painting)', waiting 55s
+  73/73 summaries
+wrote /Users/kaylat/Downloads/DataWrangling/moma_wikidata_context.csv (2225 rows, 1787 found on Wikidata)

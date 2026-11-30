@@ -1,0 +1,51 @@
+# batch 31: rows 1501-1550 of 2225
+80441 | Maquette for Jungli kowwa | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps
+80442 | Maquette for Kastūra | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps
+80443 | Maquette for Khar-pidda | 1977 | Printed metal alloy sheets, wire mesh, and metal scraps with crayon
+80444 | Maquette for Maha-lat | 1977 | Aluminum
+80445 | Maquette for Maha-lat | 1977 | Printed metal alloy sheets, wire mesh, and metal scraps with crayon
+80446 | Maquette for Pachanak | 1977 | Printed metal alloy sheets, wire mesh, and metal scraps with crayon
+80447 | Structural Constellation "To Ferdinand Hodler" | 1954 | Incised vinyl acetate resin on wood | by:Josef Albers
+80448 | Maquette for Rām gangra | 1977 | Printed metal alloy sheets, wire mesh, and metal scraps with crayon
+80449 | Relief-Collage | 1919 | Burlap and India ink on cardboard on board | by:Iurii Annenkov
+80450 | Maquette for Sāt-bhāi | 1977 | Printed metal alloy sheets, wire mesh and metal scraps with crayon
+80451 | Maquette for Shāma | 1977 | Printed metal alloy sheets, wire mesh, and metal scraps with crayon
+80452 | Maquette for Shoubeegi | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps
+80453 | Circular Planes | 1924 | Oil on canvas | by:Giacomo Balla
+80454 | Maquette for Thirthira | 1977 | Printed metal alloy sheets, wire mesh, and painted metal scraps
+80455 | Figurate with Red Ellipse | 1920 | Oil and sand on canvas | by:Willi Baumeister
+80456 | Ice Bridge | 1979 | Gold and aluminum leaf, and synthetic polymer paint on canvas, behind ...
+80457 | Shadow | 1977 | Oil on canvas | by:Neil Welliver
+80458 | Yellow Bar with Red | 1977 | Oil and graphite on canvas
+80460 | Oval Painting | 1955 | Oil on canvas
+80461 | Geometric Forms in Space | 1923 | Oil on canvas | by:Alexander (Sándor) Bortnyik
+80462 | Composition Number 27 | 1927 | Oil and tempera on plywood | by:Carl Buchheister
+80463 | From Square to Circle | 1968 | Painted board
+80464 | Figuration 26A | 1926 | Oil and enamel on canvas | by:Walter Dexel
+80466 | Untitled | 1944 | Oil on canvas | by:Burgoyne Diller
+80467 | Simultaneous Counter-Composition | 1929-1930 | Oil on canvas | by:Theo van Doesburg (MoMA 1002.1983)
+80469 | Composition | 1926 | Oil on canvas | by:Lajos D'Ebneth
+80470 | Construction | 1922-1923 | Oil on canvas | by:Alexandra Exter
+80471 | Jolts of a Cab | 1911 | Oil on canvas | by:Carlo Carrà
+80472 | Black on White | 1964 | Oil on canvas
+80473 | From Yellow to Brown | 1950 | Oil on canvas
+80474 | Poetry of Canaan, I | 1963 | Mixed mediums on canvas | by:Moshe Elazar Castel
+80475 | Schematic Composition [Composition schématique] <i> (commissioned by Jean [Hans] Arp and fabricated by Marcel Schneider c. 1954 after a 1933 gouache by Sophie Taeuber-Arp) </i> | 1933 | Oil and wood on composition board
+80477 | Elbert Jackson L.A.M.F. Part II | 1969 | Acrylic and metallic paint on canvas | by:William T. Williams
+80478 | Composition | 1930 | Oil on canvas | by:Otto Freundlich
+80480 | Rayonism, Blue-Green Forest | 1913 | Oil on canvas | by:Natalia Goncharova
+80481 | Three Color-Groups Against Black/White | 1969 | Synthetic polymer paint on canvas
+80482 | Translocation | 1969 | Synthetic polymer paint on canvas | by:Camille Graeser
+80483 | Untitled | 1965 | Gouache on canvas mounted on paper | by:Gotthard Graubner
+80484 | Double Cushion | 1965 | Gouache on cloth mounted on paper
+80485 | Construction | 1935 | Painted wood, board, and metal | by:Gertrude Greene
+80486 | Flemish VII | 1973 | Synthetic polymer paint on canvas | by:Al Held
+80488 | Synchromy in Dark Blue | 1941 | Oil on canvas | by:Auguste Herbin
+80491 | Composition with Female Figure | 1918 | Oil on canvas | by:Vilmos Huszar
+80492 | Wall Fragment Number 65.2 | 1965 | Synthetic polymer paint on board | by:Will Insley
+80493 | Space Composition, I | 1944 | Oil on canvas | by:Johannes Itten
+80494 | Space Composition, II | 1944 | Oil on canvas | by:Johannes Itten
+80495 | That Is It | 1966 | Oil on canvas | by:Alfred Jensen
+80496 | Soft Pressure | 1931 | Oil on plywood | by:Vasily Kandinsky
+80497 | White - Soft and Hard | 1932 | Oil and gouache on canvas | by:Vasily Kandinsky
+80499 | Suprematism | 1916 | Oil on wood | by:Ivan Kliun
