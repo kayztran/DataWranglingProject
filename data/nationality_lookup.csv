@@ -1,0 +1,718 @@
+raw_value,standard_country,type
+Afghan,Afghanistan,nationality
+Afghani,Afghanistan,nationality
+Afghanistan,Afghanistan,country
+Albania,Albania,country
+Albanian,Albania,nationality
+Algeria,Algeria,country
+Algerian,Algeria,nationality
+Andorra,Andorra,country
+Andorran,Andorra,nationality
+Angola,Angola,country
+Angolan,Angola,nationality
+Antigua and Barbuda,Antigua and Barbuda,country
+Antiguan,Antigua and Barbuda,nationality
+Barbudan,Antigua and Barbuda,nationality
+Argentina,Argentina,country
+Argentine,Argentina,nationality
+Argentinean,Argentina,nationality
+Argentinian,Argentina,nationality
+Armenia,Armenia,country
+Armenian,Armenia,nationality
+Australia,Australia,country
+Australian,Australia,nationality
+Austria,Austria,country
+Austrian,Austria,nationality
+Azerbaijan,Azerbaijan,country
+Azerbaijani,Azerbaijan,nationality
+Azeri,Azerbaijan,nationality
+Bahamas,Bahamas,country
+Bahamian,Bahamas,nationality
+The Bahamas,Bahamas,country
+Bahrain,Bahrain,country
+Bahraini,Bahrain,nationality
+Bangladesh,Bangladesh,country
+Bangladeshi,Bangladesh,nationality
+Bengali,Bangladesh,nationality
+Bajan,Barbados,nationality
+Barbadian,Barbados,nationality
+Barbados,Barbados,country
+Belarus,Belarus,country
+Belarusian,Belarus,nationality
+Belorussian,Belarus,nationality
+Byelorussian,Belarus,nationality
+Austrian Netherlands,Belgium,country
+Belgian,Belgium,nationality
+Belgium,Belgium,country
+Brabantine,Belgium,nationality
+Flanders,Belgium,country
+Flemish,Belgium,nationality
+Southern Netherlands,Belgium,country
+Spanish Netherlands,Belgium,country
+Walloon,Belgium,nationality
+Belize,Belize,country
+Belizean,Belize,nationality
+Benin,Benin,country
+Beninese,Benin,nationality
+Dahomean,Benin,nationality
+Dahomey,Benin,country
+Bhutan,Bhutan,country
+Bhutanese,Bhutan,nationality
+Bolivia,Bolivia,country
+Bolivian,Bolivia,nationality
+Bosnia,Bosnia and Herzegovina,country
+Bosnia and Herzegovina,Bosnia and Herzegovina,country
+Bosnian,Bosnia and Herzegovina,nationality
+Herzegovinian,Bosnia and Herzegovina,nationality
+Batswana,Botswana,nationality
+Botswana,Botswana,country
+Botswanan,Botswana,nationality
+Motswana,Botswana,nationality
+Brazil,Brazil,country
+Brazilian,Brazil,nationality
+Brunei,Brunei,country
+Bruneian,Brunei,nationality
+Bulgaria,Bulgaria,country
+Bulgarian,Bulgaria,nationality
+Burkina Faso,Burkina Faso,country
+Burkinabe,Burkina Faso,nationality
+Burkinabé,Burkina Faso,nationality
+Upper Volta,Burkina Faso,country
+Burundi,Burundi,country
+Burundian,Burundi,nationality
+Cambodia,Cambodia,country
+Cambodian,Cambodia,nationality
+Kampuchea,Cambodia,country
+Khmer,Cambodia,nationality
+Cameroon,Cameroon,country
+Cameroonian,Cameroon,nationality
+Canada,Canada,country
+Canadian,Canada,nationality
+French Canadian,Canada,nationality
+Quebecois,Canada,nationality
+Québécois,Canada,nationality
+Cabo Verde,Cape Verde,country
+Cape Verde,Cape Verde,country
+Cape Verdean,Cape Verde,nationality
+Central African,Central African Republic,nationality
+Central African Republic,Central African Republic,country
+Chad,Chad,country
+Chadian,Chad,nationality
+Chile,Chile,country
+Chilean,Chile,nationality
+China,China,country
+Chinese,China,nationality
+Manchu,China,nationality
+People's Republic of China,China,country
+Qing,China,country
+Colombia,Colombia,country
+Colombian,Colombia,nationality
+New Granada,Colombia,country
+Comoran,Comoros,nationality
+Comorian,Comoros,nationality
+Comoros,Comoros,country
+Belgian Congo,"Congo, Democratic Republic of the",country
+"Congo, Democratic Republic of the","Congo, Democratic Republic of the",country
+Congo-Kinshasa,"Congo, Democratic Republic of the",country
+DR Congo,"Congo, Democratic Republic of the",country
+Democratic Republic of the Congo,"Congo, Democratic Republic of the",country
+Zaire,"Congo, Democratic Republic of the",country
+Zairean,"Congo, Democratic Republic of the",nationality
+Congo,"Congo, Republic of the",country
+"Congo, Republic of the","Congo, Republic of the",country
+Congo-Brazzaville,"Congo, Republic of the",country
+Congolese,"Congo, Republic of the",nationality
+Republic of the Congo,"Congo, Republic of the",country
+Costa Rica,Costa Rica,country
+Costa Rican,Costa Rica,nationality
+Croat,Croatia,nationality
+Croatia,Croatia,country
+Croatian,Croatia,nationality
+Cuba,Cuba,country
+Cuban,Cuba,nationality
+Cypriot,Cyprus,nationality
+Cyprus,Cyprus,country
+Bohemia,Czech Republic,country
+Bohemian,Czech Republic,nationality
+Czech,Czech Republic,nationality
+Czech Republic,Czech Republic,country
+Czechia,Czech Republic,country
+Czechoslovak,Czech Republic,nationality
+Czechoslovakia,Czech Republic,country
+Czechoslovakian,Czech Republic,nationality
+Moravia,Czech Republic,country
+Moravian,Czech Republic,nationality
+Cote d'Ivoire,Côte d'Ivoire,country
+Côte d'Ivoire,Côte d'Ivoire,country
+Ivorian,Côte d'Ivoire,nationality
+Ivory Coast,Côte d'Ivoire,country
+Dane,Denmark,nationality
+Danish,Denmark,nationality
+Denmark,Denmark,country
+Djibouti,Djibouti,country
+Djiboutian,Djibouti,nationality
+Dominica,Dominica,country
+Dominican (Dominica),Dominica,nationality
+Dominican,Dominican Republic,nationality
+Dominican Republic,Dominican Republic,country
+Ecuador,Ecuador,country
+Ecuadorean,Ecuador,nationality
+Ecuadorian,Ecuador,nationality
+Egypt,Egypt,country
+Egyptian,Egypt,nationality
+United Arab Republic,Egypt,country
+El Salvador,El Salvador,country
+Salvadoran,El Salvador,nationality
+Salvadorean,El Salvador,nationality
+Salvadorian,El Salvador,nationality
+Equatoguinean,Equatorial Guinea,nationality
+Equatorial Guinea,Equatorial Guinea,country
+Equatorial Guinean,Equatorial Guinea,nationality
+Eritrea,Eritrea,country
+Eritrean,Eritrea,nationality
+Estonia,Estonia,country
+Estonian,Estonia,nationality
+Eswatini,Eswatini,country
+Swazi,Eswatini,nationality
+Swaziland,Eswatini,country
+Abyssinia,Ethiopia,country
+Abyssinian,Ethiopia,nationality
+Ethiopia,Ethiopia,country
+Ethiopian,Ethiopia,nationality
+Fiji,Fiji,country
+Fijian,Fiji,nationality
+Finland,Finland,country
+Finn,Finland,nationality
+Finnish,Finland,nationality
+Breton,France,nationality
+Burgundian,France,nationality
+France,France,country
+French,France,nationality
+Frenchman,France,nationality
+Gallic,France,nationality
+Provencal,France,nationality
+Provençal,France,nationality
+Gabon,Gabon,country
+Gabonese,Gabon,nationality
+Gambia,Gambia,country
+Gambian,Gambia,nationality
+The Gambia,Gambia,country
+Georgia,Georgia,country
+Georgian,Georgia,nationality
+Republic of Georgia,Georgia,country
+Bavaria,Germany,country
+Bavarian,Germany,nationality
+East German,Germany,nationality
+East Germany,Germany,country
+Federal Republic of Germany,Germany,country
+Franconian,Germany,nationality
+German,Germany,nationality
+German Democratic Republic,Germany,country
+German Empire,Germany,country
+Germany,Germany,country
+Hanoverian,Germany,nationality
+Holy Roman Empire,Germany,country
+Nazi Germany,Germany,country
+Prussia,Germany,country
+Prussian,Germany,nationality
+Rhenish,Germany,nationality
+Saxon,Germany,nationality
+Saxony,Germany,country
+Swabian,Germany,nationality
+Third Reich,Germany,country
+West German,Germany,nationality
+West Germany,Germany,country
+Westphalian,Germany,nationality
+Ghana,Ghana,country
+Ghanaian,Ghana,nationality
+Gold Coast,Ghana,country
+Greece,Greece,country
+Greek,Greece,nationality
+Hellenic,Greece,nationality
+Greenland,Greenland,country
+Greenlander,Greenland,nationality
+Greenlandic,Greenland,nationality
+Grenada,Grenada,country
+Grenadian,Grenada,nationality
+Guatemala,Guatemala,country
+Guatemalan,Guatemala,nationality
+Guinea,Guinea,country
+Guinean,Guinea,nationality
+Bissau-Guinean,Guinea-Bissau,nationality
+Guinea-Bissau,Guinea-Bissau,country
+Portuguese Guinea,Guinea-Bissau,country
+British Guiana,Guyana,country
+Guyana,Guyana,country
+Guyanese,Guyana,nationality
+Haiti,Haiti,country
+Haitian,Haiti,nationality
+Honduran,Honduras,nationality
+Honduras,Honduras,country
+Hong Kong,Hong Kong,country
+Hong Kongese,Hong Kong,nationality
+Hongkonger,Hong Kong,nationality
+Hungarian,Hungary,nationality
+Hungary,Hungary,country
+Magyar,Hungary,nationality
+Iceland,Iceland,country
+Icelander,Iceland,nationality
+Icelandic,Iceland,nationality
+British India,India,country
+India,India,country
+Indian,India,nationality
+Mughal,India,nationality
+Mughal Empire,India,country
+Balinese,Indonesia,nationality
+Dutch East Indies,Indonesia,country
+Indonesia,Indonesia,country
+Indonesian,Indonesia,nationality
+Javanese,Indonesia,nationality
+Iran,Iran,country
+Iranian,Iran,nationality
+Persia,Iran,country
+Persian,Iran,nationality
+Iraq,Iraq,country
+Iraqi,Iraq,nationality
+Mesopotamia,Iraq,country
+Mesopotamian,Iraq,nationality
+Ireland,Ireland,country
+Irish,Ireland,nationality
+Irish Free State,Ireland,country
+Irishman,Ireland,nationality
+Israel,Israel,country
+Israeli,Israel,nationality
+Bergamasque,Italy,nationality
+Bologna,Italy,country
+Bolognese,Italy,nationality
+Cremonese,Italy,nationality
+Emilian,Italy,nationality
+Ferrara,Italy,country
+Ferrarese,Italy,nationality
+Florence,Italy,country
+Florentine,Italy,nationality
+Genoa,Italy,country
+Genoese,Italy,nationality
+Italian,Italy,nationality
+Italy,Italy,country
+Kingdom of Naples,Italy,country
+Kingdom of Sardinia,Italy,country
+Kingdom of the Two Sicilies,Italy,country
+Lombard,Italy,nationality
+Lombardy,Italy,country
+Mantuan,Italy,nationality
+Marchigian,Italy,nationality
+Milan,Italy,country
+Milanese,Italy,nationality
+Naples,Italy,country
+Neapolitan,Italy,nationality
+Paduan,Italy,nationality
+Papal States,Italy,country
+Parmesan,Italy,nationality
+Piedmont,Italy,country
+Piedmontese,Italy,nationality
+Roman,Italy,nationality
+Sardinia,Italy,country
+Sardinian,Italy,nationality
+Sicilian,Italy,nationality
+Sicily,Italy,country
+Siena,Italy,country
+Sienese,Italy,nationality
+Tuscan,Italy,nationality
+Tuscany,Italy,country
+Two Sicilies,Italy,country
+Umbrian,Italy,nationality
+Venetian,Italy,nationality
+Venice,Italy,country
+Veronese,Italy,nationality
+Jamaica,Jamaica,country
+Jamaican,Jamaica,nationality
+Japan,Japan,country
+Japanese,Japan,nationality
+Jordan,Jordan,country
+Jordanian,Jordan,nationality
+Transjordan,Jordan,country
+Kazakh,Kazakhstan,nationality
+Kazakhstan,Kazakhstan,country
+Kazakhstani,Kazakhstan,nationality
+Kenya,Kenya,country
+Kenyan,Kenya,nationality
+I-Kiribati,Kiribati,nationality
+Kiribati,Kiribati,country
+Kosovan,Kosovo,nationality
+Kosovar,Kosovo,nationality
+Kosovo,Kosovo,country
+Kuwait,Kuwait,country
+Kuwaiti,Kuwait,nationality
+Kirghiz,Kyrgyzstan,nationality
+Kyrgyz,Kyrgyzstan,nationality
+Kyrgyzstan,Kyrgyzstan,country
+Kyrgyzstani,Kyrgyzstan,nationality
+Lao,Laos,nationality
+Laos,Laos,country
+Laotian,Laos,nationality
+Latvia,Latvia,country
+Latvian,Latvia,nationality
+Lett,Latvia,nationality
+Lebanese,Lebanon,nationality
+Lebanon,Lebanon,country
+Basotho,Lesotho,nationality
+Basutoland,Lesotho,country
+Lesotho,Lesotho,country
+Mosotho,Lesotho,nationality
+Liberia,Liberia,country
+Liberian,Liberia,nationality
+Libya,Libya,country
+Libyan,Libya,nationality
+Liechtenstein,Liechtenstein,country
+Liechtensteiner,Liechtenstein,nationality
+Lithuania,Lithuania,country
+Lithuanian,Lithuania,nationality
+Luxembourg,Luxembourg,country
+Luxembourger,Luxembourg,nationality
+Luxembourgish,Luxembourg,nationality
+Madagascan,Madagascar,nationality
+Madagascar,Madagascar,country
+Malagasy,Madagascar,nationality
+Malawi,Malawi,country
+Malawian,Malawi,nationality
+Nyasaland,Malawi,country
+Malay,Malaysia,nationality
+Malaya,Malaysia,country
+Malaysia,Malaysia,country
+Malaysian,Malaysia,nationality
+Maldives,Maldives,country
+Maldivian,Maldives,nationality
+French Sudan,Mali,country
+Mali,Mali,country
+Malian,Mali,nationality
+Malta,Malta,country
+Maltese,Malta,nationality
+Marshall Islands,Marshall Islands,country
+Marshallese,Marshall Islands,nationality
+Mauritania,Mauritania,country
+Mauritanian,Mauritania,nationality
+Mauritian,Mauritius,nationality
+Mauritius,Mauritius,country
+Mexican,Mexico,nationality
+Mexico,Mexico,country
+New Spain,Mexico,country
+Micronesia,Micronesia,country
+Micronesian,Micronesia,nationality
+Moldavia,Moldova,country
+Moldavian,Moldova,nationality
+Moldova,Moldova,country
+Moldovan,Moldova,nationality
+Monacan,Monaco,nationality
+Monaco,Monaco,country
+Monegasque,Monaco,nationality
+Mongol,Mongolia,nationality
+Mongolia,Mongolia,country
+Mongolian,Mongolia,nationality
+Montenegrin,Montenegro,nationality
+Montenegro,Montenegro,country
+Moroccan,Morocco,nationality
+Morocco,Morocco,country
+Mozambican,Mozambique,nationality
+Mozambique,Mozambique,country
+Burma,Myanmar,country
+Burmese,Myanmar,nationality
+Myanmar,Myanmar,country
+Myanmarese,Myanmar,nationality
+Namibia,Namibia,country
+Namibian,Namibia,nationality
+South West Africa,Namibia,country
+Nauru,Nauru,country
+Nauruan,Nauru,nationality
+Nepal,Nepal,country
+Nepalese,Nepal,nationality
+Nepali,Nepal,nationality
+Batavian Republic,Netherlands,country
+Dutch,Netherlands,nationality
+Dutch Republic,Netherlands,country
+Holland,Netherlands,country
+Hollander,Netherlands,nationality
+Netherlandish,Netherlands,nationality
+Netherlands,Netherlands,country
+United Provinces,Netherlands,country
+Kiwi,New Zealand,nationality
+New Zealand,New Zealand,country
+New Zealand Maori,New Zealand,nationality
+New Zealander,New Zealand,nationality
+Nicaragua,Nicaragua,country
+Nicaraguan,Nicaragua,nationality
+Niger,Niger,country
+Nigerien,Niger,nationality
+Biafra,Nigeria,country
+Biafran,Nigeria,nationality
+Hausa,Nigeria,nationality
+Igbo,Nigeria,nationality
+Nigeria,Nigeria,country
+Nigerian,Nigeria,nationality
+Yoruba,Nigeria,nationality
+DPRK,North Korea,country
+Democratic People's Republic of Korea,North Korea,country
+North Korea,North Korea,country
+North Korean,North Korea,nationality
+Macedonia,North Macedonia,country
+Macedonian,North Macedonia,nationality
+North Macedonia,North Macedonia,country
+Norway,Norway,country
+Norwegian,Norway,nationality
+Oman,Oman,country
+Omani,Oman,nationality
+Pakistan,Pakistan,country
+Pakistani,Pakistan,nationality
+Palau,Palau,country
+Palauan,Palau,nationality
+Mandatory Palestine,Palestine,country
+Palestine,Palestine,country
+Palestinian,Palestine,nationality
+Panama,Panama,country
+Panamanian,Panama,nationality
+Papua New Guinea,Papua New Guinea,country
+Papua New Guinean,Papua New Guinea,nationality
+Papuan,Papua New Guinea,nationality
+Paraguay,Paraguay,country
+Paraguayan,Paraguay,nationality
+Peru,Peru,country
+Peruvian,Peru,nationality
+Filipina,Philippines,nationality
+Filipino,Philippines,nationality
+Philippine,Philippines,nationality
+Philippines,Philippines,country
+Poland,Poland,country
+Pole,Poland,nationality
+Polish,Poland,nationality
+Polish-Lithuanian Commonwealth,Poland,country
+Portugal,Portugal,country
+Portuguese,Portugal,nationality
+Puerto Rican,Puerto Rico,nationality
+Puerto Rico,Puerto Rico,country
+Qatar,Qatar,country
+Qatari,Qatar,nationality
+Romania,Romania,country
+Romanian,Romania,nationality
+Roumanian,Romania,nationality
+Rumanian,Romania,nationality
+Transylvania,Romania,country
+Transylvanian,Romania,nationality
+Wallachia,Romania,country
+Wallachian,Romania,nationality
+Muscovite,Russia,nationality
+Muscovy,Russia,country
+Russia,Russia,country
+Russian,Russia,nationality
+Russian Empire,Russia,country
+Russian Federation,Russia,country
+Soviet,Russia,nationality
+Soviet Union,Russia,country
+U.S.S.R.,Russia,country
+USSR,Russia,country
+Rwanda,Rwanda,country
+Rwandan,Rwanda,nationality
+Rwandese,Rwanda,nationality
+Kittitian,Saint Kitts and Nevis,nationality
+Nevisian,Saint Kitts and Nevis,nationality
+Saint Kitts and Nevis,Saint Kitts and Nevis,country
+Saint Lucia,Saint Lucia,country
+Saint Lucian,Saint Lucia,nationality
+St. Lucian,Saint Lucia,nationality
+Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,country
+Vincentian,Saint Vincent and the Grenadines,nationality
+Samoa,Samoa,country
+Samoan,Samoa,nationality
+Sammarinese,San Marino,nationality
+San Marino,San Marino,country
+Santomean,Sao Tome and Principe,nationality
+Sao Tome and Principe,Sao Tome and Principe,country
+São Tomé and Príncipe,Sao Tome and Principe,country
+Saudi,Saudi Arabia,nationality
+Saudi Arabia,Saudi Arabia,country
+Saudi Arabian,Saudi Arabia,nationality
+Senegal,Senegal,country
+Senegalese,Senegal,nationality
+Serb,Serbia,nationality
+Serbia,Serbia,country
+Serbian,Serbia,nationality
+Yugoslav,Serbia,nationality
+Yugoslavia,Serbia,country
+Yugoslavian,Serbia,nationality
+Seychelles,Seychelles,country
+Seychellois,Seychelles,nationality
+Sierra Leone,Sierra Leone,country
+Sierra Leonean,Sierra Leone,nationality
+Singapore,Singapore,country
+Singaporean,Singapore,nationality
+Slovak,Slovakia,nationality
+Slovakia,Slovakia,country
+Slovakian,Slovakia,nationality
+Slovene,Slovenia,nationality
+Slovenia,Slovenia,country
+Slovenian,Slovenia,nationality
+Solomon Islander,Solomon Islands,nationality
+Solomon Islands,Solomon Islands,country
+Somali,Somalia,nationality
+Somalia,Somalia,country
+Somalian,Somalia,nationality
+Afrikaner,South Africa,nationality
+Boer,South Africa,nationality
+Cape Colony,South Africa,country
+Orange Free State,South Africa,country
+South Africa,South Africa,country
+South African,South Africa,nationality
+Transvaal,South Africa,country
+Joseon,South Korea,country
+Korea,South Korea,country
+Korean,South Korea,nationality
+Republic of Korea,South Korea,country
+South Korea,South Korea,country
+South Korean,South Korea,nationality
+South Sudan,South Sudan,country
+South Sudanese,South Sudan,nationality
+Andalusian,Spain,nationality
+Aragon,Spain,country
+Aragonese,Spain,nationality
+Basque,Spain,nationality
+Castile,Spain,country
+Castilian,Spain,nationality
+Catalan,Spain,nationality
+Catalonia,Spain,country
+Galician,Spain,nationality
+Spain,Spain,country
+Spaniard,Spain,nationality
+Spanish,Spain,nationality
+Valencian,Spain,nationality
+Ceylon,Sri Lanka,country
+Ceylonese,Sri Lanka,nationality
+Sinhalese,Sri Lanka,nationality
+Sri Lanka,Sri Lanka,country
+Sri Lankan,Sri Lanka,nationality
+Sudan,Sudan,country
+Sudanese,Sudan,nationality
+Dutch Guiana,Suriname,country
+Suriname,Suriname,country
+Surinamer,Suriname,nationality
+Surinamese,Suriname,nationality
+Swede,Sweden,nationality
+Sweden,Sweden,country
+Swedish,Sweden,nationality
+Swiss,Switzerland,nationality
+Switzerland,Switzerland,country
+Syria,Syria,country
+Syrian,Syria,nationality
+Formosa,Taiwan,country
+Formosan,Taiwan,nationality
+Republic of China,Taiwan,country
+Taiwan,Taiwan,country
+Taiwanese,Taiwan,nationality
+Tajik,Tajikistan,nationality
+Tajikistan,Tajikistan,country
+Tajikistani,Tajikistan,nationality
+Tanganyika,Tanzania,country
+Tanzania,Tanzania,country
+Tanzanian,Tanzania,nationality
+Zanzibar,Tanzania,country
+Zanzibari,Tanzania,nationality
+Siam,Thailand,country
+Siamese,Thailand,nationality
+Thai,Thailand,nationality
+Thailand,Thailand,country
+East Timor,Timor-Leste,country
+East Timorese,Timor-Leste,nationality
+Timor-Leste,Timor-Leste,country
+Timorese,Timor-Leste,nationality
+Togo,Togo,country
+Togolese,Togo,nationality
+Tonga,Tonga,country
+Tongan,Tonga,nationality
+Tobagonian,Trinidad and Tobago,nationality
+Trinidad,Trinidad and Tobago,country
+Trinidad and Tobago,Trinidad and Tobago,country
+Trinidadian,Trinidad and Tobago,nationality
+Tunisia,Tunisia,country
+Tunisian,Tunisia,nationality
+Anatolian,Turkey,nationality
+Ottoman,Turkey,nationality
+Ottoman Empire,Turkey,country
+Ottoman Turkish,Turkey,nationality
+Turk,Turkey,nationality
+Turkey,Turkey,country
+Turkish,Turkey,nationality
+Türkiye,Turkey,country
+Turkmen,Turkmenistan,nationality
+Turkmenistan,Turkmenistan,country
+Turkmenistani,Turkmenistan,nationality
+Tuvalu,Tuvalu,country
+Tuvaluan,Tuvalu,nationality
+Uganda,Uganda,country
+Ugandan,Uganda,nationality
+Ruthenian,Ukraine,nationality
+Ukraine,Ukraine,country
+Ukrainian,Ukraine,nationality
+Emirati,United Arab Emirates,nationality
+Trucial States,United Arab Emirates,country
+UAE,United Arab Emirates,country
+United Arab Emirates,United Arab Emirates,country
+Anglo-Saxon,United Kingdom,nationality
+Britain,United Kingdom,country
+British,United Kingdom,nationality
+Briton,United Kingdom,nationality
+England,United Kingdom,country
+English,United Kingdom,nationality
+Englishman,United Kingdom,nationality
+Great Britain,United Kingdom,country
+Northern Ireland,United Kingdom,country
+Northern Irish,United Kingdom,nationality
+Scot,United Kingdom,nationality
+Scotland,United Kingdom,country
+Scots,United Kingdom,nationality
+Scottish,United Kingdom,nationality
+U.K.,United Kingdom,country
+UK,United Kingdom,country
+United Kingdom,United Kingdom,country
+Wales,United Kingdom,country
+Welsh,United Kingdom,nationality
+American,United States,nationality
+Confederacy,United States,country
+Confederate States,United States,country
+Native American,United States,nationality
+U.S.,United States,country
+U.S.A.,United States,country
+US,United States,country
+USA,United States,country
+United States,United States,country
+United States of America,United States,country
+Uruguay,Uruguay,country
+Uruguayan,Uruguay,nationality
+Uzbek,Uzbekistan,nationality
+Uzbekistan,Uzbekistan,country
+Uzbekistani,Uzbekistan,nationality
+New Hebrides,Vanuatu,country
+Ni-Vanuatu,Vanuatu,nationality
+Vanuatu,Vanuatu,country
+Vanuatuan,Vanuatu,nationality
+Holy See,Vatican City,country
+Vatican,Vatican City,nationality
+Vatican City,Vatican City,country
+Venezuela,Venezuela,country
+Venezuelan,Venezuela,nationality
+Annam,Vietnam,country
+Annamese,Vietnam,nationality
+Cochinchina,Vietnam,country
+North Vietnam,Vietnam,country
+South Vietnam,Vietnam,country
+Tonkin,Vietnam,country
+Viet Nam,Vietnam,country
+Vietnam,Vietnam,country
+Vietnamese,Vietnam,nationality
+Yemen,Yemen,country
+Yemeni,Yemen,nationality
+Yemenite,Yemen,nationality
+Northern Rhodesia,Zambia,country
+Zambia,Zambia,country
+Zambian,Zambia,nationality
+Rhodesia,Zimbabwe,country
+Rhodesian,Zimbabwe,nationality
+Southern Rhodesia,Zimbabwe,country
+Zimbabwe,Zimbabwe,country
+Zimbabwean,Zimbabwe,nationality
