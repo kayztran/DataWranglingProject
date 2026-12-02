@@ -1,0 +1,577 @@
+---
+title: "DW_SQL"
+format: html
+editor: visual
+---
+
+```{r}
+# Checks that R and each package are installed and new enough for this course.
+# Stops with a list of everything that needs fixing, and how to fix it.
+check_course_versions <- function(required, area) {
+  problems <- character(0)
+  to_install <- character(0)
+  found <- character(0)
+  for (name in names(required)) {
+    need <- required[[name]]
+    if (name == "R") {
+      have <- getRversion()
+      if (have < need) {
+        problems <- c(problems, sprintf(
+          "R is version %s; this course needs %s or newer. Install the current R from https://cran.r-project.org/ (see https://howisonlab.github.io/datawrangling/current/rtidyverse/rstudio_installation.html), then reinstall your packages.",
+          have, need))
+      }
+      found <- c(found, paste("R", have))
+    } else if (!nzchar(system.file(package = name))) {
+      problems <- c(problems, sprintf("%s is not installed.", name))
+      to_install <- c(to_install, name)
+    } else {
+      have <- packageVersion(name)
+      if (have < need) {
+        problems <- c(problems, sprintf(
+          "%s is version %s; this course needs %s or newer.", name, have, need))
+        to_install <- c(to_install, name)
+      } else if (isNamespaceLoaded(name) && getNamespaceVersion(name) != have) {
+        problems <- c(problems, sprintf(
+          "%s %s is installed, but this R session is still using %s. Restart R.",
+          name, have, getNamespaceVersion(name)))
+      }
+      found <- c(found, paste(name, have))
+    }
+  }
+  if (length(problems) > 0) {
+    fix <- "In RStudio choose Session > Restart R"
+    if (length(to_install) > 0) {
+      fix <- paste0(fix, ", then run this in the Console:\n  install.packages(c(",
+                    paste0('"', to_install, '"', collapse = ", "), "))\n")
+    }
+    stop("Course setup (", area, ") found problems:\n  - ",
+         paste(problems, collapse = "\n  - "), "\n\n",
+         fix, "\nThen run the setup chunk(s) again.", call. = FALSE)
+  }
+  cat("Course setup OK (", area, "): ", paste(found, collapse = ", "), "\n", sep = "")
+}
+
+check_course_versions(c(
+  R = "4.5.0",         # CRAN builds Mac/Windows packages for the current and previous R only
+  tidyverse = "2.0.0",
+  dplyr = "1.2.0",     # recode_values() and replace_values()
+  tidyr = "1.3.0",     # separate_wider_delim()
+  gt = "1.0.0",        # needed by gtExtras
+  gtExtras = "0.6.1"   # works with ggplot2 4
+), "R")
+
+library(tidyverse)
+library(gt)
+library(gtExtras)
+```
+
+```{r}
+# needs check_course_versions() from the Course setup (R) chunk
+check_course_versions(c(
+  DBI = "1.0.0",
+  duckdb = "1.5.5"     # duckdb(shared_home = FALSE)
+), "SQL")
+
+library(DBI)
+library(duckdb)
+options(duckdb.enable_rstudio_connection_pane = TRUE)
+
+# a temporary in-memory database, nothing saved to a file
+drv <- duckdb(shared_home = FALSE)
+con <- dbConnect(drv)
+```
+
+```{r}
+# needs check_course_versions() from the Course setup (R) chunk
+check_course_versions(c(
+  reticulate = "1.41.0"  # py_require()
+), "Python")
+
+library(reticulate)
+# reticulate sets up a Python with these packages for us (the first run downloads them).
+# This must run before any python chunk: if Python has already started, restart R first.
+py_require(c(
+  "pandas>=3.0",         # pd.col() in assign
+  "numpy",
+  "pyjanitor"            # clean_names() for snake_case column names
+), python_version = ">=3.11")
+```
+
+```{python}
+import sys
+import pandas as pd
+import numpy as np
+import janitor
+from io import StringIO
+
+print("Course setup OK (Python): Python", sys.version.split()[0], "pandas", pd.__version__)
+```
+
+# SQL Implementation
+
+## Load the Data
+
+```{r}
+met_raw <- read_csv("MetObjects.csv")
+
+head(met_raw)
+```
+
+```{r}
+moma_raw <- read_csv("Artworks.csv")
+
+head(moma_raw)
+```
+
+```{r}
+conflict_raw <- read_csv("conflict_catalog.csv")
+
+head(conflict_raw)
+```
+
+```{r}
+nationality_lookup <- read_csv("nationality_lookup.csv")
+moma_ai_tags <- read_csv("moma_ai_tags.csv")
+
+dbWriteTable(con, "met_raw",            met_raw,            overwrite = TRUE)
+dbWriteTable(con, "moma_raw",           moma_raw,           overwrite = TRUE)
+dbWriteTable(con, "conflict_raw",       conflict_raw,       overwrite = TRUE)
+dbWriteTable(con, "nationality_lookup", nationality_lookup, overwrite = TRUE)
+dbWriteTable(con, "moma_ai_tags",       moma_ai_tags,       overwrite = TRUE)
+```
+
+## Cleaning the Met 
+
+Here we want to select the relevant columns and filter for only rows which are paintings. SQL can't add steps to a table the way a pipe does because every query produces a new result. So we save each stage as its own table with `CREATE OR REPLACE TABLE`.
+
+`TRY_CAST` converts the IDs and years to numbers and gives NULL for anything that isn't a number.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE met_paintings AS
+FROM met_raw
+SELECT
+    TRY_CAST("Object ID" AS BIGINT)          AS object_id,
+    "Object Name"                            AS object_name,
+    "Title"                                  AS title,
+    "Artist Display Name"                    AS artist,
+    "Artist Nationality"                     AS nationality,
+    "Artist Gender"                          AS gender,
+    TRY_CAST("Object Begin Date" AS INTEGER) AS start_year,
+    TRY_CAST("Object End Date"   AS INTEGER) AS end_year,
+    "Medium"                                 AS medium,
+    "Tags"                                   AS tags,
+    "Tags Wikidata URL"                      AS tags_wikidata_url
+WHERE "Object Name" = 'Painting'
+    AND TRY_CAST("Object Begin Date" AS INTEGER) >= 1400
+    AND TRY_CAST("Object Begin Date" AS INTEGER) < 2000;;
+    
+```
+
+Paintings by several artists list them with \|, e.g. “William P. Babcock\|Jules Guerin\|Louis Philibert Debucourt”, and their nationalities & genders are also listed similarly. Splitting them into multiple rows:
+
+```{sql connection=con}
+
+CREATE OR REPLACE TABLE met_clean AS
+FROM met_paintings
+SELECT
+  object_id,
+  object_name,
+  title,
+  NULLIF(UNNEST(string_split(COALESCE(artist, ''),      '|')), '') AS artist,
+  NULLIF(UNNEST(string_split(COALESCE(nationality, ''), '|')), '') AS nationality,
+  NULLIF(lower(UNNEST(string_split(COALESCE(gender, ''), '|'))), '') AS gender,
+  start_year,
+  end_year,
+  medium,
+  tags,
+  tags_wikidata_url;
+
+```
+
+Checking if the split worked:
+
+```{sql connection=con}
+FROM met_clean
+SELECT *
+WHERE object_id IN (SELECT object_id FROM met_clean WHERE artist = 'Jules Guerin');
+```
+
+Adding columns museum & tag source that we need later when combining the met & moma:
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE met_clean AS
+FROM met_clean
+SELECT *, 'Met' AS museum, 'Met' AS tag_source;
+```
+
+## Cleaning the MoMA 
+
+Doing all the cleaning operations on the MoMA dataset:
+
+- Filtering for all paintings before 2000
+
+- Keeping relevant columns
+
+- Splitting into start_year and end_year
+
+- Filtering for only paintings
+
+```{sql connection=con}
+
+CREATE OR REPLACE TABLE moma_paintings AS
+WITH pieces AS (
+  FROM moma_raw
+  SELECT
+    ObjectID       AS object_id,
+    Classification AS object_name,
+    Title          AS title,
+    Artist         AS artist,
+    Nationality    AS nationality,
+    Gender         AS gender,
+    Medium         AS medium,
+    regexp_extract("Date", '(\d{2})(\d{2})\s*[-–]?\s*(\d*)', 1) AS start_century,
+    regexp_extract("Date", '(\d{2})(\d{2})\s*[-–]?\s*(\d*)', 2) AS start_years,
+    regexp_extract("Date", '(\d{2})(\d{2})\s*[-–]?\s*(\d*)', 3) AS end_years
+  WHERE Classification = 'Painting'
+),
+years AS (
+  FROM pieces
+  SELECT *,
+    TRY_CAST(start_century AS INTEGER) * 100 + TRY_CAST(start_years AS INTEGER) AS start_year,
+    CASE
+      WHEN length(end_years) = 4 THEN TRY_CAST(end_years AS INTEGER)
+      WHEN length(end_years) = 2 THEN TRY_CAST(start_century AS INTEGER) * 100 + TRY_CAST(end_years AS INTEGER)
+      ELSE TRY_CAST(start_century AS INTEGER) * 100 + TRY_CAST(start_years AS INTEGER)
+    END AS end_year_raw
+)
+FROM years
+SELECT
+  object_id, object_name, title, artist, nationality, gender, medium, start_year,
+  CASE WHEN end_year_raw < start_year THEN end_year_raw + 100
+       ELSE end_year_raw END AS end_year
+WHERE start_year IS NOT NULL
+  AND start_year < 2000;
+  
+```
+
+check
+
+```{sql connection=con}
+SELECT COUNT(*) FROM moma_paintings;
+```
+
+Rather than one step per bracket, a single `regexp_replace` with the `'g'` (global) flag removes every bracket at once. We join the AI tags in the same query, after splitting, so every artist row of a painting gets the painting's tags. The empty `tags_wikidata_url` has to be given a type (`CAST(NULL AS VARCHAR)`): a bare NULL has no type, and the column must be text to stack with the Met's.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE moma_clean AS
+WITH split AS (
+  FROM moma_paintings
+  SELECT
+    object_id, object_name, title, medium, start_year, end_year,
+    UNNEST(string_split_regex(COALESCE(artist, ''),      ', |\) \(')) AS artist,
+    UNNEST(string_split_regex(COALESCE(nationality, ''), ', |\) \(')) AS nationality,
+    UNNEST(string_split_regex(COALESCE(gender, ''),      ', |\) \(')) AS gender
+)
+FROM split
+LEFT JOIN moma_ai_tags USING (object_id)
+SELECT
+  split.object_id, object_name, title,
+  NULLIF(artist, '')                                          AS artist,
+  NULLIF(trim(regexp_replace(nationality, '[()]', '', 'g')), '')        AS nationality,
+  NULLIF(lower(trim(regexp_replace(gender, '[()]', '', 'g'))), '')      AS gender,
+  medium, start_year, end_year,
+  moma_ai_tags.tags,
+  moma_ai_tags.tag_source,
+  'MoMA'                AS museum,
+  CAST(NULL AS VARCHAR) AS tags_wikidata_url;
+```
+
+check if consistent with r:
+
+```{sql connection=con}
+SELECT COUNT(*) AS n_rows,
+       COUNT(DISTINCT object_id) AS n_paintings,
+       COUNT(DISTINCT CASE WHEN tags IS NOT NULL THEN object_id END) AS n_tagged
+FROM moma_clean;
+```
+
+## Cleaning the Conflict Calatog 
+
+Region lookup table - we write the rows directly with `VALUES` and name the columns with `AS t(region, region_name)`.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE region_lookup AS
+FROM (VALUES
+  (1,  'North America, Central America, and the Caribbean'),
+  (2,  'South America'),
+  (3,  'Europe west of 15°E, plus Sweden and Italy'),
+  (4,  'Europe east of 15°E, including the Caucasus'),
+  (5,  'Middle East'),
+  (6,  'North Africa'),
+  (7,  'West & Central Africa'),
+  (8,  'East & South Africa'),
+  (9,  'Central Asia'),
+  (10, 'South Asia'),
+  (11, 'Southeast Asia'),
+  (12, 'East Asia'),
+  (-9, 'Multiple regions (our label)')
+) AS t(region, region_name)
+SELECT *;
+```
+
+Next :
+
+- Renaming all the columns and selecting relevant ones
+
+- Split the years off of the name
+
+- Joining the regions lookup
+
+Because the regex in `regexp_extract` begins with a greedy `.*`, it splits at the last comma followed by a four-digit year, so commas inside the conflict name (like "Poland, Lithuania") stay in place. If a name has no years, the pattern finds nothing. `COALESCE` then keeps the whole name as `conflict`, which is the same like `too_few = "align_start"` in R. DuckDB ignores upper and lower case in column names, so `Region` and `region` count as the same column. That's why we have to write `conflict_raw.Region` to say which table we mean.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE conflict_clean AS
+FROM conflict_raw
+LEFT JOIN region_lookup ON conflict_raw.Region = region_lookup.region
+SELECT
+  "Common Name"   AS common_name,
+  "Name"          AS name,
+  COALESCE(NULLIF(regexp_extract("Name", '^(.*),\s*\d{4}.*$', 1), ''), "Name") AS conflict,
+  NULLIF(regexp_extract("Name", '^.*,\s*(\d{4}.*)$', 1), '')                  AS name_years,
+  StartYear       AS start_year,
+  EndYear         AS end_year,
+  TotalFatalities AS total_fatalities,
+  conflict_raw.Region AS region,
+  region_name,
+  Decade          AS decade
+WHERE TotalFatalities >= 1000
+  AND StartYear IS NOT NULL
+  AND EndYear IS NOT NULL;
+```
+
+check:
+
+```{sql connection=con}
+SELECT COUNT(*) FROM conflict_clean;
+```
+
+Unnesting so that we have one row per conflict - participant pair:
+
+Each `WITH` block does one of the R steps, so they can be checked one at a time. `ROW_NUMBER() OVER ()` gives the IDs **before** splitting, so every participant row of a conflict keeps the same `conflict_id`. Which conflict gets which number isn't guaranteed, but that doesn't matter: the ID only needs to keep a conflict's rows together. `EXCLUDE` drops the helper columns without listing every column we want to keep.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE conflict_split AS
+WITH numbered AS (
+  FROM conflict_clean
+  SELECT *, ROW_NUMBER() OVER () AS conflict_id
+),
+dash_pieces AS (            -- 1. split on dashes
+  FROM numbered
+  SELECT *, UNNEST(string_split(conflict, '-')) AS piece
+),
+cleaned AS (                -- 2. drop notes and stray brackets
+  FROM dash_pieces
+  SELECT *,
+    regexp_extract(piece, '^\(?([^()]*)(.*)$', 1) AS name_part,
+    regexp_extract(piece, '^\(?([^()]*)(.*)$', 2) AS note
+),
+comma_pieces AS (           -- 3. split comma lists
+  FROM cleaned
+  SELECT *, trim(UNNEST(string_split(name_part, ','))) AS participant
+)
+FROM comma_pieces
+SELECT * EXCLUDE (piece, name_part)
+WHERE participant <> '';
+```
+
+## Joining the countries lookup table to conflicts table
+
+Adding standard country names to the table, and also adding the "lag" years window:
+
+Technically SQL doesn't need us to remove participants with no standard country: a join never matches NULL to NULL, so they couldn't match a painting anyway. We still remove them so `conflict_std` contains only conflicts we can actually use.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE conflict_std AS
+FROM conflict_split
+LEFT JOIN nationality_lookup ON conflict_split.participant = nationality_lookup.raw_value
+SELECT
+  conflict_id, conflict, participant, note, standard_country,
+  start_year       AS conflict_start,
+  end_year         AS conflict_end,
+  end_year + 10    AS after_end,
+  total_fatalities AS fatalities
+WHERE standard_country IS NOT NULL;
+```
+
+```{sql connection=con}
+SELECT *
+FROM conflict_std
+```
+
+## Joining the countries lookup table to museums table
+
+First appending all the rows of the MoMA to the Met using `UNION BY ALL`:
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE museums_combined AS
+FROM met_clean
+UNION ALL BY NAME
+FROM moma_clean;
+```
+
+Cleaning up the nationality column and then joining lookup table:
+
+We make the painting_id column using \| \| to join text together in this step.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE museums_std AS
+WITH with_nat AS (
+  FROM museums_combined
+  SELECT *, trim(regexp_extract(nationality, '^([^(),]*)', 1)) AS nat_main
+)
+FROM with_nat
+LEFT JOIN nationality_lookup ON with_nat.nat_main = nationality_lookup.raw_value
+SELECT
+  with_nat.*,
+  nationality_lookup.standard_country,
+  museum || '-' || object_id AS painting_id;
+```
+
+check how many:
+
+```{sql connection=con}
+SELECT museum, COUNT(*) AS n_rows, COUNT(DISTINCT painting_id) AS n_paintings
+FROM museums_std
+GROUP BY museum;
+```
+
+## Joining the conflicts to the museums table
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE painting_conflicts AS
+FROM museums_std
+LEFT JOIN conflict_std
+  ON  museums_std.standard_country = conflict_std.standard_country
+  AND museums_std.start_year >= conflict_std.conflict_start
+  AND museums_std.start_year <= conflict_std.after_end
+SELECT
+  museums_std.*,
+  conflict_std.conflict_id, conflict_std.conflict, conflict_std.participant, conflict_std.note,
+  conflict_std.conflict_start, conflict_std.conflict_end, conflict_std.after_end,
+  conflict_std.fatalities,
+  CASE
+    WHEN conflict_std.conflict_id IS NULL                       THEN 'none'
+    WHEN museums_std.start_year <= conflict_std.conflict_end    THEN 'during'
+    ELSE 'after'
+  END AS timing;
+```
+
+Turns out SQL does not match NULL to NULL - this was interesting to learn that it differs from R! In R we had to drop participants with no country to stop them matching paintings with no country.
+
+## Is a painting morbid?
+
+Creating the criterion for morbid:
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE morbidity AS
+FROM (VALUES
+  ('Skulls', 'is_morbid'), ('Skeletons', 'is_morbid'), ('Death', 'is_morbid'),
+  ('Corpses', 'is_morbid'), ('Execution', 'is_morbid'), ('Tombs', 'is_morbid'),
+  ('Coffins', 'is_morbid'), ('Cemeteries', 'is_morbid'), ('Funerals', 'is_morbid'),
+  ('Suffering', 'is_morbid')
+) AS t(tag, morbid_class)
+SELECT *;
+```
+
+Make a table with one row per tag for each painting, and mark which tags are morbid.
+
+We first keep one row per painting with `DISTINCT`, so paintings by several artists don't have their tags counted several times. The `COALESCE`/`NULLIF` pair from the Met split matters even more here: without it, untagged paintings would disappear at the `UNNEST`. That would remove them from the "untagged" count and quietly change the share of morbid paintings.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE painting_tags AS
+WITH one_per_painting AS (
+  FROM museums_std
+  SELECT DISTINCT painting_id, tags
+),
+split AS (
+  FROM one_per_painting
+  SELECT painting_id,
+         NULLIF(UNNEST(string_split(COALESCE(tags, ''), '|')), '') AS tags
+)
+FROM split
+LEFT JOIN morbidity ON split.tags = morbidity.tag
+SELECT split.painting_id, split.tags, morbidity.morbid_class;
+```
+
+Count each painting's tags and label it:
+
+We group the tag rows back to one row per painting. `COUNT(tags)` counts only the tags that aren't NULL, so an untagged painting (one row with a NULL tag) gets a count of 0, not 1. SQL has no `sum()` over TRUE/FALSE values as R does, so we count morbid tags by turning each one into a 1 with `CASE` and adding them up. The label is made in a second `WITH` step because SQL can't refer to a column made with `AS` in the same `SELECT`, so `tag_count` and `morbid_tag_count` have to exist before the `CASE` that uses them.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE morbid_flags AS
+WITH counts AS (
+  FROM painting_tags
+  SELECT painting_id,
+         COUNT(tags) AS tag_count,
+         SUM(CASE WHEN morbid_class = 'is_morbid' THEN 1 ELSE 0 END) AS morbid_tag_count
+  GROUP BY painting_id
+)
+FROM counts
+SELECT *,
+  CASE
+    WHEN tag_count = 0        THEN 'untagged'
+    WHEN morbid_tag_count > 0 THEN 'is_morbid'
+    ELSE 'not_morbid'
+  END AS morbid_status;
+```
+
+check how many paintings are in each group in each museum:
+
+```{sql connection=con}
+SELECT split_part(painting_id, '-', 1) AS museum,
+       morbid_status,
+       COUNT(*) AS paintings
+FROM morbid_flags
+GROUP BY museum, morbid_status
+ORDER BY museum, morbid_status;
+```
+
+Add timing label for each painting:
+
+A painting can match several conflicts, so `painting_conflicts` can have many rows for one painting. We group by painting and pick one label in order of priority: during, then after, then none. SQL has no `any()` or `all()`. Instead, we count the rows that meet the condition and check whether the count is above zero. `COUNT(standard_country) = 0` means none of the painting's rows has a country, which is the same as R's `all(is.na(standard_country))`.
+
+```{sql connection=con}
+CREATE OR REPLACE TABLE painting_timing AS
+WITH timing AS (
+  FROM painting_conflicts
+  SELECT painting_id, museum,
+    CASE
+      WHEN COUNT(standard_country) = 0                            THEN 'unknown_country'
+      WHEN SUM(CASE WHEN timing = 'during' THEN 1 ELSE 0 END) > 0 THEN 'during'
+      WHEN SUM(CASE WHEN timing = 'after'  THEN 1 ELSE 0 END) > 0 THEN 'after'
+      ELSE 'none'
+    END AS timing
+  GROUP BY painting_id, museum
+)
+FROM timing
+LEFT JOIN morbid_flags USING (painting_id)
+SELECT timing.painting_id, timing.museum, timing.timing, morbid_flags.morbid_status;
+```
+
+Share of morbid paintings in each timing group:
+
+We leave out untagged paintings and those with an unknown country before calculating the shares, for the same reasons as in R.
+
+The `ORDERY BY CASE` is so that the groups appear in the correct order of none, during, then after.
+
+```{sql connection=con}
+FROM painting_timing
+SELECT timing,
+       COUNT(*) AS paintings,
+       SUM(CASE WHEN morbid_status = 'is_morbid' THEN 1 ELSE 0 END) AS morbid_paintings,
+       SUM(CASE WHEN morbid_status = 'is_morbid' THEN 1 ELSE 0 END) / COUNT(*) AS morbid_share
+WHERE morbid_status <> 'untagged'
+  AND timing <> 'unknown_country'
+GROUP BY timing
+ORDER BY CASE timing WHEN 'none' THEN 1 WHEN 'during' THEN 2 ELSE 3 END;
+```
